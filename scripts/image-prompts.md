@@ -16,3 +16,17 @@ Editorial industrial photograph, 16:9 composition, showing a cross-section of a 
 ```
 
 ---
+
+## news-detail-462 | Bamboo Ply Core Bond Strength Testing: Preventing Delamination
+
+- **发布时间（北京时间）：** 2026-12-01 01:06:26
+- **生成模型：** `deepseek-flash`
+- **图片保存路径：** `public/img/2026/bamboo-ply-core-bond-strength-testing.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-ply-core-bond-strength-testing.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial industrial photograph, 16:9 aspect ratio, showing a technician in a clean bamboo panel factory holding a freshly sheared bamboo ply core test specimen beside a laboratory press, the failed glue line clearly visible with torn bamboo fibre, stacked carbonised Moso bamboo strips and a hot-press platen blurred in the warm background, cool daylight from high windows, crisp macro texture on the bamboo vascular grain, a small clean technical spec label reading "Boil-Tested Shear ≥1.0 MPa" with a subtle Bothbest / BambooFlooringChina watermark in the lower right corner, realistic lighting, shallow depth of field, no text clutter --ar 16:9
+```
+
+---
