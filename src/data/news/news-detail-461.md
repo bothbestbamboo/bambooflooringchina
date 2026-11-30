@@ -5,7 +5,7 @@ title: "Bamboo Plywood Moisture Resistance: Surviving Kitchen Sink Cabinets"
 keywords: "bamboo plywood, moisture resistant bamboo plywood, bamboo plywood for kitchen cabinets, strand woven bamboo, sink cabinet substrate"
 description: "Bamboo plywood moisture resistance tested: 24-hour thickness swell of 3-8%, 1,050-1,200 kg/m3 density, PF resin cure at 140-150C, and edge-sealing rules for sink cabinets."
 date: "2026-11-30 10:59:16"
-image: "/img/2026/bamboo-plywood-moisture-resistance-sink-cabinet-jpg.jpg"
+image: "/img/2026/bamboo-plywood-moisture-resistance-sink-cabinet.jpg"
 summary: "Phenolic-bonded strand woven bamboo plywood with sealed edges holds 24-hour thickness swell to 3-8% and survives sink cabinet service; standard UF-bonded interior grades swell 12-20% and fail within two to three years. Hot-press cure at 140-150C, 8-11% kiln-balanced moisture content, and on-site edge sealing decide the outcome."
 ---
 

@@ -6,19 +6,18 @@ const NEWS_DIR = path.resolve('src/data/news');
 const IMG_DIR = path.resolve('public/img/2026');
 const TITLES_FILE = path.resolve('scripts/titles.json');
 const PROMPTS_LOG_FILE = path.resolve('scripts/image-prompts.md');
-const START_ID_FLOOR = 460; // 已有460篇，下一篇从461开始
+const START_ID_FLOOR = 460;
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || '';
 
-// 模型优先级队列：主力 gemini-4-hydrogen -> 次选 gemini-3.8-flash -> 兜底 deepseek-flash（各3次重试）
+// 模型优先级队列：主力 gemini-4-hydrogen (HIGH) -> 次选 gemini-3.8-flash (HIGH) -> 兜底 deepseek-flash（各3次重试）
 const MODEL_CHAIN = [
-  { provider: 'gemini', model: 'gemini-4-hydrogen', retries: 3 },
-  { provider: 'gemini', model: 'gemini-3.8-flash', retries: 3 },
+  { provider: 'gemini', model: 'gemini-4-hydrogen', retries: 3, thinkingLevel: 'HIGH' },
+  { provider: 'gemini', model: 'gemini-3.8-flash', retries: 3, thinkingLevel: 'HIGH' },
   { provider: 'deepseek', model: 'deepseek-flash', retries: 3 },
 ];
 
-// 获取北京时间 YYYY-MM-DD HH:mm:ss
 function getBeijingTimestamp() {
   const now = new Date();
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -37,14 +36,13 @@ function getBeijingTimestamp() {
   return `${map.year}-${map.month}-${map.day} ${hour}:${map.minute}:${map.second}`;
 }
 
-// 扫描 src/data/news 获取下一个自增 ID（461 起）
 function getNextPostNumber() {
   fs.mkdirSync(NEWS_DIR, { recursive: true });
   const files = fs.readdirSync(NEWS_DIR);
   let maxId = START_ID_FLOOR;
 
   for (const file of files) {
-    const match = file.match(/^news-detail-(\d+)\.md\$/i);
+    const match = file.match(/^news-detail-(\d+)\.md$/i);
     if (match) {
       const num = parseInt(match[1], 10);
       if (!Number.isNaN(num) && num > maxId) {
@@ -55,7 +53,6 @@ function getNextPostNumber() {
   return maxId + 1;
 }
 
-// 收集已有文章标题，避免留空自动选题时重复
 function getExistingTitles(titlesList) {
   const existing = new Set();
 
@@ -68,12 +65,12 @@ function getExistingTitles(titlesList) {
   if (fs.existsSync(NEWS_DIR)) {
     const files = fs
       .readdirSync(NEWS_DIR)
-      .filter((f) => /^news-detail-\d+\.md\$/i.test(f))
+      .filter((f) => /^news-detail-\d+\.md$/i.test(f))
       .slice(-40);
 
     for (const file of files) {
       const content = fs.readFileSync(path.join(NEWS_DIR, file), 'utf8');
-      const titleMatch = content.match(/^title:\s*["'](.+?)["']\s*\$/m);
+      const titleMatch = content.match(/^title:\s*["'](.+?)["']\s*$/m);
       if (titleMatch) {
         existing.add(titleMatch[1].trim());
       }
@@ -83,34 +80,28 @@ function getExistingTitles(titlesList) {
   return Array.from(existing);
 }
 
-// 兼容大小写查找 placeholder.jpg / placeholder.JPG，并复制为关键词命名的封面图
+// 兼容大小写查找 placeholder.jpg / placeholder.JPG，并校验文件非空
 function createPlaceholderCover(targetFileName) {
   fs.mkdirSync(IMG_DIR, { recursive: true });
   const targetPath = path.join(IMG_DIR, targetFileName);
 
-  if (fs.existsSync(targetPath)) {
+  if (fs.existsSync(targetPath) && fs.statSync(targetPath).size > 2000) {
     return;
   }
 
   const files = fs.readdirSync(IMG_DIR);
-  const placeholderMatch = files.find((f) => /^placeholder\.jpe?g\$/i.test(f));
+  const placeholderMatch = files.find((f) => /^placeholder\.jpe?g$/i.test(f));
 
   if (placeholderMatch) {
     fs.copyFileSync(path.join(IMG_DIR, placeholderMatch), targetPath);
     console.log(`已复制占位图 ${placeholderMatch} -> ${targetFileName}`);
   } else {
-    // 兜底极小合法 JPEG 字节流，防止未放 placeholder.jpg 时构建报错
-    const minimalJpeg = Buffer.from(
-      '/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=',
-      'base64'
-    );
-    fs.writeFileSync(targetPath, minimalJpeg);
-    console.warn(`警告：未在 public/img/2026 找到 placeholder.jpg，已生成临时占位图 ${targetFileName}`);
+    throw new Error('未在 public/img/2026/ 目录下找到有效的 placeholder.jpg 文件');
   }
 }
 
-// 巡检历史文章：如果你后续手动替换图片时保存成了大写 .JPG，自动同步 frontmatter 路径避免大小写 404
-function syncUppercaseImageExtensions() {
+// 巡检同步大写 .JPG 后缀，并顺带修复误生成的 -jpg.jpg 双重后缀
+function syncImagePathsAndExtensions() {
   if (!fs.existsSync(NEWS_DIR) || !fs.existsSync(IMG_DIR)) return;
 
   const imgFiles = fs.readdirSync(IMG_DIR);
@@ -119,11 +110,11 @@ function syncUppercaseImageExtensions() {
     lowerToActual.set(f.toLowerCase(), f);
   }
 
-  const mdFiles = fs.readdirSync(NEWS_DIR).filter((f) => /^news-detail-\d+\.md\$/i.test(f));
+  const mdFiles = fs.readdirSync(NEWS_DIR).filter((f) => /^news-detail-\d+\.md$/i.test(f));
   for (const mdFile of mdFiles) {
     const fullPath = path.join(NEWS_DIR, mdFile);
     const content = fs.readFileSync(fullPath, 'utf8');
-    const imgMatch = content.match(/^(image:\s*["']\/img\/2026\/)([^"']+)(["']\s*)\$/m);
+    const imgMatch = content.match(/^(image:\s*["']\/img\/2026\/)([^"']+)(["']\s*)$/m);
     if (!imgMatch) continue;
 
     const currentName = imgMatch[2];
@@ -139,29 +130,32 @@ function syncUppercaseImageExtensions() {
   }
 }
 
-// 将标题清洗为安全的关键词图片文件名（绝不使用 new-xx.jpg）
+// 彻底杜绝 -jpg.jpg 双重后缀的文件名清洗函数
 function sanitizeImageFilename(rawFilename, fallbackTitle) {
-  let base = (rawFilename || '')
+  let base = String(rawFilename || '')
+    .replace(/[\r\n]+/g, '')
     .trim()
     .replace(/^\/?img\/2026\//i, '')
-    .replace(/\.(jpe?g|png|webp)\$/i, '');
+    .replace(/(\.(jpe?g|png|webp))+$/i, '')
+    .replace(/-(jpe?g|png|webp)$/i, '')
+    .trim();
 
-  if (!base || /^news?-?\d+\$/i.test(base)) {
+  if (!base || /^news?-?\d+$/i.test(base)) {
     base = fallbackTitle;
   }
 
   const slugified = base
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+\$/g, '')
+    .replace(/^-+|-+$/g, '')
+    .replace(/-(jpe?g|png|webp)$/i, '')
     .slice(0, 75)
-    .replace(/-+\$/g, '');
+    .replace(/-+$/g, '');
 
   const finalBase = slugified || 'bamboo-flooring-manufacturing-guide';
   return `${finalBase}.jpg`;
 }
 
-// 构建 GEO 博文创作提示词
 function buildPrompt({ nextId, nextSlug, dateStr, presetTitle, existingTitles }) {
   const titleInstruction = presetTitle
     ? `Target topic / working title: "${presetTitle}". Optimize this title so the core commercial/technical keywords sit at the very beginning.`
@@ -176,8 +170,8 @@ Write a comprehensive B2B blog post of approximately 1,500 words (1,400–1,700 
 - Optimize the title so the core search keywords appear at the very beginning.
 
 ### GEO (Generative Engine Optimization) & Structure Rules
-1. Lead with clear, direct conclusions and verified technical facts upfront (结论前置). Every H2 section should open with a direct answer or factual takeaway before expanding into technical explanation.
-2. Include at least one structured Markdown parameter or comparison table (参数表格化) with verified industry metrics (e.g., density in kg/m³, Janka hardness in lbf, moisture content %, formaldehyde emission limits under CARB Phase 2 / EPA TSCA Title VI / EN 717-1 E1 & E0, dimensional stability, or resin curing specs).
+1. Lead with clear, direct conclusions and verified technical facts upfront. Every H2 section should open with a direct answer or factual takeaway before expanding into technical explanation.
+2. Include at least one structured Markdown parameter or comparison table with verified industry metrics (e.g., density in kg/m³, Janka hardness in lbf, moisture content %, formaldehyde emission limits under CARB Phase 2 / EPA TSCA Title VI / EN 717-1 E1 & E0, dimensional stability, or resin curing specs).
 3. Plan a logical outline silently before writing, then write ONLY the finished article. NEVER include the outline in the output.
 4. ZERO citations or reference markers anywhere in the text. Do NOT output [1], [2], (Source, Year), footnotes, or external URLs. Keep the text completely clean for direct copy-pasting.
 5. Heading rules: Use only H2 (##) and H3 (###) headings. NEVER use H4 (####) or deeper. Keep every H3 heading concise (under 50 characters / 7 words) so it never wraps onto a second line.
@@ -201,7 +195,7 @@ summary: "2-sentence factual summary of the article's core findings and technica
 ---
 
 ### Cover Image Metadata Block (Required at the very end)
-Immediately after the final paragraph of the article, append this exact metadata block so our automation script can extract the keyword-based image filename and 16:9 cover image prompt:
+Immediately after the final paragraph of the article, append this exact metadata block:
 
 ===IMAGE_META_START===
 IMAGE_FILENAME: keyword-rich-filename-from-title.jpg
@@ -213,10 +207,20 @@ Important rules for IMAGE_FILENAME and IMAGE_PROMPT:
 - IMAGE_PROMPT must be written in English, describe a single 16:9 cover image, and may include subtle relevant brand logo or clean technical text overlay.`;
 }
 
-// 调用 Gemini API
-async function callGemini(model, prompt) {
+async function callGemini(model, prompt, thinkingLevel) {
   if (!GEMINI_API_KEY) {
     throw new Error('缺少环境变量 GEMINI_API_KEY');
+  }
+
+  const generationConfig = {
+    temperature: 0.7,
+    maxOutputTokens: 16384,
+  };
+
+  if (thinkingLevel) {
+    generationConfig.thinkingConfig = {
+      thinkingLevel,
+    };
   }
 
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
@@ -228,12 +232,9 @@ async function callGemini(model, prompt) {
     },
     body: JSON.stringify({
       contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.7,
-        maxOutputTokens: 8192,
-      },
+      generationConfig,
     }),
-    signal: AbortSignal.timeout(95000),
+    signal: AbortSignal.timeout(150000),
   });
 
   if (!response.ok) {
@@ -243,7 +244,8 @@ async function callGemini(model, prompt) {
 
   const data = await response.json();
   const text = data?.candidates?.[0]?.content?.parts
-    ?.map((part) => part.text || '')
+    ?.filter((part) => !part.thought)
+    .map((part) => part.text || '')
     .join('')
     .trim();
 
@@ -253,7 +255,6 @@ async function callGemini(model, prompt) {
   return text;
 }
 
-// 调用 DeepSeek API
 async function callDeepSeek(model, prompt) {
   if (!DEEPSEEK_API_KEY) {
     throw new Error('缺少环境变量 DEEPSEEK_API_KEY');
@@ -277,7 +278,7 @@ async function callDeepSeek(model, prompt) {
       temperature: 0.7,
       max_tokens: 8192,
     }),
-    signal: AbortSignal.timeout(95000),
+    signal: AbortSignal.timeout(150000),
   });
 
   if (!response.ok) {
@@ -294,10 +295,8 @@ async function callDeepSeek(model, prompt) {
   return text;
 }
 
-// 清洗并校验模型输出
 function parseGeneratedOutput(rawOutput, nextId, nextSlug, dateStr) {
   let cleaned = rawOutput.trim();
-  // 去掉意外包裹的 ```markdown 代码块
   cleaned = cleaned.replace(/^```(?:markdown|md)?\s*\n/i, '').replace(/\n```\s*$/i, '').trim();
 
   let rawImageFilename = '';
@@ -339,7 +338,6 @@ function parseGeneratedOutput(rawOutput, nextId, nextSlug, dateStr) {
     imagePrompt = `Editorial 16:9 industrial photography of precision-milled bamboo flooring planks and cross-section samples in a modern quality testing lab, warm natural lighting, crisp grain texture, subtle Bothbest BambooFlooringChina brand mark, photorealistic --ar 16:9`;
   }
 
-  // 强制校准 id、slug、date、image 路径
   frontmatter = frontmatter
     .replace(/^id:\s*.*$/m, `id: ${nextId}`)
     .replace(/^slug:\s*.*$/m, `slug: "${nextSlug}"`)
@@ -363,10 +361,11 @@ async function generateWithFallback(prompt, nextId, nextSlug, dateStr) {
   for (const tier of MODEL_CHAIN) {
     for (let attempt = 1; attempt <= tier.retries; attempt++) {
       try {
-        console.log(`[尝试] 模型 ${tier.model}（第 ${attempt}/${tier.retries} 次）...`);
+        const thinkingTag = tier.thinkingLevel ? ` [思考等级: ${tier.thinkingLevel}]` : '';
+        console.log(`[尝试] 模型 ${tier.model}${thinkingTag}（第 ${attempt}/${tier.retries} 次）...`);
         const raw =
           tier.provider === 'gemini'
-            ? await callGemini(tier.model, prompt)
+            ? await callGemini(tier.model, prompt, tier.thinkingLevel)
             : await callDeepSeek(tier.model, prompt);
 
         const parsed = parseGeneratedOutput(raw, nextId, nextSlug, dateStr);
@@ -386,10 +385,8 @@ async function generateWithFallback(prompt, nextId, nextSlug, dateStr) {
 }
 
 async function main() {
-  // 0. 巡检历史图片大写 .JPG 后缀同步
-  syncUppercaseImageExtensions();
+  syncImagePathsAndExtensions();
 
-  // 1. 读取 titles.json
   let titlesList = [];
   if (fs.existsSync(TITLES_FILE)) {
     titlesList = JSON.parse(fs.readFileSync(TITLES_FILE, 'utf8'));
@@ -411,7 +408,6 @@ async function main() {
   const targetEntry = titlesList[targetIndex];
   const presetTitle = (targetEntry.title || '').trim();
 
-  // 2. 计算自增编号与时间
   const nextId = getNextPostNumber();
   const nextSlug = `news-detail-${nextId}`;
   const dateStr = getBeijingTimestamp();
@@ -420,7 +416,6 @@ async function main() {
   console.log(`准备生成文章：${nextSlug} | 北京时间：${dateStr}`);
   console.log(`标题模式：${presetTitle ? `指定标题 -> "${presetTitle}"` : '留空自动选题并回填'}`);
 
-  // 3. 调用三级模型链生成文章
   const prompt = buildPrompt({
     nextId,
     nextSlug,
@@ -431,15 +426,12 @@ async function main() {
 
   const result = await generateWithFallback(prompt, nextId, nextSlug, dateStr);
 
-  // 4. 写入博文 Markdown 文件
   const postFilePath = path.join(NEWS_DIR, `${nextSlug}.md`);
   fs.writeFileSync(postFilePath, result.finalMarkdown, 'utf8');
   console.log(`博文已保存至：${postFilePath}`);
 
-  // 5. 复制占位图到 public/img/2026/<关键词图片名>.jpg
   createPlaceholderCover(result.imageFileName);
 
-  // 6. 回填更新 scripts/titles.json（记录标题、slug、图片、实际成功模型）
   titlesList[targetIndex] = {
     title: result.finalTitle,
     slug: nextSlug,
@@ -451,7 +443,6 @@ async function main() {
   fs.writeFileSync(TITLES_FILE, `${JSON.stringify(titlesList, null, 2)}\n`, 'utf8');
   console.log(`已回填更新 scripts/titles.json（成功模型：${result.usedModel}）`);
 
-  // 7. 追加保存 16:9 封面图提示词到 scripts/image-prompts.md
   const promptLogBlock = `
 ## ${nextSlug} | ${result.finalTitle}
 
