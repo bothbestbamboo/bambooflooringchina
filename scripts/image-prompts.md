@@ -30,3 +30,17 @@ Editorial industrial photograph, 16:9 aspect ratio, showing a technician in a cl
 ```
 
 ---
+
+## news-detail-463 | Bamboo Deck Oiling: What Happens If You Neglect the Annual Routine
+
+- **发布时间（北京时间）：** 2026-12-02 00:11:14
+- **生成模型：** `deepseek-flash`
+- **图片保存路径：** `public/img/2026/bamboo-deck-oiling-neglect-routine.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-deck-oiling-neglect-routine.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+16:9 editorial industrial-architectural photograph of an exterior strand-woven bamboo deck on a modern terrace, split visual narrative: one section of boards freshly oiled with rich dark caramel tone and visible open grain, adjacent section weathered silver-gray with fine surface checking and slightly cupped edges, a hand-held natural-bristle applicator and a metal moisture meter resting on the board surface, soft late-afternoon directional sunlight raking across the texture to reveal grain and micro-cracks, clean subtle Bothbest / BambooFlooringChina brand watermark in the lower right corner and a small technical spec label overlay reading "Density 1,150–1,250 kg/m³ | MC 8–10%" near the bottom edge, shallow background of ventilated battens and stainless fasteners, crisp realistic detail, 16:9 aspect ratio --ar 16:9
+```
+
+---
