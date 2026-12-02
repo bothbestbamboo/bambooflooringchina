@@ -58,3 +58,17 @@ Professional architectural interior photograph showing the cross-section install
 ```
 
 ---
+
+## news-detail-465 | Bamboo Plywood Sourcing: CARB Phase 2 Specs, MOQ and Inspection
+
+- **发布时间（北京时间）：** 2026-12-03 05:38:32
+- **生成模型：** `deepseek-flash`
+- **图片保存路径：** `public/img/2026/bamboo-plywood-sourcing-carb-phase-2-specs-moq-and-inspection.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-plywood-sourcing-carb-phase-2-specs-moq-and-inspection.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial 16:9 industrial photography of precision-milled bamboo flooring planks and cross-section samples in a modern quality testing lab, warm natural lighting, crisp grain texture, subtle Bothbest BambooFlooringChina brand mark, photorealistic --ar 16:9
+```
+
+---

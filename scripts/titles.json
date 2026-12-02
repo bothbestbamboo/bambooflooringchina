@@ -30,5 +30,13 @@
     "model": "gemini-3.8-flash",
     "published": true,
     "publishedAt": "2026-12-02 08:00:22"
+  },
+  {
+    "title": "Bamboo Plywood Sourcing: CARB Phase 2 Specs, MOQ and Inspection",
+    "slug": "news-detail-465",
+    "image": "/img/2026/bamboo-plywood-sourcing-carb-phase-2-specs-moq-and-inspection.jpg",
+    "model": "deepseek-flash",
+    "published": true,
+    "publishedAt": "2026-12-03 05:38:32"
   }
 ]
