@@ -44,3 +44,17 @@ Editorial industrial photograph, 16:9 aspect ratio, showing a technician in a cl
 ```
 
 ---
+
+## news-detail-464 | Floating Bamboo Flooring Hollow Sound: Root Causes and Professional Solutions
+
+- **发布时间（北京时间）：** 2026-12-02 08:00:22
+- **生成模型：** `gemini-3.8-flash`
+- **图片保存路径：** `public/img/2026/floating-bamboo-flooring-hollow-sound-fixes.jpg`
+- **Frontmatter 引用路径：** `/img/2026/floating-bamboo-flooring-hollow-sound-fixes.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Professional architectural interior photograph showing the cross-section installation of high-density strand woven bamboo flooring over a clean concrete subfloor, highlighting a dense charcoal IXPE acoustic underlayment and precise click-lock tongue and groove profile, bright jobsite lighting, realistic timber grain texture, subtle technical measurement callout and Bothbest Bamboo Flooring China branding on technical packaging, 16:9 aspect ratio --ar 16:9
+```
+
+---
