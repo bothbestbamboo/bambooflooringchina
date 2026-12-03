@@ -72,3 +72,17 @@ Editorial 16:9 industrial photography of precision-milled bamboo flooring planks
 ```
 
 ---
+
+## news-detail-466 | Bamboo Flooring Supplier China: Spec Audit Checklist for Importers
+
+- **发布时间（北京时间）：** 2026-12-03 13:15:45
+- **生成模型：** `deepseek-flash`
+- **图片保存路径：** `public/img/2026/bamboo-flooring-supplier-china-spec-audit.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-flooring-supplier-china-spec-audit.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial industrial cover photograph, 16:9 aspect ratio, showing a quality-control inspector in a clean Chinese bamboo flooring factory measuring the tongue-and-groove profile of a dark strand woven bamboo decking board with a digital caliper on a stainless steel bench, stacked bundles of bamboo panels and a hot press frame softly blurred in the background, printed mill test sheet with density and moisture figures visible on the bench, crisp material texture with visible bamboo fibre grain, realistic cool daylight mixed with warm factory lighting, shallow depth of field, subtle clean Bothbest / BambooFlooringChina watermark in the lower right corner with a small technical spec label reading strand woven 1200 kg/m³ --ar 16:9
+```
+
+---
