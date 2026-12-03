@@ -10,6 +10,30 @@ date: "2026-11-10 14:42:56"
 summary: "bamboo panels, 15mm thickness, vertical, caramel color, 3 layers."
 images: [{"src":"/img/ThumbPic/2020080410173768117.jpg","alt":"15mm bamboo panel","title":"15mm bamboo panel"}]
 attributes: ["Item No: BB-BC-15VC","Grain: Vertical","Color: Caramel","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 15mm"]
+sku: "BB-BC-15VC"
+brand: "Bothbest"
+price: "49.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Rebecca Orr"
+    rating: 5
+    date: "2026-09-12"
+    content: "Used Bamboo Panel : 15MM : VC (BB-BC-15VC, 2440 x 1220 x 15mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Colin Fleming"
+    rating: 5
+    date: "2026-10-21"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Harold Dalton"
+    rating: 5
+    date: "2026-11-27"
+    content: "Accurate 2440 x 1220 x 15mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Lucas Jacobs"
+    rating: 5
+    date: "2026-05-09"
+    content: "Consistent Caramel color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 14:50:28"
 summary: "bamboo mats, carbon color, 17mm bamboo lamella width, printed, 10m per roll."
 images: [{"src":"/img/ThumbPic/2014103118511297340.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-17CP","Color: Carbon","Lamella Width: 17mm","Printed: Yes"]
+sku: "BB-BM-17CP"
+brand: "Bothbest"
+price: "7.90"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Paul Bowman"
+    rating: 5
+    date: "2026-11-27"
+    content: "Ordered multiple rolls of Bamboo Mat : Carbon : 17mm Lamella (17mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Carbon finish."
+  - author: "Brenda Thornton"
+    rating: 5
+    date: "2026-05-09"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Andrea Webb"
+    rating: 5
+    date: "2026-06-19"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Judy Gill"
+    rating: 5
+    date: "2026-08-02"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

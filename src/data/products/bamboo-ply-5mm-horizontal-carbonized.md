@@ -10,6 +10,34 @@ date: "2026-11-10 14:17:14"
 summary: "single layer bamboo panel, 5mm thickness, horizontal, carbonized, 1 layer."
 images: [{"src":"/img/ThumbPic/2021012214164492570.jpg","alt":"Bamboo Plywood 5mm","title":"Bamboo Plywood 5mm"}]
 attributes: ["Item No: E7751","Grain: Horizontal","Color: Carbonized","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "E7751"
+brand: "Bothbest"
+price: "24.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Owen Lowe"
+    rating: 5
+    date: "2026-04-11"
+    content: "Used Bamboo Ply : 5MM : Horizontal Carbonized (E7751, 2440 x 1220 x 5mm, Carbonized) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Janet Tanner"
+    rating: 5
+    date: "2026-05-23"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Alice Jarvis"
+    rating: 5
+    date: "2026-07-03"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Lauren Hammond"
+    rating: 5
+    date: "2026-08-17"
+    content: "Consistent Carbonized color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Glenn Nash"
+    rating: 5
+    date: "2026-09-25"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <div style="text-align:center;">

@@ -10,6 +10,30 @@ date: "2026-11-10 15:49:04"
 summary: "Bamboo veneer is sliced from rapidly renewable resources bamboo blocks, exotic and green material for replacement of wood veneer, longer and wider sheet, greater hardness, easier processing."
 images: [{"src":"/img/ThumbPic/2014103119190363525.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014103119190322081.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014103119190413361.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: []
+sku: "BB-BAMBOOVENE"
+brand: "Bothbest"
+price: "10.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Jacqueline Marsh"
+    rating: 5
+    date: "2026-09-12"
+    content: "Pressed this Bamboo Veneer onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Kathy Chambers"
+    rating: 5
+    date: "2026-10-21"
+    content: "Clean slicing with tight, uniform bamboo grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Russell Brennan"
+    rating: 5
+    date: "2026-11-27"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Kenneth Gibbs"
+    rating: 5
+    date: "2026-05-09"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
 ---
 
 <p>

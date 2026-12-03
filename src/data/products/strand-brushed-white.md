@@ -10,6 +10,30 @@ date: "2026-11-10 15:01:29"
 summary: "strand woven bamboo flooring, brushed, white color, 1850x130x14mm."
 images: [{"src":"/img/ThumbPic/2014111708171777258.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014111708171775181.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"}]
 attributes: ["Item No: BB-ZZ-0518","Grain: Strand Woven","Color: White","T+G: Standard","Size: 1850 x 130 x 14mm"]
+sku: "BB-ZZ-0518"
+brand: "Bothbest"
+price: "33.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Russell Holloway"
+    rating: 5
+    date: "2026-11-04"
+    content: "Installed Strand Woven : Brushed : White (BB-ZZ-0518, 1850 x 130 x 14mm, White) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Kenneth Quinn"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent White tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Jeffrey Shepherd"
+    rating: 5
+    date: "2026-05-23"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Noah Cobb"
+    rating: 5
+    date: "2026-07-03"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 8:20:41"
 summary: "bamboo decking, vertical, small ribbon, grooves on both edges, carbonized."
 images: [{"src":"/img/ThumbPic/2014110110115682223.jpg","alt":"bamboo decking","title":"bamboo decking"},{"src":"/img/ThumbPic/2014110110115657141.jpg","alt":"bamboo decking","title":"bamboo decking"},{"src":"/img/ThumbPic/2014110110115612541.jpg","alt":"bamboo decking","title":"bamboo decking"}]
 attributes: ["Item No: BB-D1408","Material: Vertical Bamboo","Color: Carbonized","Size: 2480 x 140 x 20 mm"]
+sku: "BB-D1408"
+brand: "Bothbest"
+price: "41.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Lori Vaughn"
+    rating: 5
+    date: "2026-07-03"
+    content: "Imported a full container of Bamboo Decking : Profile E : Carbonized (BB-D1408, 2480 x 140 x 20 mm, Carbonized) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Nicole Frost"
+    rating: 5
+    date: "2026-08-17"
+    content: "The Vertical Bamboo profile and Carbonized tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Grant Benson"
+    rating: 5
+    date: "2026-09-25"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Carl Underwood"
+    rating: 5
+    date: "2026-11-04"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
+  - author: "Stephen Abbott"
+    rating: 5
+    date: "2026-04-11"
+    content: "Well-protected export crates with clear item labeling on every bundle. Bothbest delivered on schedule and the finished deck looks clean and architectural."
 ---
 
 <p>

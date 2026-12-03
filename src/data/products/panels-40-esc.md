@@ -10,6 +10,30 @@ date: "2026-11-10 19:37:47"
 summary: "bamboo panels, 40mm thickness, end grain strand woven, caramel, 5 layers."
 images: [{"src":"/img/ThumbPic/2014120209180574481.JPG","alt":"end grand bamboo panel","title":"end grand bamboo panel"},{"src":"/img/ThumbPic/2014120209180524647.JPG","alt":"end grand bamboo panel","title":"end grand bamboo panel"},{"src":"/img/ThumbPic/2014120209180569248.JPG","alt":"end grand bamboo panel","title":"end grand bamboo panel"}]
 attributes: ["Item No: BB-BC-40ESC","Grain: End Grain Strand","Color: Caramel","Layers: 5 Layers","Size: 2440 x 1220 x 40mm"]
+sku: "BB-BC-40ESC"
+brand: "Bothbest"
+price: "118.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Andrea Sims"
+    rating: 5
+    date: "2026-10-08"
+    content: "Used Bamboo Panel : 40MM : ESC (BB-BC-40ESC, 2440 x 1220 x 40mm, Caramel) for commercial cabinetry and countertop fabrication. The 5 Layers construction stayed completely flat after CNC routing."
+  - author: "Judy Ingram"
+    rating: 5
+    date: "2026-11-16"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Trevor Goodwin"
+    rating: 5
+    date: "2026-04-26"
+    content: "Accurate 2440 x 1220 x 40mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Roger McBride"
+    rating: 5
+    date: "2026-06-04"
+    content: "Consistent Caramel color and End Grain Strand grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

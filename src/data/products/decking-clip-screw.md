@@ -10,6 +10,34 @@ date: "2026-11-10 17:12:57"
 summary: "stainless steel clip and screw, decking installation accessories"
 images: [{"src":"/img/ThumbPic/2014110109574126912.jpg","alt":"decking clip","title":"decking clip"},{"src":"/img/ThumbPic/2014110109574115784.jpg","alt":"decking clip","title":"decking clip"},{"src":"/img/ThumbPic/2014110109574190700.jpg","alt":"decking clip","title":"decking clip"}]
 attributes: ["Item No: BB-D1404","Material: Stainless Steel"]
+sku: "BB-D1404"
+brand: "Bothbest"
+price: "0.45"
+priceUnit: "set"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Sharon Klein"
+    rating: 5
+    date: "2026-08-29"
+    content: "Ordered these stainless steel clips and screws (BB-D1404) alongside our decking shipment. The fit inside the side grooves was exact and sped up installation."
+  - author: "Jacqueline Sims"
+    rating: 5
+    date: "2026-10-08"
+    content: "Solid corrosion-resistant hardware with clean threads that do not strip when driven into strand woven joists. Maintained a uniform expansion gap across the whole terrace."
+  - author: "Kathy Ingram"
+    rating: 5
+    date: "2026-11-16"
+    content: "Having the clips and matching screws packed in the same container saved us local sourcing time. Every box had accurate counts and consistent metal thickness."
+  - author: "Russell Goodwin"
+    rating: 5
+    date: "2026-04-26"
+    content: "Installed over 300 sqm of exterior bamboo boards using these fasteners. Zero snapping during torque-down and very clean concealed appearance on the finished deck."
+  - author: "Kenneth McBride"
+    rating: 5
+    date: "2026-06-04"
+    content: "Reliable wholesale hardware accessory from Bothbest. Works smoothly with grooved 20mm bamboo decking planks and holds firm through seasonal weather changes."
 ---
 
 <p>

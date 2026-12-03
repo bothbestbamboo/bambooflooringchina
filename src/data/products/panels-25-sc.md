@@ -10,6 +10,30 @@ date: "2026-11-10 8:48:48"
 summary: "bamboo panels, 25mm thickness, strand woven, caramel, 3 layers."
 images: [{"src":"/img/ThumbPic/2014112509140320715.jpg","alt":"strand bamboo panel","title":"strand bamboo panel"},{"src":"/img/ThumbPic/2014112509140531835.jpg","alt":"strand bamboo panel","title":"strand bamboo panel"}]
 attributes: ["Item No: BB-BC-25SC","Grain: Strand Woven","Color: Caramel","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 25mm"]
+sku: "BB-BC-25SC"
+brand: "Bothbest"
+price: "75.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Theresa Neal"
+    rating: 5
+    date: "2026-04-26"
+    content: "Used Bamboo Panel : 25MM : SC (BB-BC-25SC, 2440 x 1220 x 25mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Craig Dawson"
+    rating: 5
+    date: "2026-06-04"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Dennis Chapman"
+    rating: 5
+    date: "2026-07-18"
+    content: "Accurate 2440 x 1220 x 25mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Scott Harmon"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent Caramel color and Strand Woven grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

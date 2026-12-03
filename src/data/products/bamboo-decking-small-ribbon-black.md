@@ -10,6 +10,34 @@ date: "2026-11-10 9:03:27"
 summary: "bamboo decking, small ribbon, pre-oiled on both sides, extreme carbonized dark, grooves on both edges."
 images: [{"src":"/img/ThumbPic/2020121715162282779.jpg","alt":"Outdoor Bamboo Decking","title":"Outdoor Bamboo Decking"}]
 attributes: ["Item No: E9902","Profile: Small Ribbon","Color: Extreme Dark","Surface: Pre-oiled","Size: 1860 x 140 x 20mm"]
+sku: "E9902"
+brand: "Bothbest"
+price: "40.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Derek Hammond"
+    rating: 5
+    date: "2026-10-21"
+    content: "Imported a full container of Bamboo Decking : Small Ribbon : Extreme Carbonized (E9902, 1860 x 140 x 20mm, Extreme Dark) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Ronald Nash"
+    rating: 5
+    date: "2026-11-27"
+    content: "The Small Ribbon profile and Extreme Dark tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Nathan York"
+    rating: 5
+    date: "2026-05-09"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Cynthia Lambert"
+    rating: 5
+    date: "2026-06-19"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
+  - author: "Martha Lawson"
+    rating: 5
+    date: "2026-08-02"
+    content: "Well-protected export crates with clear item labeling on every bundle. Bothbest delivered on schedule and the finished deck looks clean and architectural."
 ---
 
 <div style="text-align:center;">

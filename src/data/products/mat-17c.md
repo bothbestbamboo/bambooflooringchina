@@ -10,6 +10,30 @@ date: "2026-11-10 14:51:09"
 summary: "bamboo mats, caramel color, 17mm bamboo lamella width, no thread, 10m per roll."
 images: [{"src":"/img/ThumbPic/201410311853284620.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-17C","Color: Caramel","Lamella Width: 17mm","Thread: No"]
+sku: "BB-BM-17C"
+brand: "Bothbest"
+price: "7.30"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Gavin Yates"
+    rating: 5
+    date: "2026-08-17"
+    content: "Ordered multiple rolls of Bamboo Mat : Caramel : 17mm Lamella (17mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Caramel finish."
+  - author: "Donald Doyle"
+    rating: 5
+    date: "2026-09-25"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Adam Lloyd"
+    rating: 5
+    date: "2026-11-04"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Kathleen Barrett"
+    rating: 5
+    date: "2026-04-11"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

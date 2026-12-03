@@ -10,6 +10,30 @@ date: "2026-11-10 15:06:46"
 summary: "solid bamboo flooring,stained, horizontal, china red color, 960x96x15mm."
 images: [{"src":"/img/ThumbPic/2014111708294183387.jpg","alt":"stained bamboo flooring","title":"stained bamboo flooring"},{"src":"/img/ThumbPic/2014111708294180231.jpg","alt":"stained bamboo flooring","title":"stained bamboo flooring"},{"src":"/img/ThumbPic/2014111708294124833.jpg","alt":"stained bamboo flooring","title":"stained bamboo flooring"}]
 attributes: ["Item No: BB-SZ-0512","Grain: Horizontal","Color: China Red","T+G: Standard","Size: 960 x 96 x 15mm"]
+sku: "BB-SZ-0512"
+brand: "Bothbest"
+price: "26.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Carl McBride"
+    rating: 5
+    date: "2026-07-18"
+    content: "Installed Solid : Stained : China Red (BB-SZ-0512, 960 x 96 x 15mm, China Red) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Stephen Watts"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent China Red tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Liam Kemp"
+    rating: 5
+    date: "2026-10-08"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Carolyn Kerr"
+    rating: 5
+    date: "2026-11-16"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

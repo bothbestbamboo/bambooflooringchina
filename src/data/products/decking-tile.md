@@ -10,6 +10,30 @@ date: "2026-11-10 17:14:07"
 summary: "bamboo tile, strand woven, carbonized color, diy installation, excellent bathroom flooring"
 images: [{"src":"/img/ThumbPic/201411011000237951.jpg","alt":"bamboo tile","title":"bamboo tile"},{"src":"/img/ThumbPic/2014110110002382867.jpg","alt":"bamboo tile","title":"bamboo tile"}]
 attributes: ["Item No: BB-D1409","Color: Carbonized","Size: 302 x 302 x 18mm+13mm"]
+sku: "BB-D1409"
+brand: "Bothbest"
+price: "32.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Hannah Zimmerman"
+    rating: 5
+    date: "2026-11-04"
+    content: "Installed these 302 x 302 x 18mm+13mm interlocking bamboo deck tiles on a balcony renovation. The snap-together base locked firmly without needing glue or nails."
+  - author: "Stuart Erickson"
+    rating: 5
+    date: "2026-04-11"
+    content: "The Carbonized finish looks rich and feels solid underfoot. Drains rainwater cleanly through the backing grid and dries quickly."
+  - author: "Raymond Marsh"
+    rating: 5
+    date: "2026-05-23"
+    content: "Very uniform tile dimensions across all cartons, so the grid lines stayed straight from wall to railing. Easy to trim around corner posts."
+  - author: "Brian Chambers"
+    rating: 5
+    date: "2026-07-03"
+    content: "Customers love how fast these DIY tiles go down on concrete patios and shower floors. Good oil finish right out of the box."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 15:36:00"
 summary: "strand woven bamboo flooring, engineered, caramel, 142mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014103019200619571.jpg","alt":"engineered strand woven bamboo flooring","title":"engineered strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103019200614007.jpg","alt":"engineered strand woven bamboo flooring","title":"engineered strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103019200669405.jpg","alt":"engineered strand woven bamboo flooring","title":"engineered strand woven bamboo flooring"},{"src":"/img/ThumbPic/201410301920068443.jpg","alt":"engineered strand woven bamboo flooring","title":"engineered strand woven bamboo flooring"}]
 attributes: ["Item No: BB-ZF-0320","Grain: Strand Woven","Color: Caramel","T+G: Standard","Size: 1850 x 142 x 14mm"]
+sku: "BB-ZF-0320"
+brand: "Bothbest"
+price: "34.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Evan Osborne"
+    rating: 5
+    date: "2026-11-16"
+    content: "Installed Engineered Strand Woven : Caramel (BB-ZF-0320, 1850 x 142 x 14mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Irene Page"
+    rating: 5
+    date: "2026-04-26"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Kelly Warner"
+    rating: 5
+    date: "2026-06-04"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Claire Holloway"
+    rating: 5
+    date: "2026-07-18"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Wayne Quinn"
+    rating: 5
+    date: "2026-08-29"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

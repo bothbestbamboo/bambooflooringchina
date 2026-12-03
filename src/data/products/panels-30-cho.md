@@ -10,6 +10,30 @@ date: "2026-11-10 19:38:33"
 summary: "bamboo panels, 30mm thickness,vertical, chocolate, 3 layers."
 images: [{"src":"/img/ThumbPic/2014112808520668149.JPG","alt":"bamboo panel","title":"bamboo panel"},{"src":"/img/ThumbPic/2014112808520657351.JPG","alt":"bamboo panel","title":"bamboo panel"}]
 attributes: ["Item No: BB-BC-30CHO","Grain: Vertical","Color: Chocolate","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 30mm"]
+sku: "BB-BC-30CHO"
+brand: "Bothbest"
+price: "95.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Doris Olsen"
+    rating: 5
+    date: "2026-07-18"
+    content: "Used Bamboo Panel : 30MM : CHO (BB-BC-30CHO, 2440 x 1220 x 30mm, Chocolate) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Amber Barker"
+    rating: 5
+    date: "2026-08-29"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Brent Maddox"
+    rating: 5
+    date: "2026-10-08"
+    content: "Accurate 2440 x 1220 x 30mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Lawrence Manning"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent Chocolate color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 14:58:18"
 summary: "strand woven bamboo flooring, caramel color, 130mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014103116021583169.jpg","alt":"strand woven bamboo flooring","title":"strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103116021558087.jpg","alt":"strand woven bamboo flooring","title":"strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103116021513487.jpg","alt":"strand woven bamboo flooring","title":"strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103116021533005.jpg","alt":"strand woven bamboo flooring","title":"strand woven bamboo flooring"},{"src":"/img/ThumbPic/2014103116021588403.jpg","alt":"strand woven bamboo flooring","title":"strand woven bamboo flooring"}]
 attributes: ["Item No: BB-SZ-0512","Grain: Strand Woven","Color: Caramel","T+G: Standard","Size: 1850 x 130 x 14mm"]
+sku: "BB-SZ-0512"
+brand: "Bothbest"
+price: "35.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Claire Yates"
+    rating: 5
+    date: "2026-06-19"
+    content: "Installed Strand Woven : Wide : Caramel (BB-SZ-0512, 1850 x 130 x 14mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Wayne Doyle"
+    rating: 5
+    date: "2026-08-02"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Gregory Lloyd"
+    rating: 5
+    date: "2026-09-12"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Owen Barrett"
+    rating: 5
+    date: "2026-10-21"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

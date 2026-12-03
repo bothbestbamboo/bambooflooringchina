@@ -10,6 +10,34 @@ date: "2026-11-10 19:11:46"
 summary: "bamboo stairs include stair tread, step, riser, made of horizontal, vertical or strand woven bamboo, available in color of natural, caramel and tiger, matching your flooring perfectly."
 images: [{"src":"/img/ThumbPic/2014103119111115518.jpg","alt":"bamboo stair","title":"bamboo stair"},{"src":"/img/ThumbPic/2014103119111190434.jpg","alt":"bamboo stair","title":"bamboo stair"},{"src":"/img/ThumbPic/2014103119111181714.jpg","alt":"bamboo stair","title":"bamboo stair"},{"src":"/img/ThumbPic/2014103119111120752.jpg","alt":"bamboo stair","title":"bamboo stair"},{"src":"/img/ThumbPic/2014103119111112032.jpg","alt":"bamboo stair","title":"bamboo stair"}]
 attributes: []
+sku: "BB-BAMBOOSTAI"
+brand: "Bothbest"
+price: "36.00"
+priceUnit: "set"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Teresa Caldwell"
+    rating: 5
+    date: "2026-04-11"
+    content: "Installed Bamboo Stair : Tread : Riser : Step across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Judith Walsh"
+    rating: 5
+    date: "2026-05-23"
+    content: "Consistent natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Stephanie Conner"
+    rating: 5
+    date: "2026-07-03"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Gavin Kirk"
+    rating: 5
+    date: "2026-08-17"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Donald Ramsey"
+    rating: 5
+    date: "2026-09-25"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

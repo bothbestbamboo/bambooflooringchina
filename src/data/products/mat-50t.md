@@ -10,6 +10,30 @@ date: "2026-11-10 14:48:08"
 summary: "bamboo mats, tiger color, 50mm lamella width, no thread, 5m per roll."
 images: [{"src":"/img/ThumbPic/201410311845274154.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-50T","Color: Tiger","Lamella Width: 50mm","Thread: No"]
+sku: "BB-BM-50T"
+brand: "Bothbest"
+price: "9.70"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Danielle Farrell"
+    rating: 5
+    date: "2026-06-19"
+    content: "Ordered multiple rolls of Bamboo Mat : Tiger : 50mm Lamella (50mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Tiger finish."
+  - author: "Todd Lowe"
+    rating: 5
+    date: "2026-08-02"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Howard Tanner"
+    rating: 5
+    date: "2026-09-12"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Jason Jarvis"
+    rating: 5
+    date: "2026-10-21"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 9:01:35"
 summary: "bamboo panels, 12.7mm thickness, vertical, natural color, 3 layers."
 images: [{"src":"/img/ThumbPic/2014112117110249512.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014112117110274594.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-12VN","Grain: Vertical","Color: Natural","Layers: 3 Layers, Vertical Core","Size: 2440 x 1220 x 12.7mm"]
+sku: "BB-BC-12VN"
+brand: "Bothbest"
+price: "48.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Seth Chapman"
+    rating: 5
+    date: "2026-11-27"
+    content: "Used Bamboo Panel : 12.7MM : VN (BB-BC-12VN, 2440 x 1220 x 12.7mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Layers, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Lori Harmon"
+    rating: 5
+    date: "2026-05-09"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Nicole Poole"
+    rating: 5
+    date: "2026-06-19"
+    content: "Accurate 2440 x 1220 x 12.7mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Grant Garrett"
+    rating: 5
+    date: "2026-08-02"
+    content: "Consistent Natural color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

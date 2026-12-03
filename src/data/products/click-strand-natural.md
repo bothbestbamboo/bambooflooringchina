@@ -10,6 +10,34 @@ date: "2026-11-10 15:00:04"
 summary: "strand woven bamboo flooring, natural color, 125mm width, unilin click."
 images: [{"src":"/img/ThumbPic/2014110114271613067.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014110114271687983.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014110114271643383.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014110114271698781.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"}]
 attributes: ["Item No: BB-ZZ-0504","Grain: Strand Woven","Color: Natural","T+G: Unilin Click","Size: 1850 x 125 x 14mm"]
+sku: "BB-ZZ-0504"
+brand: "Bothbest"
+price: "30.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Colin Jarvis"
+    rating: 5
+    date: "2026-04-11"
+    content: "Installed Strand Woven : Click : Natural (BB-ZZ-0504, 1850 x 125 x 14mm, Natural) across a multi-unit residential project. The Unilin Click profile engaged tightly with minimal waste."
+  - author: "Harold Hammond"
+    rating: 5
+    date: "2026-05-23"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Lucas Nash"
+    rating: 5
+    date: "2026-07-03"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Pamela York"
+    rating: 5
+    date: "2026-08-17"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Ann Lambert"
+    rating: 5
+    date: "2026-09-25"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

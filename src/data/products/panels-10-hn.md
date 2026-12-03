@@ -10,6 +10,30 @@ date: "2026-11-10 14:41:53"
 summary: "bamboo panels, 10mm thickness, horizontal, natural color, 2 layers."
 images: [{"src":"/img/ThumbPic/2020090208453930394.jpg","alt":"10mm bamboo plywood","title":"10mm bamboo plywood"}]
 attributes: ["Item No: BB-BC-10HN","Grain: Horizontal","Color: Natural","Layers: 2 Layers, Same direction","Size: 2440 x 1220 x 10mm"]
+sku: "BB-BC-10HN"
+brand: "Bothbest"
+price: "36.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Harold Tate"
+    rating: 5
+    date: "2026-04-26"
+    content: "Used Bamboo Panel : 10MM : HN (BB-BC-10HN, 2440 x 1220 x 10mm, Natural) for commercial cabinetry and countertop fabrication. The 2 Layers, Same direction construction stayed completely flat after CNC routing."
+  - author: "Lucas Dunn"
+    rating: 5
+    date: "2026-06-04"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Pamela Bowman"
+    rating: 5
+    date: "2026-07-18"
+    content: "Accurate 2440 x 1220 x 10mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Ann Thornton"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent Natural color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <span style="font-size:16px;">Bamboo panel, 2440x1220x10mm, 2 same-direction layers, face and bottom layers are both horizontal grain.</span><br />

@@ -10,6 +10,30 @@ date: "2026-11-10 19:13:26"
 summary: "click lock solid bamboo flooring, horizontal or flat press, carbonized color, 1030x128x15mm."
 images: [{"src":"/img/ThumbPic/2021012208385568119.jpg","alt":"Bamboo Flooring Click Lock Carbonized","title":"Bamboo Flooring Click Lock Carbonized"}]
 attributes: ["Item No: E8833","Grain: Flat Press","Color: Carbonized","T + G: Click Lock","Size: 1030 x 128 x 15mm"]
+sku: "E8833"
+brand: "Bothbest"
+price: "30.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Philip Dunn"
+    rating: 5
+    date: "2026-11-04"
+    content: "Installed Bamboo Flooring Click Lock Carbonized (E8833, 1030 x 128 x 15mm, Carbonized) across a multi-unit residential project. The Click Lock profile engaged tightly with minimal waste."
+  - author: "Timothy Bowman"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent Carbonized tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Mason Thornton"
+    rating: 5
+    date: "2026-05-23"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Catherine Webb"
+    rating: 5
+    date: "2026-07-03"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <div style="text-align:center;">

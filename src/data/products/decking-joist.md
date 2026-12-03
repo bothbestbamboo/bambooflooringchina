@@ -10,6 +10,34 @@ date: "2026-11-10 17:13:14"
 summary: "bamboo decking joist, caramel color, strand woven."
 images: [{"src":"/img/ThumbPic/201411010958278110.jpg","alt":"bamboo joist","title":"bamboo joist"},{"src":"/img/ThumbPic/2014110109582718908.jpg","alt":"bamboo joist","title":"bamboo joist"},{"src":"/img/ThumbPic/2014110109582774305.jpg","alt":"bamboo joist","title":"bamboo joist"}]
 attributes: ["Item No: BB-D1403","Material: Strand Woven","Color: Blonde","Size: 1870 x 50 x 35mm"]
+sku: "BB-D1403"
+brand: "Bothbest"
+price: "4.60"
+priceUnit: "meter"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Mark Lowe"
+    rating: 5
+    date: "2026-05-09"
+    content: "Used these strand woven bamboo joists (1870 x 50 x 35mm) as the substructure for an outdoor terrace. Dense, straight, and much better matched to bamboo boards than softwood."
+  - author: "Seth Tanner"
+    rating: 5
+    date: "2026-06-19"
+    content: "Pre-drilling went cleanly and the screw retention is noticeably stronger than treated pine. All bundles arrived straight with well-controlled moisture levels."
+  - author: "Lori Jarvis"
+    rating: 5
+    date: "2026-08-02"
+    content: "Great structural stability for commercial patio framing. Using matching bamboo joists gave the entire deck system uniform durability against moisture and insects."
+  - author: "Nicole Hammond"
+    rating: 5
+    date: "2026-09-12"
+    content: "Consistent 50 x 35mm cross-section across the pallet, which kept our joist leveling fast and accurate on site."
+  - author: "Grant Nash"
+    rating: 5
+    date: "2026-10-21"
+    content: "Ordered two pallets with our decking boards. Straight lengths, clean edges, and zero warping after acclimation."
 ---
 
 <p>

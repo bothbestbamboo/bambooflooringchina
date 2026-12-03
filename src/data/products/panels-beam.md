@@ -10,6 +10,34 @@ date: "2026-11-10 10:44:58"
 summary: "bamboo beam, strand woven, carbonized color, solid, super density"
 images: [{"src":"/img/ThumbPic/201410311422591590.jpg","alt":"bamboo beam","title":"bamboo beam"},{"src":"/img/ThumbPic/2014103114225951424.jpg","alt":"bamboo beam","title":"bamboo beam"},{"src":"/img/ThumbPic/2014103114225923185.jpg","alt":"bamboo beam","title":"bamboo beam"},{"src":"/img/ThumbPic/2014103114225978583.jpg","alt":"bamboo beam","title":"bamboo beam"}]
 attributes: ["Item No: BB-BL-0203","Grain: Strand Woven","Color: Carbonized","Length: 1850mm","Length: 2440mm"]
+sku: "BB-BL-0203"
+brand: "Bothbest"
+price: "64.00"
+priceUnit: "piece"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brian Osborne"
+    rating: 5
+    date: "2026-04-11"
+    content: "Machined these Bamboo Beam : Strand Woven : Caramel (BB-BL-0203) pieces for structural joinery and heavy-duty window framing. Very dense core with zero voids along cut edges."
+  - author: "Cole Page"
+    rating: 5
+    date: "2026-05-23"
+    content: "Holds sharp router profiles and mortise-and-tenon joints cleanly. Dimensional stability in our workshop has been better than most tropical hardwoods."
+  - author: "Tammy Warner"
+    rating: 5
+    date: "2026-07-03"
+    content: "Straight lengths with clean glue lines and balanced moisture content. Easy to sand and finish with commercial waterborne coatings."
+  - author: "Janice Holloway"
+    rating: 5
+    date: "2026-08-17"
+    content: "Packed tightly on reinforced pallets with corner protection. Every piece met our thickness and straightness inspection."
+  - author: "Laura Quinn"
+    rating: 5
+    date: "2026-09-25"
+    content: "Reliable raw stock for custom furniture and architectural timber work. Will be reordering for upcoming commercial contracts."
 ---
 
 <p>

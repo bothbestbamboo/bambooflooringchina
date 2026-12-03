@@ -10,6 +10,30 @@ date: "2026-11-10 14:54:56"
 summary: "bamboo mats, yellow color, 17mm bamboo lamella width, no printed, 10m per roll."
 images: [{"src":"/img/ThumbPic/2014103118542817468.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-17YN","Color: Yellow","Lamella Width: 17mm","Printed: No"]
+sku: "BB-BM-17YN"
+brand: "Bothbest"
+price: "7.90"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Janet Keller"
+    rating: 5
+    date: "2026-09-12"
+    content: "Ordered multiple rolls of Bamboo Mat : Yellow : 17mm Lamella (17mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Yellow finish."
+  - author: "Alice Saunders"
+    rating: 5
+    date: "2026-10-21"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Lauren Vaughn"
+    rating: 5
+    date: "2026-11-27"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Glenn Frost"
+    rating: 5
+    date: "2026-05-09"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

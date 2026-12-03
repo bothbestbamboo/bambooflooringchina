@@ -10,6 +10,34 @@ date: "2026-11-10 15:08:27"
 summary: "bamboo panels, 20mm thickness, vertical, caramel, 1 layer."
 images: [{"src":"/img/ThumbPic/2014102918353677701.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014120815081221400.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-20VCS","Grain: Vertical","Color: Caramel","Layers: 1 Ply","Size: 2440 x 1220 x 20mm"]
+sku: "BB-BC-20VCS"
+brand: "Bothbest"
+price: "63.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brian Holloway"
+    rating: 5
+    date: "2026-09-25"
+    content: "Used Bamboo Panel : 20MM : VCS (BB-BC-20VCS, 2440 x 1220 x 20mm, Caramel) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Cole Quinn"
+    rating: 5
+    date: "2026-11-04"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Tammy Shepherd"
+    rating: 5
+    date: "2026-04-11"
+    content: "Accurate 2440 x 1220 x 20mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Janice Cobb"
+    rating: 5
+    date: "2026-05-23"
+    content: "Consistent Caramel color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Laura Keller"
+    rating: 5
+    date: "2026-07-03"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

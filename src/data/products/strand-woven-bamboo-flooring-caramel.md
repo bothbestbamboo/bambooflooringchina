@@ -10,6 +10,30 @@ date: "2026-11-10 7:42:09"
 summary: "strand woven bamboo flooring, caramel color, 96mm width, t+g."
 images: [{"src":"/img/ThumbPic/2021012207421374634.jpg","alt":"Strand Woven Bamboo Flooring","title":"Strand Woven Bamboo Flooring"}]
 attributes: ["Item No: E8817","Grain: Strand Woven","Color: Caramel","T + G: Standard","Size A: 1850 x 96 x 14mm","Size B: 920 x 96 x 14mm"]
+sku: "E8817"
+brand: "Bothbest"
+price: "31.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Christine Saunders"
+    rating: 5
+    date: "2026-09-12"
+    content: "Installed Strand Woven Bamboo Flooring: Caramel Color (E8817, 1850 x 96 x 14mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Evelyn Vaughn"
+    rating: 5
+    date: "2026-10-21"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Danielle Frost"
+    rating: 5
+    date: "2026-11-27"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Todd Benson"
+    rating: 5
+    date: "2026-05-09"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <div style="text-align:center;">

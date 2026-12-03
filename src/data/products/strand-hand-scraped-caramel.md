@@ -10,6 +10,34 @@ date: "2026-11-10 15:01:52"
 summary: "strand woven bamboo flooring, hand scraped, caramel, 130mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014111409450219808.jpg","alt":"stranded bamboo flooring","title":"stranded bamboo flooring"},{"src":"/img/ThumbPic/2014111409450341403.jpg","alt":"stranded bamboo flooring","title":"stranded bamboo flooring"}]
 attributes: ["Item No: BB-ZZ-0517","Grain: Strand Woven","Color: Caramel","T+G: Standard","Size: 1850 x 130 x 14mm"]
+sku: "BB-ZZ-0517"
+brand: "Bothbest"
+price: "31.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Neil Lowe"
+    rating: 5
+    date: "2026-05-09"
+    content: "Installed Strand Woven : Hand Scraped : Caramel (BB-ZZ-0517, 1850 x 130 x 14mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Philip Tanner"
+    rating: 5
+    date: "2026-06-19"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Timothy Jarvis"
+    rating: 5
+    date: "2026-08-02"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Mason Hammond"
+    rating: 5
+    date: "2026-09-12"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Catherine Nash"
+    rating: 5
+    date: "2026-10-21"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

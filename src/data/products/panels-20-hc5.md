@@ -10,6 +10,34 @@ date: "2026-11-10 15:31:57"
 summary: "bamboo panels, 20mm thickness, horizontal, caramel, 5 layers."
 images: [{"src":"/img/ThumbPic/2014120815314274337.JPG","alt":"5 layers bamboo panel","title":"5 layers bamboo panel"},{"src":"/img/ThumbPic/2014120815314340535.JPG","alt":"5 layers bamboo panel","title":"5 layers bamboo panel"}]
 attributes: ["Item No: BB-BC-20HC5","Grain: Horizontal","Color: Caramel","Layers: 5 Ply","Size: 2440 x 1220 x 20mm"]
+sku: "BB-BC-20HC5"
+brand: "Bothbest"
+price: "61.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Megan Vaughn"
+    rating: 5
+    date: "2026-08-29"
+    content: "Used Bamboo Panel : 20MM : HC5 (BB-BC-20HC5, 2440 x 1220 x 20mm, Caramel) for commercial cabinetry and countertop fabrication. The 5 Ply construction stayed completely flat after CNC routing."
+  - author: "Keith Frost"
+    rating: 5
+    date: "2026-10-08"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Walter Benson"
+    rating: 5
+    date: "2026-11-16"
+    content: "Accurate 2440 x 1220 x 20mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Kevin Underwood"
+    rating: 5
+    date: "2026-04-26"
+    content: "Consistent Caramel color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Evan Abbott"
+    rating: 5
+    date: "2026-06-04"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

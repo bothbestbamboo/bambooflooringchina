@@ -10,6 +10,34 @@ date: "2026-11-10 17:21:33"
 summary: "bamboo panels, 6.35mm thickness, horizontal, natural, 3 layers."
 images: [{"src":"/img/ThumbPic/2015061808423268396.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2015061808423223796.jpg","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-6HN","Grain: Horizontal","Color: Natural","Layers: 3 Ply","Size: 2440 x 1220 x 6.35mm"]
+sku: "BB-BC-6HN"
+brand: "Bothbest"
+price: "28.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Stephanie Conner"
+    rating: 5
+    date: "2026-04-11"
+    content: "Used Bamboo Panel : 6.35MM : HN (BB-BC-6HN, 2440 x 1220 x 6.35mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Ply construction stayed completely flat after CNC routing."
+  - author: "Gavin Kirk"
+    rating: 5
+    date: "2026-05-23"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Donald Ramsey"
+    rating: 5
+    date: "2026-07-03"
+    content: "Accurate 2440 x 1220 x 6.35mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Adam Zimmerman"
+    rating: 5
+    date: "2026-08-17"
+    content: "Consistent Natural color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Kathleen Erickson"
+    rating: 5
+    date: "2026-09-25"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

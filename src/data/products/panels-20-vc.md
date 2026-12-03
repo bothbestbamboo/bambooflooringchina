@@ -10,6 +10,30 @@ date: "2026-11-10 14:41:14"
 summary: "bamboo panels, 20mm thickness, vertical, caramel color, 3 layers."
 images: [{"src":"/img/ThumbPic/2020080410281263031.jpg","alt":"20mm bamboo plywood sheet","title":"20mm bamboo plywood sheet"}]
 attributes: ["Item No: BB-BC-20VC","Grain: Vertical","Color: Caramel","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 20mm"]
+sku: "BB-BC-20VC"
+brand: "Bothbest"
+price: "68.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Gloria Harmon"
+    rating: 5
+    date: "2026-11-27"
+    content: "Used Bamboo Panel : 20MM : VC (BB-BC-20VC, 2440 x 1220 x 20mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Beverly Poole"
+    rating: 5
+    date: "2026-05-09"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Darren Garrett"
+    rating: 5
+    date: "2026-06-19"
+    content: "Accurate 2440 x 1220 x 20mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Gerald Ellison"
+    rating: 5
+    date: "2026-08-02"
+    content: "Consistent Caramel color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

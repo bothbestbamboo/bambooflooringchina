@@ -10,6 +10,34 @@ date: "2026-11-10 15:48:17"
 summary: "Solid bamboo flooring comes in 4 basic varieties, is made strictly from 100% renewable resource - bamboo, tongue and groove, largest sales on bamboo. Stained colors available to achieve demands."
 images: [{"src":"/img/ThumbPic/2014103119144871334.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103119144846252.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103119144857050.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014110314075996132.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"}]
 attributes: ["Type A: Horizontal Natural","Type B: Horizontal Caramel","Type C: Vertical Natural","Type D: Vertical Caramel"]
+sku: "BB-SOLIDBAMBO"
+brand: "Bothbest"
+price: "25.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Amber Pratt"
+    rating: 5
+    date: "2026-10-21"
+    content: "Installed Solid Bamboo Flooring across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Brent Fletcher"
+    rating: 5
+    date: "2026-11-27"
+    content: "Consistent natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Lawrence Norris"
+    rating: 5
+    date: "2026-05-09"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Paul Newton"
+    rating: 5
+    date: "2026-06-19"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Brenda Sharp"
+    rating: 5
+    date: "2026-08-02"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

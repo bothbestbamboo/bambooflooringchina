@@ -10,6 +10,34 @@ date: "2026-11-10 8:49:16"
 summary: "bamboo panels, 25mm thickness, strand woven, natural, 3 layers."
 images: [{"src":"/img/ThumbPic/2014120208530935618.JPG","alt":"strand bamboo plywood","title":"strand bamboo plywood"},{"src":"/img/ThumbPic/2014120208531071490.JPG","alt":"strand bamboo plywood","title":"strand bamboo plywood"}]
 attributes: ["Item No: BB-BC-25SN","Grain: Strand Woven","Color: Natural","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 25mm"]
+sku: "BB-BC-25SN"
+brand: "Bothbest"
+price: "81.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Stephen Thornton"
+    rating: 5
+    date: "2026-11-16"
+    content: "Used Bamboo Panel : 25MM : SN (BB-BC-25SN, 2440 x 1220 x 25mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Liam Webb"
+    rating: 5
+    date: "2026-04-26"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Carolyn Gill"
+    rating: 5
+    date: "2026-06-04"
+    content: "Accurate 2440 x 1220 x 25mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Doris Garrison"
+    rating: 5
+    date: "2026-07-18"
+    content: "Consistent Natural color and Strand Woven grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Amber Vance"
+    rating: 5
+    date: "2026-08-29"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

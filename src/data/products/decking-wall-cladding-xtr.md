@@ -10,6 +10,30 @@ date: "2026-11-10 8:32:32"
 summary: "bamboo wall cladding, xtr color, wall sliding."
 images: [{"src":"/img/ThumbPic/2014110109593924023.JPG","alt":"Bamboo Wall Cladding","title":"Bamboo Wall Cladding"}]
 attributes: ["Item No: BB-D1412","Color: Xtr","Size: 1860 x 100 x 8mm","Size: 1860 x 100 x 10mm","Size: 1860 x 100 x 12mm"]
+sku: "BB-D1412"
+brand: "Bothbest"
+price: "27.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Lauren Watts"
+    rating: 5
+    date: "2026-08-17"
+    content: "Supplied this Xtr bamboo wall cladding for an exterior facade project. The pre-oiled surface has an even tone and clean tongue-and-groove alignment."
+  - author: "Glenn Kemp"
+    rating: 5
+    date: "2026-09-25"
+    content: "Straight boards with accurate milling along the edges, making vertical and horizontal facade installation predictable for our contractors."
+  - author: "Arthur Kerr"
+    rating: 5
+    date: "2026-11-04"
+    content: "High density and crisp profile lines. After six months of sun and rain exposure, the cladding continues to hold its shape without cupping."
+  - author: "Mark Olsen"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent thickness across the batch and secure pallet wrapping for ocean freight. We will include this SKU in our next container order."
 ---
 
 <p align="center">

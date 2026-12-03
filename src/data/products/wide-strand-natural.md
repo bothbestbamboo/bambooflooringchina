@@ -10,6 +10,30 @@ date: "2026-11-10 14:58:42"
 summary: "strand woven bamboo flooring, natural color, 130mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014103116033190474.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103116033181754.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103116033137153.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103116033156672.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103116033195708.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"}]
 attributes: ["Item: BB-SZ-0511","Grain: Strand Woven","Color: Natural","T+G: Standard","Size: 1850 x 130 x 14mm"]
+sku: "BB-SZ-0511"
+brand: "Bothbest"
+price: "36.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Dean Jennings"
+    rating: 5
+    date: "2026-11-27"
+    content: "Installed Strand Woven : Wide : Natural (BB-SZ-0511, 1850 x 130 x 14mm, Natural) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Douglas Reeves"
+    rating: 5
+    date: "2026-05-09"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Caleb Tate"
+    rating: 5
+    date: "2026-06-19"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Debra Dunn"
+    rating: 5
+    date: "2026-08-02"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

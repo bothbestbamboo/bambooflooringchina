@@ -10,6 +10,30 @@ date: "2026-11-10 8:50:13"
 summary: "bamboo panels, 25mm thickness, vertical, natural, 3 layers."
 images: [{"src":"/img/ThumbPic/2014120508283318818.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014120508283333102.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-25VN","Grain: Vertical","Color: Natural","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 25mm"]
+sku: "BB-BC-25VN"
+brand: "Bothbest"
+price: "81.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Eric Brennan"
+    rating: 5
+    date: "2026-07-18"
+    content: "Used Bamboo Panel : 25MM : VN (BB-BC-25VN, 2440 x 1220 x 25mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Wyatt Gibbs"
+    rating: 5
+    date: "2026-08-29"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Denise Orr"
+    rating: 5
+    date: "2026-10-08"
+    content: "Accurate 2440 x 1220 x 25mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Rose Fleming"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent Natural color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

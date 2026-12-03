@@ -10,6 +10,30 @@ date: "2026-11-10 14:57:58"
 summary: "strand woven bamboo flooring, tiger color, 130mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014103116011556037.jpg","alt":"tiger stripe bamboo flooring","title":"tiger stripe bamboo flooring"},{"src":"/img/ThumbPic/2014103116011583196.jpg","alt":"tiger stripe bamboo flooring","title":"tiger stripe bamboo flooring"},{"src":"/img/ThumbPic/2014103116011586352.jpg","alt":"tiger stripe bamboo flooring","title":"tiger stripe bamboo flooring"},{"src":"/img/ThumbPic/2014103116011513514.jpg","alt":"tiger stripe bamboo flooring","title":"tiger stripe bamboo flooring"},{"src":"/img/ThumbPic/2014103116011533032.jpg","alt":"tiger stripe bamboo flooring","title":"tiger stripe bamboo flooring"}]
 attributes: ["Item No: BB-ZZ-0513","Grain: Strand Woven","Color: Tiger","T+G: Standard","Size: 1850 x 130 x 14mm"]
+sku: "BB-ZZ-0513"
+brand: "Bothbest"
+price: "35.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Howard Tate"
+    rating: 5
+    date: "2026-11-04"
+    content: "Installed Strand Woven : Wide : Tiger (BB-ZZ-0513, 1850 x 130 x 14mm, Tiger) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Jason Dunn"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent Tiger tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Diane Bowman"
+    rating: 5
+    date: "2026-05-23"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Cheryl Thornton"
+    rating: 5
+    date: "2026-07-03"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

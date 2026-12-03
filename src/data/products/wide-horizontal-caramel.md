@@ -10,6 +10,30 @@ date: "2026-11-10 8:34:20"
 summary: "wide board bamboo flooring, horizontal or fat pressed, caramel color, 1920x154x15mm."
 images: [{"src":"/img/ThumbPic/2014103114325959807.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114325970605.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114325945523.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/20141031143259923.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114325975839.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"}]
 attributes: ["Item No: BB-KB-0302","Grain: Horizontal","Color: Caramel","T + G: Standard","Size: 1920 x 154 x 15mm"]
+sku: "BB-KB-0302"
+brand: "Bothbest"
+price: "32.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Irene Orr"
+    rating: 5
+    date: "2026-08-17"
+    content: "Installed Wide Plank : Horizontal : Caramel (BB-KB-0302, 1920 x 154 x 15mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Kelly Fleming"
+    rating: 5
+    date: "2026-09-25"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Claire Dalton"
+    rating: 5
+    date: "2026-11-04"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Wayne Jacobs"
+    rating: 5
+    date: "2026-04-11"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

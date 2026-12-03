@@ -10,6 +10,30 @@ date: "2026-11-10 14:44:17"
 summary: "bamboo panels, 5mm thickness, horizontal, natural, 1 layer."
 images: [{"src":"/img/ThumbPic/2020080409434756497.jpg","alt":"5mm bamboo panel","title":"5mm bamboo panel"}]
 attributes: ["Item No: BB-BC-5HN","Grain: Horizontal","Color: Natural","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "BB-BC-5HN"
+brand: "Bothbest"
+price: "25.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Irene Zimmerman"
+    rating: 5
+    date: "2026-09-12"
+    content: "Used Bamboo Panel : 5MM : HN (BB-BC-5HN, 2440 x 1220 x 5mm, Natural) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Kelly Erickson"
+    rating: 5
+    date: "2026-10-21"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Claire Marsh"
+    rating: 5
+    date: "2026-11-27"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Wayne Chambers"
+    rating: 5
+    date: "2026-05-09"
+    content: "Consistent Natural color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

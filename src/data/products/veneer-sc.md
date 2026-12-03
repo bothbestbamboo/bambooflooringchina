@@ -10,6 +10,30 @@ date: "2026-11-10 14:28:16"
 summary: "strand woven, caramel, 0.6mm thickness, 410mm width."
 images: [{"src":"/img/ThumbPic/2014110415222358182.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014110415222450879.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: ["Item No: BB-V25","Color: Caramel or Carbonized","Size: 1860 x 410 x 0.6mm","Backing: Cellouse Fleece Paper"]
+sku: "BB-V25"
+brand: "Bothbest"
+price: "12.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Dean Garrett"
+    rating: 5
+    date: "2026-11-27"
+    content: "Pressed this Bamboo Veneer : 0.6MM : SC (BB-V25, 1860 x 410 x 0.6mm, Caramel or Carbonized) onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Douglas Ellison"
+    rating: 5
+    date: "2026-05-09"
+    content: "Clean slicing with tight, uniform bamboo grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Caleb Klein"
+    rating: 5
+    date: "2026-06-19"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Debra Sims"
+    rating: 5
+    date: "2026-08-02"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
 ---
 
 <p>

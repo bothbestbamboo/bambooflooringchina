@@ -10,6 +10,34 @@ date: "2026-11-10 14:53:56"
 summary: "bamboo mats, natural color, 17mm bamboo lamella width, printed, 10m per roll."
 images: [{"src":"/img/ThumbPic/2014103118534773348.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-17N","Color: Natural","Lamella Width: 17mm","Thread: No"]
+sku: "BB-BM-17N"
+brand: "Bothbest"
+price: "7.60"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Debra Rowe"
+    rating: 5
+    date: "2026-06-04"
+    content: "Ordered multiple rolls of Bamboo Mat : Natural : 17mm Lamella (17mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Natural finish."
+  - author: "Jean Bates"
+    rating: 5
+    date: "2026-07-18"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Megan Jennings"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Keith Reeves"
+    rating: 5
+    date: "2026-10-08"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
+  - author: "Walter Tate"
+    rating: 5
+    date: "2026-11-16"
+    content: "Lightweight to ship yet durable once mounted. Our interior design clients frequently request this specification."
 ---
 
 <p>

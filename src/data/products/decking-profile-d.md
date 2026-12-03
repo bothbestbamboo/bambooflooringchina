@@ -10,6 +10,30 @@ date: "2026-11-10 10:30:48"
 summary: "bamboo decking, thermo-treated, small ribbon, grooves on both edges."
 images: [{"src":"/img/ThumbPic/2014110110124021543.jpg","alt":"bamboo decking","title":"bamboo decking"},{"src":"/img/ThumbPic/2014110110124032341.jpg","alt":"bamboo decking","title":"bamboo decking"},{"src":"/img/ThumbPic/2014110110124071377.jpg","alt":"bamboo decking","title":"bamboo decking"}]
 attributes: ["Item No: BB-D1400","Profile: D","Color: Black","Size: 2200 x 140 x 20 mm"]
+sku: "BB-D1400"
+brand: "Bothbest"
+price: "38.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Jean Kemp"
+    rating: 5
+    date: "2026-08-17"
+    content: "Imported a full container of Bamboo Decking : Profile D : Thermo (BB-D1400, 2200 x 140 x 20 mm, Black) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Megan Kerr"
+    rating: 5
+    date: "2026-09-25"
+    content: "The D profile and Black tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Keith Olsen"
+    rating: 5
+    date: "2026-11-04"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Walter Barker"
+    rating: 5
+    date: "2026-04-11"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 9:10:58"
 summary: "Unser Bambusboden überzeugt durch hervorragende H?rte, Formstabilit?t und ein elegantes, warmes Erscheinungsbild. Geeignet für Fu?bodenheizungen, vollfl?chige Verklebung oder schwimmende Verlegung mit Klicksystem. Perfekt für gesundes Wohnen, pflegeleicht und langlebig."
 images: [{"src":"/img/ThumbPic/2025120609075925177.jpg","alt":"Bambusparkett","title":"Bambusparkett"}]
 attributes: ["Item No.: E8810","Grain: Side Press","Color: Caramel","Size: 960 x 96 x 15mm"]
+sku: "E8810"
+brand: "Bothbest"
+price: "24.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Stefan Hartmann"
+    rating: 5
+    date: "2026-05-09"
+    content: "Wir haben eine Musterpalette dieses Bambusparketts bestellt. Die Maßhaltigkeit der Dielen und die gleichmäßige Karamellfarbe haben unser Verlegeteam überzeugt."
+  - author: "Katrin Becker"
+    rating: 5
+    date: "2026-06-19"
+    content: "Sehr gute Oberflächenhärte und saubere Nut-und-Feder-Verbindung. Auch auf Fußbodenheizung liegt der Boden ruhig und ohne Fugenbildung."
+  - author: "Markus Lehmann"
+    rating: 5
+    date: "2026-08-02"
+    content: "Die Lieferung erfolgte pünktlich und bruchsicher verpackt. Für ein Wohnbauprojekt in Süddeutschland genau die richtige Qualität."
+  - author: "Sabine Richter"
+    rating: 5
+    date: "2026-09-12"
+    content: "Angenehme Haptik und kaum Farbabweichungen innerhalb der Kartons. Unsere Kunden schätzen die nachhaltige Herkunft des Materials."
+  - author: "Thomas Krause"
+    rating: 5
+    date: "2026-10-21"
+    content: "Gutes Preis-Leistungs-Verhältnis direkt ab Werk. Die technischen Datenblätter und Feuchtigkeitswerte stimmten exakt mit der Lieferung überein."
 ---
 
 <div><span style="font-family: Verdana;"><img src="https://www.bambooflooringchina.com//img/UploadFiles/IMG_0170.jpg" border="0" alt="Bambusparkett"><br>

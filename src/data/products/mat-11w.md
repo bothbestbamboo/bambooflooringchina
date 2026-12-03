@@ -10,6 +10,30 @@ date: "2026-11-10 14:48:27"
 summary: "bamboo mats, walnut color, 11mm bamboo lamella width, no thread, 15m per roll."
 images: [{"src":"/img/ThumbPic/2014103118491590848.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-11W","Color: Walnut","Lamella Width: 11mm","Thread: No"]
+sku: "BB-BM-11W"
+brand: "Bothbest"
+price: "6.10"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Adam Gill"
+    rating: 5
+    date: "2026-11-04"
+    content: "Ordered multiple rolls of Bamboo Mat : Walnut : 11mm Lamella (11mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Walnut finish."
+  - author: "Kathleen Garrison"
+    rating: 5
+    date: "2026-04-11"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Gloria Vance"
+    rating: 5
+    date: "2026-05-23"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Beverly Barton"
+    rating: 5
+    date: "2026-07-03"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

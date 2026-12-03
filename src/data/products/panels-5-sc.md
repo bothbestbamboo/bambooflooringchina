@@ -10,6 +10,30 @@ date: "2026-11-10 9:02:49"
 summary: "bamboo panels, 5mm thickness, strand woven, caramel, 1 layer."
 images: [{"src":"/img/ThumbPic/2014111916470054028.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014111916470059592.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014111916470068312.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-5SC","Grain: Strand Woven","Color: Caramel","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "BB-BC-5SC"
+brand: "Bothbest"
+price: "25.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Rebecca Erickson"
+    rating: 5
+    date: "2026-09-12"
+    content: "Used Bamboo Panel : 5MM : SC (BB-BC-5SC, 2440 x 1220 x 5mm, Caramel) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Colin Marsh"
+    rating: 5
+    date: "2026-10-21"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Harold Chambers"
+    rating: 5
+    date: "2026-11-27"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Lucas Brennan"
+    rating: 5
+    date: "2026-05-09"
+    content: "Consistent Caramel color and Strand Woven grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

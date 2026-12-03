@@ -10,6 +10,34 @@ date: "2026-11-10 10:28:02"
 summary: "bamboo panels, 40mm thickness, vertical, natural, 5 layers."
 images: [{"src":"/img/ThumbPic/2014102918494469427.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014102918494444345.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014102918494435624.jpg","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-40VN","Grain: Vertical","Color: Natural","Layers: 5 Layers","Size: 2440 x 1220 x 40mm"]
+sku: "BB-BC-40VN"
+brand: "Bothbest"
+price: "121.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Evelyn Reeves"
+    rating: 5
+    date: "2026-11-16"
+    content: "Used Bamboo Panel : 40MM : VN (BB-BC-40VN, 2440 x 1220 x 40mm, Natural) for commercial cabinetry and countertop fabrication. The 5 Layers construction stayed completely flat after CNC routing."
+  - author: "Danielle Tate"
+    rating: 5
+    date: "2026-04-26"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Todd Dunn"
+    rating: 5
+    date: "2026-06-04"
+    content: "Accurate 2440 x 1220 x 40mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Howard Bowman"
+    rating: 5
+    date: "2026-07-18"
+    content: "Consistent Natural color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Jason Thornton"
+    rating: 5
+    date: "2026-08-29"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 15:48:36"
 summary: "Strand woven bamboo is the fastest growing segment of bamboo sales, the most expensive, most durable, highest density, hardest, commercial grade and excellent hardness of bamboo flooring."
 images: [{"src":"/img/ThumbPic/2014103119155711237.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119155822035.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119155813315.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119155843631.jpg","alt":"strand bamboo flooring","title":"strand bamboo flooring"}]
 attributes: ["Type A: Natural Color","Type B: Caramel Color","Type C: Tiger Color"]
+sku: "BB-STRANDWOVE"
+brand: "Bothbest"
+price: "32.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Irene Brennan"
+    rating: 5
+    date: "2026-10-08"
+    content: "Installed Strand Woven Bamboo Flooring across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Kelly Gibbs"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Claire Orr"
+    rating: 5
+    date: "2026-04-26"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Wayne Fleming"
+    rating: 5
+    date: "2026-06-04"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

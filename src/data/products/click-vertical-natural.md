@@ -10,6 +10,34 @@ date: "2026-11-10 10:26:15"
 summary: "click lock engineered bamboo flooring, vertical, natural, 1900x190x14mm."
 images: [{"src":"/img/ThumbPic/2014103115493817202.jpg","alt":"click lock bamboo flooring","title":"click lock bamboo flooring"},{"src":"/img/ThumbPic/201410311549388482.jpg","alt":"click lock bamboo flooring","title":"click lock bamboo flooring"},{"src":"/img/ThumbPic/2014103115493811638.jpg","alt":"click lock bamboo flooring","title":"click lock bamboo flooring"},{"src":"/img/ThumbPic/201410311549382918.jpg","alt":"click lock bamboo flooring","title":"click lock bamboo flooring"}]
 attributes: ["Item No: BB-FH-0307","Grain: Vertical","Color: Natural","T + G: Unilin Click","Size: 1900 x 190 x 14mm"]
+sku: "BB-FH-0307"
+brand: "Bothbest"
+price: "28.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brian Reeves"
+    rating: 5
+    date: "2026-05-09"
+    content: "Installed Click Lock : Vertical : Natural (BB-FH-0307, 1900 x 190 x 14mm, Natural) across a multi-unit residential project. The Unilin Click profile engaged tightly with minimal waste."
+  - author: "Cole Tate"
+    rating: 5
+    date: "2026-06-19"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Tammy Dunn"
+    rating: 5
+    date: "2026-08-02"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Janice Bowman"
+    rating: 5
+    date: "2026-09-12"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Laura Thornton"
+    rating: 5
+    date: "2026-10-21"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

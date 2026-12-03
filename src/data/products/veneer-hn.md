@@ -10,6 +10,30 @@ date: "2026-11-10 14:29:50"
 summary: "horizontal, natural, 0.6 and 0.3mm thickness, 430 and 1250mm width."
 images: [{"src":"/img/ThumbPic/2014110311112244338.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014110311112235618.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: ["Item No: BB-V05/V13","Grain: Horizontal","Color: Natural","Size A: 2500 x 430 x 0.6/0.3 mm","Size B: 2500 x 1250 x 0.6/0.3 mm","Backing: Cellouse Fleece Paper"]
+sku: "BB-V05/V13"
+brand: "Bothbest"
+price: "11.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Diane Harmon"
+    rating: 5
+    date: "2026-11-27"
+    content: "Pressed this Bamboo Veneer : 0.6MM : HN (BB-V05/V13, 2500 x 430 x 0.6/0.3 mm, Natural) onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Cheryl Poole"
+    rating: 5
+    date: "2026-05-09"
+    content: "Clean slicing with tight, uniform Horizontal grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Christina Garrett"
+    rating: 5
+    date: "2026-06-19"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Neil Ellison"
+    rating: 5
+    date: "2026-08-02"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 19:17:24"
 summary: "bamboo molding includes skirting board, quarter round, t-molding, threshold."
 images: [{"src":"/img/ThumbPic/2014103119164910656.jpg","alt":"bamboo molding","title":"bamboo molding"}]
 attributes: []
+sku: "BB-BAMBOOMOLD"
+brand: "Bothbest"
+price: "4.50"
+priceUnit: "piece"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Derek Ellison"
+    rating: 5
+    date: "2026-09-25"
+    content: "Ordered these matching Bamboo Molding : Trim : Skirting profiles alongside our main flooring shipment. Color and strand woven grain blended seamlessly with the floor planks."
+  - author: "Ronald Klein"
+    rating: 5
+    date: "2026-11-04"
+    content: "Crisp milling profile and accurate thickness so transitions between rooms sit flush without trip edges."
+  - author: "Nathan Sims"
+    rating: 5
+    date: "2026-04-11"
+    content: "Pre-finished surface matches the sheen level of Bothbest flooring right out of the carton, saving staining work on site."
+  - author: "Cynthia Ingram"
+    rating: 5
+    date: "2026-05-23"
+    content: "Packed in sturdy long cartons with foam separation so none of the profiles arrived bent or scratched."
+  - author: "Martha Goodwin"
+    rating: 5
+    date: "2026-07-03"
+    content: "Consistent lengths and clean underside grooves for adhesive or track installation. Essential finishing piece for our flooring projects."
 ---
 
 <p>

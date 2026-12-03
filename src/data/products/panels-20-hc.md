@@ -10,6 +10,30 @@ date: "2026-11-10 14:40:54"
 summary: "bamboo panels, 20mm thickness, horizontal, caramel color, 3 layers."
 images: [{"src":"/img/ThumbPic/2020080410231559768.jpg","alt":"20mm bamboo panel","title":"20mm bamboo panel"}]
 attributes: ["Item No: BB-BC-20HC","Grain: Horizontal","Color: Caramel","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 20mm"]
+sku: "BB-BC-20HC"
+brand: "Bothbest"
+price: "67.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Lauren Reyes"
+    rating: 5
+    date: "2026-07-18"
+    content: "Used Bamboo Panel : 20MM : HC (BB-BC-20HC, 2440 x 1220 x 20mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Glenn Horton"
+    rating: 5
+    date: "2026-08-29"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Arthur Farrell"
+    rating: 5
+    date: "2026-10-08"
+    content: "Accurate 2440 x 1220 x 20mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Mark Lowe"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent Caramel color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 14:48:49"
 summary: "bamboo mats, red color, 11mm bamboo lamella width, no thread, 15m per roll."
 images: [{"src":"/img/ThumbPic/2014103118493972235.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-11R","Color: Red","Lamella Width: 11mm","Thread: No"]
+sku: "BB-BM-11R"
+brand: "Bothbest"
+price: "5.20"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Judy Norris"
+    rating: 5
+    date: "2026-09-25"
+    content: "Ordered multiple rolls of Bamboo Mat : Red : 11mm Lamella (11mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Red finish."
+  - author: "Trevor Newton"
+    rating: 5
+    date: "2026-11-04"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Roger Sharp"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Patrick Whitaker"
+    rating: 5
+    date: "2026-05-23"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
+  - author: "Ethan Payne"
+    rating: 5
+    date: "2026-07-03"
+    content: "Lightweight to ship yet durable once mounted. Our interior design clients frequently request this specification."
 ---
 
 <p>

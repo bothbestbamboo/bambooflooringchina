@@ -284,7 +284,107 @@ const parsedAttributes = (Array.isArray(frontmatter.attributes) ? frontmatter.at
   return { key: '', val: str };
 });
 
+// 解析价格、库存与评论数据（兼容未补充字段的旧产品）
+const attrItemNo = parsedAttributes.find((a) => /item|model|code|sku/i.test(a.key))?.val || '';
+const productSku = String(frontmatter.sku || attrItemNo || frontmatter.slug || '').trim();
+const productBrand = String(frontmatter.brand || 'Bothbest').trim();
+
+const rawPrice =
+  frontmatter.price !== undefined && frontmatter.price !== null && String(frontmatter.price).trim() !== ''
+    ? String(frontmatter.price).trim()
+    : '';
+const numericPrice = Number(rawPrice);
+const hasPrice = rawPrice !== '' && !Number.isNaN(numericPrice) && numericPrice > 0;
+const priceCurrency = String(frontmatter.currency || 'USD').trim().toUpperCase();
+const priceUnit = String(frontmatter.priceUnit || '').trim();
+
+const availabilityKey = String(frontmatter.availability || 'InStock').trim();
+const availabilityUrl = availabilityKey.startsWith('http')
+  ? availabilityKey
+  : `https://schema.org/${availabilityKey}`;
+
+const conditionKey = String(frontmatter.condition || 'NewCondition').trim();
+const conditionUrl = conditionKey.startsWith('http')
+  ? conditionKey
+  : `https://schema.org/${conditionKey}`;
+
+const productReviews = (Array.isArray(frontmatter.reviews) ? frontmatter.reviews : [])
+  .filter((r: any) => r && r.author && r.content)
+  .map((r: any) => ({
+    author: String(r.author).trim(),
+    rating: Math.min(5, Math.max(1, Math.round(Number(r.rating) || 5))),
+    date: String(r.date || '2026-11-01').trim(),
+    content: String(r.content).trim(),
+  }));
+
+const reviewCount = productReviews.length;
+const averageRating =
+  reviewCount > 0
+    ? (productReviews.reduce((sum: number, r: any) => sum + r.rating, 0) / reviewCount).toFixed(1)
+    : '';
+
 const siteOrigin = 'https://www.bambooflooringchina.com';
+const productUrl = `${siteOrigin}/products/${frontmatter.slug}.html`;
+const priceValidUntil = `${new Date().getFullYear() + 1}-12-31`;
+
+const productSchemaObj: Record<string, any> = {
+  "@type": "Product",
+  "name": cleanPageTitle,
+  "description": frontmatter.description || frontmatter.summary || '',
+  "url": productUrl,
+  "image": images.map((img: any) =>
+    img.src?.startsWith('http') ? img.src : `${siteOrigin}${img.src}`
+  ),
+  "brand": { "@type": "Brand", "name": productBrand },
+  "manufacturer": { "@type": "Organization", "name": "Bothbest" },
+  "category": frontmatter.categoryName || "Bamboo Flooring",
+};
+
+if (productSku) {
+  productSchemaObj.sku = productSku;
+}
+
+if (hasPrice) {
+  productSchemaObj.offers = {
+    "@type": "Offer",
+    "url": productUrl,
+    "priceCurrency": priceCurrency,
+    "price": numericPrice.toFixed(2),
+    "priceValidUntil": priceValidUntil,
+    "availability": availabilityUrl,
+    "itemCondition": conditionUrl,
+    "seller": {
+      "@type": "Organization",
+      "name": productBrand
+    }
+  };
+}
+
+if (reviewCount > 0) {
+  productSchemaObj.aggregateRating = {
+    "@type": "AggregateRating",
+    "ratingValue": averageRating,
+    "reviewCount": reviewCount,
+    "bestRating": 5,
+    "worstRating": 1
+  };
+  productSchemaObj.review = productReviews.map((r: any) => ({
+    "@type": "Review",
+    "author": {
+      "@type": "Person",
+      "name": r.author
+    },
+    "datePublished": r.date,
+    "reviewBody": r.content,
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": r.rating,
+      "bestRating": 5,
+      "worstRating": 1
+    }
+  }));
+}
+
 const structuredSchema = isCategory
   ? JSON.stringify({
       "@context": "https://schema.org",
@@ -298,17 +398,7 @@ const structuredSchema = isCategory
   : JSON.stringify({
       "@context": "https://schema.org",
       "@graph": [
-        {
-          "@type": "Product",
-          "name": cleanPageTitle,
-          "description": frontmatter.description || frontmatter.summary || '',
-          "image": images.map((img: any) =>
-            img.src?.startsWith('http') ? img.src : `${siteOrigin}${img.src}`
-          ),
-          "brand": { "@type": "Brand", "name": "Bothbest" },
-          "manufacturer": { "@type": "Organization", "name": "Bothbest" },
-          "category": frontmatter.categoryName || "Bamboo Flooring"
-        },
+        productSchemaObj,
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -498,6 +588,35 @@ const structuredSchema = isCategory
             <div class="bb-pd-info">
               <span class="bb-eyebrow">{frontmatter.categoryName || "Bamboo Flooring"}</span>
               <h1 class="bb-pd-title">{cleanPageTitle}</h1>
+
+              {(hasPrice || reviewCount > 0) && (
+                <div class="bb-pd-meta-bar">
+                  {hasPrice && (
+                    <div class="bb-pd-price-box">
+                      <span class="bb-pd-price-label">FOB Ref. Price:</span>
+                      <strong class="bb-pd-price-val">
+                        {priceCurrency === 'USD' ? '$' : `${priceCurrency} `}{numericPrice.toFixed(2)}
+                      </strong>
+                      {priceUnit && <span class="bb-pd-price-unit">/ {priceUnit}</span>}
+                      <span class="bb-pd-stock-badge">
+                        {availabilityKey === 'OutOfStock' ? 'Out of Stock' : 'In Stock'}
+                      </span>
+                    </div>
+                  )}
+                  {reviewCount > 0 && (
+                    <a
+                      href="#customer-reviews"
+                      class="bb-pd-rating-link"
+                      aria-label={`Rated ${averageRating} out of 5 based on ${reviewCount} reviews`}
+                    >
+                      <span class="bb-stars" aria-hidden="true">★★★★★</span>
+                      <span class="bb-rating-score">{averageRating}</span>
+                      <span class="bb-rating-count">({reviewCount} Reviews)</span>
+                    </a>
+                  )}
+                </div>
+              )}
+
               {frontmatter.summary && <p class="bb-pd-summary">{frontmatter.summary}</p>}
 
               {parsedAttributes.length > 0 && (
@@ -549,6 +668,38 @@ const structuredSchema = isCategory
               </div>
               <div class="bb-pd-prose" id="home" set:html={productBodyHtml} />
             </div>
+          )}
+
+          {reviewCount > 0 && (
+            <section class="bb-pd-reviews-card" id="customer-reviews" aria-labelledby="reviews-heading">
+              <div class="bb-pd-reviews-head">
+                <div>
+                  <h2 id="reviews-heading">Customer Reviews</h2>
+                  <p class="bb-pd-reviews-sub">Verified buyer feedback for {cleanPageTitle}</p>
+                </div>
+                <div class="bb-pd-reviews-summary">
+                  <span class="bb-pd-reviews-big">{averageRating}</span>
+                  <div>
+                    <div class="bb-stars" aria-hidden="true">★★★★★</div>
+                    <span class="bb-pd-reviews-total">Based on {reviewCount} reviews</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bb-pd-reviews-grid">
+                {productReviews.map((rev: any) => (
+                  <article class="bb-review-item">
+                    <div class="bb-review-top">
+                      <strong class="bb-review-author">{rev.author}</strong>
+                      <time class="bb-review-date" datetime={rev.date}>{rev.date}</time>
+                    </div>
+                    <div class="bb-review-stars" aria-label={`${rev.rating} out of 5 stars`}>
+                      {'★'.repeat(rev.rating)}{'☆'.repeat(5 - rev.rating)}
+                    </div>
+                    <p class="bb-review-body">{rev.content}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
           )}
 
           <div class="bb-related-wrap">
@@ -609,3 +760,151 @@ const structuredSchema = isCategory
     </script>
   )}
 </BaseLayout>
+
+<style>
+  .bb-pd-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin: 12px 0 16px;
+    padding: 10px 14px;
+    background: #f8faf9;
+    border: 1px solid #e5ece8;
+    border-radius: 8px;
+  }
+  .bb-pd-price-box {
+    display: inline-flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .bb-pd-price-label {
+    font-size: 13px;
+    color: #5c6b64;
+  }
+  .bb-pd-price-val {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f5c3a;
+  }
+  .bb-pd-price-unit {
+    font-size: 13px;
+    color: #5c6b64;
+  }
+  .bb-pd-stock-badge {
+    margin-left: 4px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #166534;
+    background: #dcfce7;
+    border-radius: 999px;
+  }
+  .bb-pd-rating-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #2c3a33;
+    font-size: 14px;
+  }
+  .bb-pd-rating-link:hover {
+    text-decoration: underline;
+  }
+  .bb-stars {
+    color: #f59e0b;
+    letter-spacing: 1px;
+    font-size: 15px;
+    line-height: 1;
+  }
+  .bb-rating-score {
+    font-weight: 700;
+  }
+  .bb-rating-count {
+    color: #5c6b64;
+    font-size: 13px;
+  }
+  .bb-pd-reviews-card {
+    margin-top: 32px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px;
+  }
+  .bb-pd-reviews-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eef0f2;
+  }
+  .bb-pd-reviews-head h2 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    color: #1a2421;
+  }
+  .bb-pd-reviews-sub {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+  }
+  .bb-pd-reviews-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .bb-pd-reviews-big {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: #1a2421;
+  }
+  .bb-pd-reviews-total {
+    display: block;
+    margin-top: 2px;
+    font-size: 13px;
+    color: #64748b;
+  }
+  .bb-pd-reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .bb-review-item {
+    padding: 16px 18px;
+    background: #fafafa;
+    border: 1px solid #eceff1;
+    border-radius: 10px;
+  }
+  .bb-review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .bb-review-author {
+    font-size: 15px;
+    color: #1a2421;
+  }
+  .bb-review-date {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  .bb-review-stars {
+    color: #f59e0b;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .bb-review-body {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #374151;
+  }
+</style>

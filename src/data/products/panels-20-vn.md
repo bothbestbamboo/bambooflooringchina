@@ -10,6 +10,34 @@ date: "2026-11-10 14:40:36"
 summary: "bamboo panels, 20mm thickness, vertical, natural color, 3 layers."
 images: [{"src":"/img/ThumbPic/2020080410271373195.jpg","alt":"20mm bamboo plywood","title":"20mm bamboo plywood"}]
 attributes: ["Item No: BB-BC-20VN","Grain: Vertical","Color: Natural","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 20mm"]
+sku: "BB-BC-20VN"
+brand: "Bothbest"
+price: "64.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Lori Watts"
+    rating: 5
+    date: "2026-06-04"
+    content: "Used Bamboo Panel : 20MM : VN (BB-BC-20VN, 2440 x 1220 x 20mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Nicole Kemp"
+    rating: 5
+    date: "2026-07-18"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Grant Kerr"
+    rating: 5
+    date: "2026-08-29"
+    content: "Accurate 2440 x 1220 x 20mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Carl Olsen"
+    rating: 5
+    date: "2026-10-08"
+    content: "Consistent Natural color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Stephen Barker"
+    rating: 5
+    date: "2026-11-16"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

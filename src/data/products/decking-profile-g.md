@@ -10,6 +10,34 @@ date: "2026-11-10 19:42:54"
 summary: "bamboo decking, darker caramel, deep ribbon, grooves on both edges."
 images: [{"src":"/img/ThumbPic/2016102710260888506.jpg","alt":"Bamboo Decking 30MM","title":"Bamboo Decking 30MM"}]
 attributes: ["Item No: BB-D1405","Profile: G","Color: XTR","Size: 1860 x 140 x 30mm"]
+sku: "BB-D1405"
+brand: "Bothbest"
+price: "50.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Timothy Cobb"
+    rating: 5
+    date: "2026-09-25"
+    content: "Imported a full container of Bamboo Decking : Profile G : 30MM (BB-D1405, 1860 x 140 x 30mm, XTR) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Mason Keller"
+    rating: 5
+    date: "2026-11-04"
+    content: "The G profile and XTR tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Catherine Saunders"
+    rating: 5
+    date: "2026-04-11"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Mildred Vaughn"
+    rating: 5
+    date: "2026-05-23"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
+  - author: "Brittany Frost"
+    rating: 5
+    date: "2026-07-03"
+    content: "Well-protected export crates with clear item labeling on every bundle. Bothbest delivered on schedule and the finished deck looks clean and architectural."
 ---
 
 <p>

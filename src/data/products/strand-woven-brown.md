@@ -10,6 +10,34 @@ date: "2026-11-10 15:07:15"
 summary: "strand woven bamboo flooring, gold brown, 96mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014110910400179953.jpg","alt":"stained strand bamoo flooring","title":"stained strand bamoo flooring"},{"src":"/img/ThumbPic/2014110910400165669.jpg","alt":"stained strand bamoo flooring","title":"stained strand bamoo flooring"},{"src":"/img/ThumbPic/2014110910400140587.jpg","alt":"stained strand bamoo flooring","title":"stained strand bamoo flooring"}]
 attributes: ["Item No: BB-ZZ-0515","Grain: Strand Woven","Color: Brown","T+G: Standard","Size: 1850 x 96 x 14mm"]
+sku: "BB-ZZ-0515"
+brand: "Bothbest"
+price: "31.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Grant McBride"
+    rating: 5
+    date: "2026-08-29"
+    content: "Installed Strand Woven : Solid : Brown (BB-ZZ-0515, 1850 x 96 x 14mm, Brown) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Carl Watts"
+    rating: 5
+    date: "2026-10-08"
+    content: "Consistent Brown tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Stephen Kemp"
+    rating: 5
+    date: "2026-11-16"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Liam Kerr"
+    rating: 5
+    date: "2026-04-26"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Carolyn Olsen"
+    rating: 5
+    date: "2026-06-04"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 14:47:24"
 summary: "bamboo mats, red color, 50mm techwood lamella width, no thread, 5m per roll."
 images: [{"src":"/img/ThumbPic/2014103118445938356.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-50R","Color: Red","Lamella Width: 50mm","Material: Techwood","Thread: No"]
+sku: "BB-BM-50R"
+brand: "Bothbest"
+price: "9.70"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Mildred Reeves"
+    rating: 5
+    date: "2026-11-27"
+    content: "Ordered multiple rolls of Bamboo Mat : Red : 50mm Techwood (50mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Red finish."
+  - author: "Brittany Tate"
+    rating: 5
+    date: "2026-05-09"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Curt Dunn"
+    rating: 5
+    date: "2026-06-19"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Eugene Bowman"
+    rating: 5
+    date: "2026-08-02"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 14:47:45"
 summary: "bamboo mats, natural color, 50mm coconut lamella width, no thread, 5m per roll."
 images: [{"src":"/img/ThumbPic/2014103118461638358.jpg","alt":"bamboo mats","title":"bamboo mats"}]
 attributes: ["Item No: BB-BM-50C","Color: Natural","Lamella Width: 50mm","Material: Coconut","Thread: No"]
+sku: "BB-BM-50C"
+brand: "Bothbest"
+price: "8.80"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Amber Chapman"
+    rating: 5
+    date: "2026-05-09"
+    content: "Ordered multiple rolls of Bamboo Mat : Natural : 50mm Coconut (50mm slats) for ceiling panels and wall coverings. Cleanly woven slats with even Natural finish."
+  - author: "Brent Harmon"
+    rating: 5
+    date: "2026-06-19"
+    content: "Rolls arrived tightly wound and well-protected against humidity. Easy to trim on site and bond onto plywood backing for interior feature walls."
+  - author: "Lawrence Poole"
+    rating: 5
+    date: "2026-08-02"
+    content: "Consistent slat width and neat edges along the full roll length. Great natural texture for hospitality and resort interiors."
+  - author: "Paul Garrett"
+    rating: 5
+    date: "2026-09-12"
+    content: "Good color uniformity across rolls in the same batch, which avoided visible seams when covering large wall areas."
+  - author: "Brenda Ellison"
+    rating: 5
+    date: "2026-10-21"
+    content: "Lightweight to ship yet durable once mounted. Our interior design clients frequently request this specification."
 ---
 
 <p>

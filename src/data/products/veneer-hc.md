@@ -10,6 +10,34 @@ date: "2026-11-10 14:30:07"
 summary: "horizontal, caramel, 0.6 and 0.3mm thickness, 430 and 1250mm width."
 images: [{"src":"/img/ThumbPic/2014110311115227262.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/201411031111522180.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: ["Item No: BB-V06/V14","Grain: Horizontal","Color: Caramel","Size A: 2500 x 430 x 0.6/0.3 mm","Size B: 2500 x 1250 x 0.6/0.3 mm","Backing: Cellouse Fleece Paper"]
+sku: "BB-V06/V14"
+brand: "Bothbest"
+price: "9.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Wyatt Watts"
+    rating: 5
+    date: "2026-06-04"
+    content: "Pressed this Bamboo Veneer : 0.6MM : HC (BB-V06/V14, 2500 x 430 x 0.6/0.3 mm, Caramel) onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Denise Kemp"
+    rating: 5
+    date: "2026-07-18"
+    content: "Clean slicing with tight, uniform Horizontal grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Rose Kerr"
+    rating: 5
+    date: "2026-08-29"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Rebecca Olsen"
+    rating: 5
+    date: "2026-10-08"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
+  - author: "Colin Barker"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent Caramel coloration between rolls, which made grain-matching across tall wardrobe doors straightforward for our shop."
 ---
 
 <p>

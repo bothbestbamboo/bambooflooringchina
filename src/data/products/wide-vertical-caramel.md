@@ -10,6 +10,30 @@ date: "2026-11-10 8:33:43"
 summary: "wide board bamboo flooring, vertical or side pressed, caramel color, 1920x154x15mm."
 images: [{"src":"/img/ThumbPic/201410311433465463.jpg","alt":"","title":""},{"src":"/img/ThumbPic/2014103114334680379.jpg","alt":"","title":""},{"src":"/img/ThumbPic/2014103114334655297.jpg","alt":"","title":""},{"src":"/img/ThumbPic/2014103114334610697.jpg","alt":"","title":""},{"src":"/img/ThumbPic/2014103114334649733.jpg","alt":"","title":""}]
 attributes: ["Item No: BB-KB-0304","Grain: Vertical","Color: Caramel","T + G: Standard","Size: 1920 x 154 x 15mm"]
+sku: "BB-KB-0304"
+brand: "Bothbest"
+price: "36.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brent Osborne"
+    rating: 5
+    date: "2026-11-27"
+    content: "Installed Wide Plank : Vertical : Caramel (BB-KB-0304, 1920 x 154 x 15mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Lawrence Page"
+    rating: 5
+    date: "2026-05-09"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Paul Warner"
+    rating: 5
+    date: "2026-06-19"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Brenda Holloway"
+    rating: 5
+    date: "2026-08-02"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

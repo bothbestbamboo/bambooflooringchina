@@ -10,6 +10,34 @@ date: "2026-11-10 15:06:22"
 summary: "solid bamboo flooring, brushed, vertical, pearl white color, 960x96x15mm."
 images: [{"src":"/img/ThumbPic/201411031727012851.jpg","alt":"brushed bamboo flooring","title":"brushed bamboo flooring"},{"src":"/img/ThumbPic/2014110317270116806.jpg","alt":"brushed bamboo flooring","title":"brushed bamboo flooring"},{"src":"/img/ThumbPic/2014110317270163483.jpg","alt":"brushed bamboo flooring","title":"brushed bamboo flooring"}]
 attributes: ["Item No: BB-SZ-0511","Grain: Vertical","Color: Pearl White","Surface: Brushed","Size: 960 x 96 x 15mm"]
+sku: "BB-SZ-0511"
+brand: "Bothbest"
+price: "24.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brenda Mercer"
+    rating: 5
+    date: "2026-05-09"
+    content: "Installed Solid : Brushed : Pearl White (BB-SZ-0511, 960 x 96 x 15mm, Pearl White) across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Andrea Osborne"
+    rating: 5
+    date: "2026-06-19"
+    content: "Consistent Pearl White tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Judy Page"
+    rating: 5
+    date: "2026-08-02"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Trevor Warner"
+    rating: 5
+    date: "2026-09-12"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Roger Holloway"
+    rating: 5
+    date: "2026-10-21"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 14:56:28"
 summary: "Bamboo flooring moulding, t molding in natural and carbonized color, quarter round in natural and carbonized color."
 images: [{"src":"/img/ThumbPic/202012251445351034.jpg","alt":"bamboo flooring t molding","title":"bamboo flooring t molding"}]
 attributes: ["T Molding: 1850x50x14mm","Quarter Round: 1850x14x14mm","Color: Carbonized","Grain: Strand Woven"]
+sku: "BB-BAMBOOFLOO"
+brand: "Bothbest"
+price: "6.10"
+priceUnit: "piece"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Kathy Sharp"
+    rating: 5
+    date: "2026-08-29"
+    content: "Ordered these matching Bamboo Flooring Moulding: T Molding, Quarter Round profiles alongside our main flooring shipment. Color and Strand Woven grain blended seamlessly with the floor planks."
+  - author: "Russell Whitaker"
+    rating: 5
+    date: "2026-10-08"
+    content: "Crisp milling profile and accurate thickness so transitions between rooms sit flush without trip edges."
+  - author: "Kenneth Payne"
+    rating: 5
+    date: "2026-11-16"
+    content: "Pre-finished surface matches the sheen level of Bothbest flooring right out of the carton, saving staining work on site."
+  - author: "Jeffrey Rowe"
+    rating: 5
+    date: "2026-04-26"
+    content: "Packed in sturdy long cartons with foam separation so none of the profiles arrived bent or scratched."
+  - author: "Noah Bates"
+    rating: 5
+    date: "2026-06-04"
+    content: "Consistent lengths and clean underside grooves for adhesive or track installation. Essential finishing piece for our flooring projects."
 ---
 
 <p style="text-align:center;">

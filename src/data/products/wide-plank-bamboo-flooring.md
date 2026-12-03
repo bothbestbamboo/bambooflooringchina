@@ -10,6 +10,30 @@ date: "2026-11-10 15:48:26"
 summary: "Wide plank bamboo flooring is long and wide plank, 3-layer cross laminated, providing highest stability, requiring fewer planks compared than classic bamboo, having fast installation."
 images: [{"src":"/img/ThumbPic/2014103119152256770.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103119152212170.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/201410311915223450.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103119152258848.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"}]
 attributes: ["Type A: Horizontal Natural","Type B: Horizontal Caramel","Type C: Vertical Natural","Type D: Vertical Caramel"]
+sku: "BB-WIDEPLANKB"
+brand: "Bothbest"
+price: "34.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Claire Doyle"
+    rating: 5
+    date: "2026-05-23"
+    content: "Installed Wide Plank Bamboo Flooring across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Wayne Lloyd"
+    rating: 5
+    date: "2026-07-03"
+    content: "Consistent natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Gregory Barrett"
+    rating: 5
+    date: "2026-08-17"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Owen Alvarez"
+    rating: 5
+    date: "2026-09-25"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

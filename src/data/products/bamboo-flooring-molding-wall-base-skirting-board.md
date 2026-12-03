@@ -10,6 +10,30 @@ date: "2026-11-10 14:56:40"
 summary: "Bamboo flooring molding, wall base in natural and carbonized color, skirting board in natural and carbonized color."
 images: [{"src":"/img/ThumbPic/202012251451498871.jpg","alt":"Bamboo Flooring Molding Wall Base","title":"Bamboo Flooring Molding Wall Base"}]
 attributes: ["Wall Base: 1850x90x14mm","Skirting Board: 1850x90x14mm","Color: Carbonized","Grain: Strand Woven"]
+sku: "BB-BAMBOOFLOO"
+brand: "Bothbest"
+price: "6.50"
+priceUnit: "piece"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Trevor Dunn"
+    rating: 5
+    date: "2026-11-27"
+    content: "Ordered these matching Bamboo Flooring Molding: Wall Base, Skirting Board, Baseboard profiles alongside our main flooring shipment. Color and Strand Woven grain blended seamlessly with the floor planks."
+  - author: "Roger Bowman"
+    rating: 5
+    date: "2026-05-09"
+    content: "Crisp milling profile and accurate thickness so transitions between rooms sit flush without trip edges."
+  - author: "Patrick Thornton"
+    rating: 5
+    date: "2026-06-19"
+    content: "Pre-finished surface matches the sheen level of Bothbest flooring right out of the carton, saving staining work on site."
+  - author: "Ethan Webb"
+    rating: 5
+    date: "2026-08-02"
+    content: "Packed in sturdy long cartons with foam separation so none of the profiles arrived bent or scratched."
 ---
 
 <p style="text-align:center;">

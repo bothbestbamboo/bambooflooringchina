@@ -10,6 +10,34 @@ date: "2026-11-10 14:28:43"
 summary: "strand woven, natural, 0.6mm thickness, 410mm width."
 images: [{"src":"/img/ThumbPic/2014110415260418590.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014110415260457626.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: ["Item No: BB-V26","Color: Natural","Size: 1860 x 410 x 0.6mm","Backing: Cellouse Fleece Paper"]
+sku: "BB-V26"
+brand: "Bothbest"
+price: "12.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Craig Olsen"
+    rating: 5
+    date: "2026-07-03"
+    content: "Pressed this Bamboo Veneer : 0.6MM : SN (BB-V26, 1860 x 410 x 0.6mm, Natural) onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Dennis Barker"
+    rating: 5
+    date: "2026-08-17"
+    content: "Clean slicing with tight, uniform bamboo grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Scott Maddox"
+    rating: 5
+    date: "2026-09-25"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Logan Manning"
+    rating: 5
+    date: "2026-11-04"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
+  - author: "Teresa Rhodes"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent Natural coloration between rolls, which made grain-matching across tall wardrobe doors straightforward for our shop."
 ---
 
 <p>

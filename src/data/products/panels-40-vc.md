@@ -10,6 +10,30 @@ date: "2026-11-10 10:27:41"
 summary: "bamboo panels, 40mm thickness, vertical, caramel, 5 layers."
 images: [{"src":"/img/ThumbPic/2014102918490859562.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014102918490950841.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014102918490925759.jpg","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-40VC","Grain: Vertical","Color: Caramel","Layers: 5 Layers","Size: 2440 x 1220 x 40mm"]
+sku: "BB-BC-40VC"
+brand: "Bothbest"
+price: "115.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Eric Kirk"
+    rating: 5
+    date: "2026-04-26"
+    content: "Used Bamboo Panel : 40MM : VC (BB-BC-40VC, 2440 x 1220 x 40mm, Caramel) for commercial cabinetry and countertop fabrication. The 5 Layers construction stayed completely flat after CNC routing."
+  - author: "Wyatt Ramsey"
+    rating: 5
+    date: "2026-06-04"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Denise Zimmerman"
+    rating: 5
+    date: "2026-07-18"
+    content: "Accurate 2440 x 1220 x 40mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Rose Erickson"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent Caramel color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

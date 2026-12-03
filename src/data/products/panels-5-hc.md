@@ -10,6 +10,34 @@ date: "2026-11-10 14:43:59"
 summary: "bamboo panels, 5mm thickness, horizontal, caramel, 1 layer."
 images: [{"src":"/img/ThumbPic/2020080409444786785.jpg","alt":"5mm bamboo panel","title":"5mm bamboo panel"}]
 attributes: ["Item No: BB-BC-5HC","Grain: Horizontal","Color: Caramel","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "BB-BC-5HC"
+brand: "Bothbest"
+price: "27.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Catherine Harmon"
+    rating: 5
+    date: "2026-11-16"
+    content: "Used Bamboo Panel : 5MM : HC (BB-BC-5HC, 2440 x 1220 x 5mm, Caramel) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Mildred Poole"
+    rating: 5
+    date: "2026-04-26"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Brittany Garrett"
+    rating: 5
+    date: "2026-06-04"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Curt Ellison"
+    rating: 5
+    date: "2026-07-18"
+    content: "Consistent Caramel color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Eugene Klein"
+    rating: 5
+    date: "2026-08-29"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

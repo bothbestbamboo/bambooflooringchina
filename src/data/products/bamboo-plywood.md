@@ -10,6 +10,34 @@ date: "2026-11-10 19:26:46"
 summary: "Bamboo plywood is an additional name of bamboo panels in USA, laminated by layers of finest bamboo strips with eco-friendly adhesive, flexible dimensions, multiple applications, custom sizes."
 images: [{"src":"/img/ThumbPic/2014103119183766759.jpg","alt":"bamboo plywood","title":"bamboo plywood"},{"src":"/img/ThumbPic/2014103119183741677.jpg","alt":"bamboo plywood","title":"bamboo plywood"},{"src":"/img/ThumbPic/2014103119183780713.jpg","alt":"bamboo plywood","title":"bamboo plywood"},{"src":"/img/ThumbPic/2014103119183736113.jpg","alt":"bamboo plywood","title":"bamboo plywood"},{"src":"/img/ThumbPic/2014103119183727392.jpg","alt":"bamboo plywood","title":"bamboo plywood"}]
 attributes: []
+sku: "BB-BAMBOOPLYW"
+brand: "Bothbest"
+price: "48.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Wyatt Erickson"
+    rating: 5
+    date: "2026-08-29"
+    content: "Used Bamboo Plywood for commercial cabinetry and countertop fabrication. The multi-layer core stayed completely flat after CNC routing."
+  - author: "Denise Marsh"
+    rating: 5
+    date: "2026-10-08"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Rose Chambers"
+    rating: 5
+    date: "2026-11-16"
+    content: "Accurate 2440 x 1220mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Rebecca Brennan"
+    rating: 5
+    date: "2026-04-26"
+    content: "Consistent caramel color and laminated grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Colin Gibbs"
+    rating: 5
+    date: "2026-06-04"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

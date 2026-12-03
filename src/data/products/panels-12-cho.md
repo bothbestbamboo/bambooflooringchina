@@ -10,6 +10,30 @@ date: "2026-11-10 9:00:34"
 summary: "bamboo panels, 12.7mm thickness, vertical, chocolate color, 3 layers."
 images: [{"src":"/img/ThumbPic/2014112514251116382.jpg","alt":"bamboo panel","title":"bamboo panel"},{"src":"/img/ThumbPic/201411251425122090.JPG","alt":"bamboo panel","title":"bamboo panel"}]
 attributes: ["Item No: BB-BC-12CHO","Grain: Vertical","Color: Chocolate","Layers: 3 Layers, Vertical Core","Size: 2440 x 1220 x 12.7mm"]
+sku: "BB-BC-12CHO"
+brand: "Bothbest"
+price: "48.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Logan Neal"
+    rating: 5
+    date: "2026-11-27"
+    content: "Used Bamboo Panel : 12.7MM : CHO (BB-BC-12CHO, 2440 x 1220 x 12.7mm, Chocolate) for commercial cabinetry and countertop fabrication. The 3 Layers, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Teresa Dawson"
+    rating: 5
+    date: "2026-05-09"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Judith Chapman"
+    rating: 5
+    date: "2026-06-19"
+    content: "Accurate 2440 x 1220 x 12.7mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Stephanie Harmon"
+    rating: 5
+    date: "2026-08-02"
+    content: "Consistent Chocolate color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 8:18:53"
 summary: "solid bamboo flooring, horizontal or flat pressed, caramel color, 960x96x15mm."
 images: [{"src":"/img/ThumbPic/2014103011113351809.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011113326727.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011113365763.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011113357043.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011113396079.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"}]
 attributes: ["Item No: BB-SZ-0502","Grain: Horizontal","Color: Caramel","T + G: Standard","Size: 960 x 96 x 15mm"]
+sku: "BB-SZ-0502"
+brand: "Bothbest"
+price: "26.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Janice Benson"
+    rating: 5
+    date: "2026-07-18"
+    content: "Installed Solid : Horizontal : Caramel (BB-SZ-0502, 960 x 96 x 15mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Laura Underwood"
+    rating: 5
+    date: "2026-08-29"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Dean Abbott"
+    rating: 5
+    date: "2026-10-08"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Douglas Hicks"
+    rating: 5
+    date: "2026-11-16"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

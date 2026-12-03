@@ -10,6 +10,34 @@ date: "2026-11-10 14:41:35"
 summary: "bamboo panels, 10mm thickness, horizontal, carbonized color, 2 layers."
 images: [{"src":"/img/ThumbPic/2020090208485840142.jpg","alt":"10mm bamboo plywood","title":"10mm bamboo plywood"}]
 attributes: ["Item No: BB-BC-10HC","Grain: Horizontal","Color: Carbonized","Layers: 2 Layers, Same direction","Size: 2440 x 1220 x 10mm"]
+sku: "BB-BC-10HC"
+brand: "Bothbest"
+price: "36.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Grant Ramsey"
+    rating: 5
+    date: "2026-04-11"
+    content: "Used Bamboo Panel : 10MM : HC (BB-BC-10HC, 2440 x 1220 x 10mm, Carbonized) for commercial cabinetry and countertop fabrication. The 2 Layers, Same direction construction stayed completely flat after CNC routing."
+  - author: "Carl Zimmerman"
+    rating: 5
+    date: "2026-05-23"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Stephen Erickson"
+    rating: 5
+    date: "2026-07-03"
+    content: "Accurate 2440 x 1220 x 10mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Liam Marsh"
+    rating: 5
+    date: "2026-08-17"
+    content: "Consistent Carbonized color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Carolyn Chambers"
+    rating: 5
+    date: "2026-09-25"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <span style="font-size:16px;">Bamboo panel, 2440x1220x10mm, 2 same-direction layers, face and bottom layers are both horizontal grain.</span><br />

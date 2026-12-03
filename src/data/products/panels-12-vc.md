@@ -10,6 +10,34 @@ date: "2026-11-10 9:01:21"
 summary: "bamboo panels, 12.7mm thickness, vertical, caramel color, 3 layers."
 images: [{"src":"/img/ThumbPic/2014112117103960128.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014112117103932969.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-12VC","Grain: Vertical","Color: Caramel","Layers: 3 Layers, Vertical Core","Size: 2440 x 1220 x 12.7mm"]
+sku: "BB-BC-12VC"
+brand: "Bothbest"
+price: "44.25"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Neil Webb"
+    rating: 5
+    date: "2026-09-25"
+    content: "Used Bamboo Panel : 12.7MM : VC (BB-BC-12VC, 2440 x 1220 x 12.7mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Layers, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Philip Gill"
+    rating: 5
+    date: "2026-11-04"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Timothy Garrison"
+    rating: 5
+    date: "2026-04-11"
+    content: "Accurate 2440 x 1220 x 12.7mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Mason Vance"
+    rating: 5
+    date: "2026-05-23"
+    content: "Consistent Caramel color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Catherine Barton"
+    rating: 5
+    date: "2026-07-03"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

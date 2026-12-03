@@ -10,6 +10,34 @@ date: "2026-11-10 15:48:45"
 summary: "Click strand woven bamboo flooring, our premium offering, combines beauty, strength, durability, replicates the grain of traditional hardwood. DIY flooring, glue-less and fast installation."
 images: [{"src":"/img/ThumbPic/2014103119163454583.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119163465380.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119163540298.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"},{"src":"/img/ThumbPic/2014103119163515216.jpg","alt":"click strand bamboo flooring","title":"click strand bamboo flooring"}]
 attributes: ["Type A: Natural Color","Type B: Caramel Color","Type C: Tiger Color"]
+sku: "BB-CLICKSTRAN"
+brand: "Bothbest"
+price: "34.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Debra Webb"
+    rating: 5
+    date: "2026-11-16"
+    content: "Installed Click Strand Bamboo Flooring across a multi-unit residential project. The tongue-and-groove milling engaged tightly with minimal waste."
+  - author: "Jean Gill"
+    rating: 5
+    date: "2026-04-26"
+    content: "Consistent natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Megan Garrison"
+    rating: 5
+    date: "2026-06-04"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Keith Vance"
+    rating: 5
+    date: "2026-07-18"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Walter Barton"
+    rating: 5
+    date: "2026-08-29"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

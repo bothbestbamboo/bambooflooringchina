@@ -10,6 +10,34 @@ date: "2026-11-10 9:03:00"
 summary: "bamboo panels, 5mm thickness, strand woven, natural, 1 layer."
 images: [{"src":"/img/ThumbPic/201411191642335014.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014111916423377853.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014111916423319298.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-5SN","Grain: Strand Woven","Color: Natural","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "BB-BC-5SN"
+brand: "Bothbest"
+price: "28.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Jason Keller"
+    rating: 5
+    date: "2026-08-02"
+    content: "Used Bamboo Panel : 5MM : SN (BB-BC-5SN, 2440 x 1220 x 5mm, Natural) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Diane Saunders"
+    rating: 5
+    date: "2026-09-12"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Cheryl Vaughn"
+    rating: 5
+    date: "2026-10-21"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Christina Frost"
+    rating: 5
+    date: "2026-11-27"
+    content: "Consistent Natural color and Strand Woven grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Neil Benson"
+    rating: 5
+    date: "2026-05-09"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

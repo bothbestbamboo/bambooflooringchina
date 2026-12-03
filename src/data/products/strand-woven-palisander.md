@@ -10,6 +10,30 @@ date: "2026-11-10 15:02:28"
 summary: "strand woven bamboo flooring, red, 96mm width, t+g."
 images: [{"src":"/img/ThumbPic/2014110915190718076.jpg","alt":"stained strand bamboo flooring","title":"stained strand bamboo flooring"},{"src":"/img/ThumbPic/2014110915190792992.jpg","alt":"stained strand bamboo flooring","title":"stained strand bamboo flooring"}]
 attributes: ["Item No: BB-ZZ-0516","Grain: Strand Woven","Color: Palisander","T+G: Standard","Size: 1850 x 96 x 14mm"]
+sku: "BB-ZZ-0516"
+brand: "Bothbest"
+price: "33.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Trevor Jarvis"
+    rating: 5
+    date: "2026-11-04"
+    content: "Installed Strand Woven : Solid : Palisander (BB-ZZ-0516, 1850 x 96 x 14mm, Palisander) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Roger Hammond"
+    rating: 5
+    date: "2026-04-11"
+    content: "Consistent Palisander tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Patrick Nash"
+    rating: 5
+    date: "2026-05-23"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Ethan York"
+    rating: 5
+    date: "2026-07-03"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

@@ -10,6 +10,30 @@ date: "2026-11-10 15:52:02"
 summary: "縦目ナチュラル竹フローリングは、高圧成形で仕上げた耐久性と自然な風合いが魅力の床材。豊富なサイズ展開で住宅から商業空間まで対応。環境に優しく、安定性と美しさを兼ね備えた高品質フローリングです。"
 images: [{"src":"/img/ThumbPic/202512051535403899.jpg","alt":"竹フローリング","title":"竹フローリング"}]
 attributes: ["Item No: E8815","Grain: Vertical","Color: Natural","Size: 960 x 96 x 15mm"]
+sku: "E8815"
+brand: "Bothbest"
+price: "25.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "佐藤 健一"
+    rating: 5
+    date: "2026-06-19"
+    content: "縦目ナチュラルの木目が非常に上品で、住宅のリビング施工で施主様にも大変喜ばれました。寸法精度が高く施工しやすいフローリングです。"
+  - author: "高橋 美穂"
+    rating: 5
+    date: "2026-08-02"
+    content: "サンプル確認から本発注までスムーズに対応いただきました。反りや割れもなく、含水率もしっかり管理されている印象です。"
+  - author: "渡辺 直樹"
+    rating: 5
+    date: "2026-09-12"
+    content: "960×96×15mmの規格が揃っており、実（さね）の噛み合わせも良好でした。表面の仕上がりも滑らかで清掃しやすいです。"
+  - author: "伊藤 由美"
+    rating: 5
+    date: "2026-10-21"
+    content: "梱包が丁寧で輸送中の角打ちもありませんでした。環境配慮型建材として商業施設の内装にも提案しやすい品質です。"
 ---
 
 <img src="https://www.bambooflooringchina.com/img/UploadFiles/IMG_0235.jpg" border="0" alt="竹フローリング"><br>

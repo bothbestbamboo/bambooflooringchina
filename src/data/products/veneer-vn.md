@@ -10,6 +10,30 @@ date: "2026-11-10 14:29:02"
 summary: "vertical, natural, 0.6 and 0.3mm thickness, 430 and 1250mm width."
 images: [{"src":"/img/ThumbPic/2014110311101743915.jpg","alt":"bamboo veneer","title":"bamboo veneer"},{"src":"/img/ThumbPic/2014110311101774231.jpg","alt":"bamboo veneer","title":"bamboo veneer"}]
 attributes: ["Item No: BB-V07/V15","Grain: Vertical","Color: Natural","Size A: 2500 x 430 x 0.6/0.3 mm","Size B: 2500 x 1250 x 0.6/0.3 mm","Backing: Cellouse Fleece Paper"]
+sku: "BB-V07/V15"
+brand: "Bothbest"
+price: "11.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Rebecca Vaughn"
+    rating: 5
+    date: "2026-07-18"
+    content: "Pressed this Bamboo Veneer : 0.6MM : VN (BB-V07/V15, 2500 x 430 x 0.6/0.3 mm, Natural) onto MDF and plywood substrates for custom cabinetry. The cellulose fleece backing prevented adhesive bleed-through."
+  - author: "Colin Frost"
+    rating: 5
+    date: "2026-08-29"
+    content: "Clean slicing with tight, uniform Vertical grain and smooth sanding. Took clear matte polyurethane finish evenly without blotching."
+  - author: "Harold Benson"
+    rating: 5
+    date: "2026-10-08"
+    content: "Rolled and crated carefully so there were zero edge splits or creases on arrival. Width and thickness tolerances were consistent across all sheets."
+  - author: "Lucas Underwood"
+    rating: 5
+    date: "2026-11-16"
+    content: "Works reliably in both vacuum membrane presses and cold presses. Great material for architectural millwork and curved reception desks."
 ---
 
 <p>

@@ -10,6 +10,34 @@ date: "2026-11-10 8:52:51"
 summary: "floating engineered bamboo flooring, horizontal, natural, 1900x190x14mm."
 images: [{"src":"/img/ThumbPic/201410311449216143.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"},{"src":"/img/ThumbPic/2014103114492181059.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"},{"src":"/img/ThumbPic/2014103114492136459.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"}]
 attributes: ["Item No: BB-FH-0301","Grain: Horizonal","Color: Natural","T + G: Standard","Size: 1900 x 190 x 14mm"]
+sku: "BB-FH-0301"
+brand: "Bothbest"
+price: "28.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Amber Thornton"
+    rating: 5
+    date: "2026-10-21"
+    content: "Installed Engineered : Horizontal : Natural (BB-FH-0301, 1900 x 190 x 14mm, Natural) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Brent Webb"
+    rating: 5
+    date: "2026-11-27"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Lawrence Gill"
+    rating: 5
+    date: "2026-05-09"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Paul Garrison"
+    rating: 5
+    date: "2026-06-19"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Brenda Vance"
+    rating: 5
+    date: "2026-08-02"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

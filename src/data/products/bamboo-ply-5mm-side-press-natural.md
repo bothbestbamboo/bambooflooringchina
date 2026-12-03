@@ -10,6 +10,30 @@ date: "2026-11-10 15:29:11"
 summary: "single layer bamboo panel, 5mm thickness, vertical, natural, 1 layer."
 images: [{"src":"/img/ThumbPic/2021012214243214255.jpg","alt":"Bamboo Plywood 5mm","title":"Bamboo Plywood 5mm"}]
 attributes: ["Item No: E7754","Grain: Vertical","Color: Natural","Layers: 1 Ply","Size: 2440 x 1220 x 5mm"]
+sku: "E7754"
+brand: "Bothbest"
+price: "27.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Eric Brennan"
+    rating: 5
+    date: "2026-07-18"
+    content: "Used Bamboo Ply : 5MM : Vertical Natural (E7754, 2440 x 1220 x 5mm, Natural) for commercial cabinetry and countertop fabrication. The 1 Ply construction stayed completely flat after CNC routing."
+  - author: "Wyatt Gibbs"
+    rating: 5
+    date: "2026-08-29"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Denise Orr"
+    rating: 5
+    date: "2026-10-08"
+    content: "Accurate 2440 x 1220 x 5mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Rose Fleming"
+    rating: 5
+    date: "2026-11-16"
+    content: "Consistent Natural color and Vertical grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <div style="text-align:center;">

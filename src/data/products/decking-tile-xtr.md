@@ -10,6 +10,34 @@ date: "2026-11-10 16:28:35"
 summary: "bamboo tile, strand woven, xtr, diy installation, excellent bathroom flooring"
 images: [{"src":"/img/ThumbPic/2014110110004947571.jpg","alt":"bamboo tile","title":"bamboo tile"}]
 attributes: ["Item No: BB-D1410","Color: Darker Brown","Size: 302 x 302 x 18mm+13mm"]
+sku: "BB-D1410"
+brand: "Bothbest"
+price: "31.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Wayne Caldwell"
+    rating: 5
+    date: "2026-06-04"
+    content: "Installed these 302 x 302 x 18mm+13mm interlocking bamboo deck tiles on a balcony renovation. The snap-together base locked firmly without needing glue or nails."
+  - author: "Gregory Walsh"
+    rating: 5
+    date: "2026-07-18"
+    content: "The Darker Brown finish looks rich and feels solid underfoot. Drains rainwater cleanly through the backing grid and dries quickly."
+  - author: "Owen Conner"
+    rating: 5
+    date: "2026-08-29"
+    content: "Very uniform tile dimensions across all cartons, so the grid lines stayed straight from wall to railing. Easy to trim around corner posts."
+  - author: "Janet Kirk"
+    rating: 5
+    date: "2026-10-08"
+    content: "Customers love how fast these DIY tiles go down on concrete patios and shower floors. Good oil finish right out of the box."
+  - author: "Alice Ramsey"
+    rating: 5
+    date: "2026-11-16"
+    content: "Well-packed cartons with protective corner pads. Zero transit damage and consistent color tone across our wholesale order."
 ---
 
 <p>

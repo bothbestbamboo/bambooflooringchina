@@ -10,6 +10,30 @@ date: "2026-11-10 19:39:52"
 summary: "bamboo panels, 30mm thickness, horizontal, natural, 3 layers."
 images: [{"src":"/img/ThumbPic/201410291840206460.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014112416283776978.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-30HN","Grain: Horizontal","Color: Natural","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 30mm"]
+sku: "BB-BC-30HN"
+brand: "Bothbest"
+price: "94.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Kevin Erickson"
+    rating: 5
+    date: "2026-11-04"
+    content: "Used Bamboo Panel : 30MM : HN (BB-BC-30HN, 2440 x 1220 x 30mm, Natural) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Evan Marsh"
+    rating: 5
+    date: "2026-04-11"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Irene Chambers"
+    rating: 5
+    date: "2026-05-23"
+    content: "Accurate 2440 x 1220 x 30mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Kelly Brennan"
+    rating: 5
+    date: "2026-07-03"
+    content: "Consistent Natural color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

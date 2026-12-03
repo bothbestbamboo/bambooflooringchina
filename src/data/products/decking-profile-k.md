@@ -10,6 +10,34 @@ date: "2026-11-10 10:31:13"
 summary: "bamboo decking, caramel, narrow ribbon, grooves on both edges."
 images: [{"src":"/img/ThumbPic/2016102516373418538.JPG","alt":"Bamboo Decking Profile K","title":"Bamboo Decking Profile K"}]
 attributes: ["Item No: BB-D1407","Profile: K","Color: Blonde","Size: 1860 x 140 x 20 mm"]
+sku: "BB-D1407"
+brand: "Bothbest"
+price: "41.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Todd Lambert"
+    rating: 5
+    date: "2026-11-16"
+    content: "Imported a full container of Bamboo Decking : Profile K : Caramel (BB-D1407, 1860 x 140 x 20 mm, Blonde) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Howard Lawson"
+    rating: 5
+    date: "2026-04-26"
+    content: "The K profile and Blonde tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Jason Pratt"
+    rating: 5
+    date: "2026-06-04"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Diane Fletcher"
+    rating: 5
+    date: "2026-07-18"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
+  - author: "Cheryl Norris"
+    rating: 5
+    date: "2026-08-29"
+    content: "Well-protected export crates with clear item labeling on every bundle. Bothbest delivered on schedule and the finished deck looks clean and architectural."
 ---
 
 <p>

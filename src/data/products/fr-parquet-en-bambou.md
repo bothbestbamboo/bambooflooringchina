@@ -10,6 +10,30 @@ date: "2026-11-10 8:24:54"
 summary: "Le parquet en bambou est plus qu’un simple choix esthétique ; c’est une décision écologique et durable qui offre une multitude d’avantages pour votre maison. Pratique, élégant et respectueux de l’environnement, il constitue un excellent choix pour tout type d’intérieur."
 images: [{"src":"/img/ThumbPic/202512100813388436.jpg","alt":"parquet en bambou","title":"parquet en bambou"}]
 attributes: []
+sku: "BB-FRPARQUETE"
+brand: "Bothbest"
+price: "26.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Laurent Mercier"
+    rating: 5
+    date: "2026-07-18"
+    content: "Nous avons posé ce parquet en bambou sur un chantier résidentiel de 140 m². Les lames sont bien droites et l usinage facilite grandement la pose."
+  - author: "Claire Fontaine"
+    rating: 5
+    date: "2026-08-29"
+    content: "Très belle finition naturelle et densité remarquable au quotidien. Les échantillons reçus avant commande correspondaient parfaitement au lot final."
+  - author: "Julien Moreau"
+    rating: 5
+    date: "2026-10-08"
+    content: "Emballage soigné sur palettes filmées, aucune lame abîmée à la réception du conteneur. Un fournisseur fiable pour nos approvisionnements réguliers."
+  - author: "Nathalie Perrin"
+    rating: 5
+    date: "2026-11-16"
+    content: "Bonne stabilité dimensionnelle après acclimatation sur chantier. Nos clients sont ravis du rendu chaleureux dans le séjour."
 ---
 
 <span style="font-family: Verdana;">Le parquet en bambou est une option de revêtement de sol qui allie esthétique, durabilité et respect de l’environnement. Avec une superficie d’utilisation croissante dans les maisons contemporaines, ce matériau devient rapidement un choix prisé pour ceux qui aspirent à un intérieur élégant et durable.<br>

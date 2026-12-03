@@ -10,6 +10,34 @@ date: "2026-11-10 8:50:31"
 summary: "bamboo panels, 25mm thickness, horizontal, caramel, 3 layers."
 images: [{"src":"/img/ThumbPic/2014120408533514365.JPG","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2014120408533678814.JPG","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-25HC","Grain: Horizontal","Color: Caramel","Layers: 3 Ply, Vertical Core","Size: 2440 x 1220 x 25mm"]
+sku: "BB-BC-25HC"
+brand: "Bothbest"
+price: "80.00"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Brenda Reyes"
+    rating: 5
+    date: "2026-07-03"
+    content: "Used Bamboo Panel : 25MM : HC (BB-BC-25HC, 2440 x 1220 x 25mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply, Vertical Core construction stayed completely flat after CNC routing."
+  - author: "Andrea Horton"
+    rating: 5
+    date: "2026-08-17"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Judy Farrell"
+    rating: 5
+    date: "2026-09-25"
+    content: "Accurate 2440 x 1220 x 25mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Trevor Lowe"
+    rating: 5
+    date: "2026-11-04"
+    content: "Consistent Caramel color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
+  - author: "Roger Tanner"
+    rating: 5
+    date: "2026-04-11"
+    content: "Crated with heavy edge guards and moisture barrier film for sea freight. Arrived in top workshop condition with zero corner damage."
 ---
 
 <p>

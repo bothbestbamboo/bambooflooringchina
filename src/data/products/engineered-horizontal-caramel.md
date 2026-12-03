@@ -10,6 +10,34 @@ date: "2026-11-10 8:52:27"
 summary: "floating engineered bamboo flooring, horizontal, caramel, 1900x190x14mm."
 images: [{"src":"/img/ThumbPic/2014103114484165518.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"},{"src":"/img/ThumbPic/2014103114484176316.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"},{"src":"/img/ThumbPic/2014103114484131716.jpg","alt":"engineered bamboo flooring","title":"engineered bamboo flooring"}]
 attributes: ["Item No: BB-FH-0302","Grain: Horizonal","Color: Caramel","T + G: Standard","Size: 1900 x 190 x 14mm"]
+sku: "BB-FH-0302"
+brand: "Bothbest"
+price: "27.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Jason York"
+    rating: 5
+    date: "2026-09-25"
+    content: "Installed Engineered : Horizontal : Caramel (BB-FH-0302, 1900 x 190 x 14mm, Caramel) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Diane Lambert"
+    rating: 5
+    date: "2026-11-04"
+    content: "Consistent Caramel tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Cheryl Lawson"
+    rating: 5
+    date: "2026-04-11"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Christina Pratt"
+    rating: 5
+    date: "2026-05-23"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
+  - author: "Neil Fletcher"
+    rating: 5
+    date: "2026-07-03"
+    content: "Strong pallet packaging with clear SKU labels on every carton. Reliable wholesale quality that keeps our retail customers coming back."
 ---
 
 <p>

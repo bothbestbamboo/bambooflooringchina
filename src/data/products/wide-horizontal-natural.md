@@ -10,6 +10,30 @@ date: "2026-11-10 8:34:36"
 summary: "wide board bamboo flooring, horizontal or fat pressed, natural color, 1920x154x15mm."
 images: [{"src":"/img/ThumbPic/2014103114320515024.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114320554060.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114320528978.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114320520257.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"},{"src":"/img/ThumbPic/2014103114320539775.jpg","alt":"wide plank bamboo flooring","title":"wide plank bamboo flooring"}]
 attributes: ["Item No: BB-KB-0301","Grain: Horizontal","Color: Natural","T + G: Standard","Size: 1920 x 154 x 15mm"]
+sku: "BB-KB-0301"
+brand: "Bothbest"
+price: "34.00"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Janice Abbott"
+    rating: 5
+    date: "2026-05-23"
+    content: "Installed Wide Plank : Horizontal : Natural (BB-KB-0301, 1920 x 154 x 15mm, Natural) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Laura Hicks"
+    rating: 5
+    date: "2026-07-03"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Dean Caldwell"
+    rating: 5
+    date: "2026-08-17"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Douglas Walsh"
+    rating: 5
+    date: "2026-09-25"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

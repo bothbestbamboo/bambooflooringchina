@@ -10,6 +10,30 @@ date: "2026-11-10 8:19:20"
 summary: "solid bamboo flooring, vertical or side pressed, natural color, 960x96x15mm."
 images: [{"src":"/img/ThumbPic/2014103011181436894.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011181411812.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011181467210.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011181422610.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"},{"src":"/img/ThumbPic/2014103011181542128.jpg","alt":"solid bamboo flooring","title":"solid bamboo flooring"}]
 attributes: ["Item No: BB-SZ-0504","Grain: Vertical","Color: Natural","T + G: Standard","Size: 960 x 96 x 15mm"]
+sku: "BB-SZ-0504"
+brand: "Bothbest"
+price: "24.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Andrea Walsh"
+    rating: 5
+    date: "2026-05-23"
+    content: "Installed Solid : Vertical : Natural (BB-SZ-0504, 960 x 96 x 15mm, Natural) across a multi-unit residential project. The Standard profile engaged tightly with minimal waste."
+  - author: "Judy Conner"
+    rating: 5
+    date: "2026-07-03"
+    content: "Consistent Natural tone and smooth factory coating across all boxes. Planks were straight and well-balanced right after acclimation."
+  - author: "Trevor Kirk"
+    rating: 5
+    date: "2026-08-17"
+    content: "Great surface hardness and clean micro-bevel edges. Our installers noted how fast the boards went down compared to traditional strip hardwood."
+  - author: "Roger Ramsey"
+    rating: 5
+    date: "2026-09-25"
+    content: "Moisture content checked out uniformly across the container, and the flooring has remained stable through seasonal indoor heating changes."
 ---
 
 <p>

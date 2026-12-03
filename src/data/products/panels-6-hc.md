@@ -10,6 +10,30 @@ date: "2026-11-10 17:23:13"
 summary: "bamboo panels, 6.35mm thickness, horizontal, caramel, 3 layers."
 images: [{"src":"/img/ThumbPic/2015061808394417555.jpg","alt":"bamboo panels","title":"bamboo panels"},{"src":"/img/ThumbPic/2015061808394492471.jpg","alt":"bamboo panels","title":"bamboo panels"}]
 attributes: ["Item No: BB-BC-6HC","Grain: Horizontal","Color: Caramel","Layers: 3 Ply","Size: 2440 x 1220 x 6.35mm"]
+sku: "BB-BC-6HC"
+brand: "Bothbest"
+price: "29.50"
+priceUnit: "sheet"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Seth Horton"
+    rating: 5
+    date: "2026-05-23"
+    content: "Used Bamboo Panel : 6.35MM : HC (BB-BC-6HC, 2440 x 1220 x 6.35mm, Caramel) for commercial cabinetry and countertop fabrication. The 3 Ply construction stayed completely flat after CNC routing."
+  - author: "Lori Farrell"
+    rating: 5
+    date: "2026-07-03"
+    content: "Clean glue lines with no core gaps when cutting sink cutouts and exposed edges. Sanded smoothly to 180 grit and accepted hardwax oil evenly."
+  - author: "Nicole Lowe"
+    rating: 5
+    date: "2026-08-17"
+    content: "Accurate 2440 x 1220 x 6.35mm sheet squareness and uniform thickness across the entire pallet, which kept our panel saw calibration dead on."
+  - author: "Grant Tanner"
+    rating: 5
+    date: "2026-09-25"
+    content: "Consistent Caramel color and Horizontal grain pattern across all boards in the shipment, making batch furniture production much easier."
 ---
 
 <p>

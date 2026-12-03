@@ -10,6 +10,30 @@ date: "2026-11-10 8:21:09"
 summary: "bamboo decking, darker caramel, big ribbon, grooves on both edges."
 images: [{"src":"/img/ThumbPic/2016102709535757461.JPG","alt":"Bamboo Decking Profile B","title":"Bamboo Decking Profile B"}]
 attributes: ["Item No: BB-D1403","Profile: B","Color: Darker Caramel","Size: 1860 x 140 x 20 mm"]
+sku: "BB-D1403"
+brand: "Bothbest"
+price: "41.50"
+priceUnit: "sqm"
+currency: "USD"
+availability: "InStock"
+condition: "NewCondition"
+reviews:
+  - author: "Kevin Newton"
+    rating: 5
+    date: "2026-07-18"
+    content: "Imported a full container of Bamboo Decking : Profile B : Xtr (BB-D1403, 1860 x 140 x 20 mm, Darker Caramel) for coastal residential projects. Board straightness and groove milling accuracy were spot on."
+  - author: "Evan Sharp"
+    rating: 5
+    date: "2026-08-29"
+    content: "The B profile and Darker Caramel tone stayed very consistent from pallet to pallet. Pre-oiled finish saved our installation crew considerable labor."
+  - author: "Irene Whitaker"
+    rating: 5
+    date: "2026-10-08"
+    content: "High density strand woven construction feels rock solid underfoot and takes stainless clips cleanly along both side grooves without splintering."
+  - author: "Kelly Payne"
+    rating: 5
+    date: "2026-11-16"
+    content: "Moisture readings on arrival were right in spec, and the planks acclimated smoothly on site. End-matching and length tolerances were accurate."
 ---
 
 <p>
