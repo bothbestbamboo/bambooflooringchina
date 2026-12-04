@@ -86,3 +86,17 @@ Editorial industrial cover photograph, 16:9 aspect ratio, showing a quality-cont
 ```
 
 ---
+
+## news-detail-467 | Strand Woven Bamboo Decking Specifications: Class 1 Durability, Moisture Control & B2B Sourcing
+
+- **发布时间（北京时间）：** 2026-12-04 09:08:47
+- **生成模型：** `gemini-4-hydrogen`
+- **图片保存路径：** `public/img/2026/strand-woven-bamboo-decking-specifications-b2b.jpg`
+- **Frontmatter 引用路径：** `/img/2026/strand-woven-bamboo-decking-specifications-b2b.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide editorial architectural industrial photograph of commercial dark carbonized strand woven bamboo decking boards stacked neatly on an ISPM-15 export pallet inside a clean modern factory warehouse, showing crisp fine-reeded anti-slip grooves, side hidden clip channels, and dense compressed fiber end-grain texture, dramatic natural side lighting highlighting rich espresso wood-like grain, clean subtle Bothbest BambooFlooringChina technical specification tag reading 1180 kg/m3 Class 1 Durability, ultra-sharp commercial photography, 16:9 aspect ratio --ar 16:9
+```
+
+---
