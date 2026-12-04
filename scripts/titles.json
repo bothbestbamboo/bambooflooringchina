@@ -1,58 +1,490 @@
 [
   {
-    "title": "Bamboo Plywood Moisture Resistance: Surviving Kitchen Sink Cabinets",
-    "slug": "news-detail-461",
-    "image": "/img/2026/bamboo-plywood-moisture-resistance-sink-cabinet-jpg.jpg",
-    "model": "deepseek-flash",
-    "published": true,
-    "publishedAt": "2026-11-30 10:59:16"
-  },
-  {
-    "title": "Bamboo Ply Core Bond Strength Testing: Preventing Delamination",
-    "slug": "news-detail-462",
-    "image": "/img/2026/bamboo-ply-core-bond-strength-testing.jpg",
-    "model": "deepseek-flash",
-    "published": true,
-    "publishedAt": "2026-12-01 01:06:26"
-  },
-  {
-    "title": "Bamboo Deck Oiling: What Happens If You Neglect the Annual Routine",
-    "slug": "news-detail-463",
-    "image": "/img/2026/bamboo-deck-oiling-neglect-routine.jpg",
-    "model": "deepseek-flash",
-    "published": true,
-    "publishedAt": "2026-12-02 00:11:14"
-  },
-  {
-    "title": "Floating Bamboo Flooring Hollow Sound: Root Causes and Professional Solutions",
-    "slug": "news-detail-464",
-    "image": "/img/2026/floating-bamboo-flooring-hollow-sound-fixes.jpg",
-    "model": "gemini-3.8-flash",
-    "published": true,
-    "publishedAt": "2026-12-02 08:00:22"
-  },
-  {
-    "title": "Bamboo Plywood Sourcing: CARB Phase 2 Specs, MOQ and Inspection",
-    "slug": "news-detail-465",
-    "image": "/img/2026/bamboo-plywood-sourcing-carb-phase-2-specs-moq-and-inspection.jpg",
-    "model": "deepseek-flash",
-    "published": true,
-    "publishedAt": "2026-12-03 05:38:32"
-  },
-  {
-    "title": "Bamboo Flooring Supplier China: Spec Audit Checklist for Importers",
-    "slug": "news-detail-466",
-    "image": "/img/2026/bamboo-flooring-supplier-china-spec-audit.jpg",
-    "model": "deepseek-flash",
-    "published": true,
-    "publishedAt": "2026-12-03 13:15:45"
-  },
-  {
     "title": "Strand Woven Bamboo Decking Specifications: Class 1 Durability, Moisture Control & B2B Sourcing",
     "slug": "news-detail-467",
     "image": "/img/2026/strand-woven-bamboo-decking-specifications-b2b.jpg",
     "model": "gemini-4-hydrogen",
     "published": true,
     "publishedAt": "2026-12-04 09:08:47"
+  },
+  {
+    "title": "China SPC Flooring Guide: Click Systems, Wear Layers & Decors",
+    "slug": "news-detail-468",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "OEM Bamboo Flooring Sourcing in China: MOQ, Lead Time & Specs",
+    "slug": "news-detail-469",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Subfloor Leveling Guide for Click-Lock SPC & Laminate Floors",
+    "slug": "news-detail-470",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Engineered Oak Flooring from China: Plies, Grades & Finishes",
+    "slug": "news-detail-471",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Flooring Underlayment Guide: IXPE, EVA & Cork Pads Compared",
+    "slug": "news-detail-472",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Power Dekor Flooring Overview: Product Lines & Export Focus",
+    "slug": "news-detail-473",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Herringbone SPC Flooring from China: Patterns, Specs & Sourcing",
+    "slug": "news-detail-474",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "CE & E1 Certification Guide for Importing Bamboo Flooring to Europe",
+    "slug": "news-detail-475",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Expansion Gap Rules for Floating Floors in Hot & Humid Climates",
+    "slug": "news-detail-476",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "WPC Waterproof Flooring Made in China: Core Types & Textures",
+    "slug": "news-detail-477",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "SPC & MDF Skirting Boards from China: Profiles & Color Matching",
+    "slug": "news-detail-478",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Bamboo Flooring Colors & Stain Finishes Available from China",
+    "slug": "news-detail-479",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "China Laminate Flooring Guide: AC3 to AC5 Ratings & Wood Grains",
+    "slug": "news-detail-480",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Nature Home Flooring Guide: Wood, Laminate & Eco Positioning",
+    "slug": "news-detail-481",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "How to Fix Peaking, Cupping & Gapping in Floating Floors",
+    "slug": "news-detail-482",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Glue-Down & Loose-Lay LVT Flooring from China: Commercial Guide",
+    "slug": "news-detail-483",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Bushfire & Termite Standards for Bamboo Decking in Australia",
+    "slug": "news-detail-484",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Flooring Transition Strips Guide: T-Molding, Reducers & End Caps",
+    "slug": "news-detail-485",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Solid Hardwood Flooring from China: Timber Species & Millwork",
+    "slug": "news-detail-486",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Choosing Flooring Compatible with Hydronic Underfloor Heating",
+    "slug": "news-detail-487",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Export Packaging & Moisture Control for Bamboo Flooring Shipping",
+    "slug": "news-detail-488",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Wood-Plastic Composite Decking from China: Co-Extrusion Guide",
+    "slug": "news-detail-489",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Quick-Step Flooring Brand Guide: Laminate, Vinyl & Click Tech",
+    "slug": "news-detail-490",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Flush & Overlap Stair Nosing for Wood, SPC & Bamboo Floors",
+    "slug": "news-detail-491",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Commercial Sheet Vinyl Flooring from China: Specs & Applications",
+    "slug": "news-detail-492",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Custom Bamboo Plywood Thickness & Grain Options for OEM Buyers",
+    "slug": "news-detail-493",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "How to Calculate Flooring Square Meters & Waste Allowances",
+    "slug": "news-detail-494",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Versailles & Basketweave Parquet Flooring Made in China",
+    "slug": "news-detail-495",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Flooring Adhesives Guide: MS Polymer, PU & Acrylic Glues",
+    "slug": "news-detail-496",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Pre-Shipment QC Checklist for Strand Woven Bamboo Orders in China",
+    "slug": "news-detail-497",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "China Cork Flooring Guide: Floating Tiles, Patterns & Acoustics",
+    "slug": "news-detail-498",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Tarkett Commercial & Residential Flooring: Product Range Guide",
+    "slug": "news-detail-499",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "How to Verify Flooring Factory Certifications When Buying in China",
+    "slug": "news-detail-500",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Gym & Industrial Rubber Flooring from China: Rolls vs. Tiles",
+    "slug": "news-detail-501",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "UV-Resistant Bamboo Decking Finishes for Middle East Projects",
+    "slug": "news-detail-502",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Vapor & Moisture Barriers for Concrete Subfloors: Buyer Guide",
+    "slug": "news-detail-503",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Engineered Bamboo Flooring from China: Multi-Layer Core Guide",
+    "slug": "news-detail-504",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Flooring Sample Evaluation Checklist for Importers & Distributors",
+    "slug": "news-detail-505",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Kahrs Engineered Wood Flooring: Swedish Design & Craftsmanship",
+    "slug": "news-detail-506",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Wide-Plank Engineered Wood Flooring from China: Styles & Specs",
+    "slug": "news-detail-507",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Herringbone & Chevron Bamboo Flooring Patterns from China",
+    "slug": "news-detail-508",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Acoustic Underlayment for Apartments: IIC & STC Ratings Guide",
+    "slug": "news-detail-509",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Stone & Marble-Look SPC Flooring from China: Finishes & Sizes",
+    "slug": "news-detail-510",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Common Click-Lock Flooring Installation Mistakes to Avoid",
+    "slug": "news-detail-511",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Bamboo Flooring Performance in Humid South American Climates",
+    "slug": "news-detail-512",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "EIR Embossed Laminate Flooring from China: Textures & Sourcing",
+    "slug": "news-detail-513",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Karndean LVT Flooring Overview: Design Styles & Spec Insights",
+    "slug": "news-detail-514",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Decking Clips, Joists & Pedestals: Outdoor Subframe Accessories",
+    "slug": "news-detail-515",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Heavy-Duty Commercial SPC Flooring for Africa & Middle East",
+    "slug": "news-detail-516",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Surface Textures for Bamboo Flooring: Brushed, Hand-Scraped & Matte",
+    "slug": "news-detail-517",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Container Loading Guide for Importing Flooring from China",
+    "slug": "news-detail-518",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "High-Gloss & Matte Vinyl Plank Flooring Options from China",
+    "slug": "news-detail-519",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "pH-Neutral Cleaners & Maintenance Oils for Wood & Vinyl Floors",
+    "slug": "news-detail-520",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Outdoor WPC Decking Tiles from China: Interlocking DIY Systems",
+    "slug": "news-detail-521",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Pergo Laminate & Vinyl Flooring: Brand Positioning & Key Series",
+    "slug": "news-detail-522",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Smoked & Fumed Engineered Wood Flooring Made in China",
+    "slug": "news-detail-523",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Private Label Bamboo Decking Manufacturing in China: ODM Guide",
+    "slug": "news-detail-524",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Strand Woven Bamboo Click Flooring from China: Structural Guide",
+    "slug": "news-detail-525",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Choosing Flooring for Coastal Homes in Australia & Middle East",
+    "slug": "news-detail-526",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
+  },
+  {
+    "title": "Waterproof Laminate Flooring from China: Waxed Edges & Cores",
+    "slug": "news-detail-527",
+    "image": "",
+    "model": "",
+    "published": false,
+    "publishedAt": ""
   }
 ]
