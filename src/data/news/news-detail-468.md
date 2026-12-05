@@ -13,20 +13,13 @@ summary: "This technical overview details the manufacturing standards, click pro
 
 China SPC (Stone Plastic Composite) flooring utilizes a rigid core formulated with 70% to 75% calcium carbonate (CaCO3) limestone powder, 20% to 25% virgin suspension-grade polyvinyl chloride (PVC) resin, and 3% to 5% calcium-zinc (Ca-Zn) thermal stabilizers. This specific mineral-to-polymer balance yields an exceptionally dense, rigid substrate with a specific gravity between 1.95 and 2.05 g/cm³. The elimination of liquid plasticizers, combined with non-heavy-metal stabilizers, prevents volatile organic compound (VOC) off-gassing and ensures the core achieves an absolute zero-formaldehyde rating compliant with CARB Phase 2, EPA TSCA Title VI, and European EN 717-1 E0 thresholds.
 
-```
-+-----------------------------------------------------------------------+
-|  UV Protective Coating (Dual Cured, Aluminum Oxide / Ceramic Bead)   |
-+-----------------------------------------------------------------------+
-|  Transparent PVC Wear Layer (0.30 mm to 0.70 mm / 12 mil to 28 mil)   |
-+-----------------------------------------------------------------------+
-|  High-Definition Calendered PVC Decor Film (0.07 mm to 0.09 mm)       |
-+-----------------------------------------------------------------------+
-|  Rigid Extruded SPC Core (70-75% Limestone CaCO3 + 20-25% Virgin PVC) |
-|  [Precision Profiled Milled Tongue & Groove Locking Geometry]         |
-+-----------------------------------------------------------------------+
-|  Attached Acoustic Underlayment (1.0 mm to 2.0 mm IXPE, EVA, or Cork) |
-+-----------------------------------------------------------------------+
-```
+| Layer | Description |
+| :--- | :--- |
+| **UV Protective Coating** | Dual Cured, Aluminum Oxide / Ceramic Bead |
+| **Transparent PVC Wear Layer** | 0.30 mm to 0.70 mm / 12 mil to 28 mil |
+| **High-Definition Calendered PVC Decor Film** | 0.07 mm to 0.09 mm |
+| **Rigid Extruded SPC Core** | 70-75% Limestone CaCO3 + 20-25% Virgin PVC<br>[Precision Profiled Milled Tongue & Groove Locking Geometry] |
+| **Attached Acoustic Underlayment** | 1.0 mm to 2.0 mm IXPE, EVA, or Cork |
 
 Extrusion processing occurs within high-torque, counter-rotating conical or parallel twin-screw extruders operating across controlled heat zones spanning 165°C to 185°C. At this operational temperature, the PVC resin fluxes around the fine 400-mesh to 800-mesh limestone particulates, producing a homogeneous, molten compound. The material exits through a high-precision flat T-die directly into a multi-roll calender stack. 
 
