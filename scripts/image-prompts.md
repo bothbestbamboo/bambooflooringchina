@@ -17,3 +17,17 @@ A 16:9 editorial architectural photograph of precision-milled SPC rigid core flo
 ```
 
 ---
+
+## news-detail-469 | OEM Bamboo Flooring Sourcing in China: MOQ, Lead Time & Factory Specs
+
+- **发布时间（北京时间）：** 2026-12-06 15:40:28
+- **生成模型：** `gemini-4-hydrogen`
+- **图片保存路径：** `public/img/2026/oem-bamboo-flooring-china-sourcing-specs.jpg`
+- **Frontmatter 引用路径：** `/img/2026/oem-bamboo-flooring-china-sourcing-specs.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+16:9 editorial industrial architectural photograph inside a modern Chinese bamboo flooring factory quality control lab, neatly stacked strand woven bamboo flooring planks and cross-section samples on a clean steel inspection table beside a digital caliper and moisture meter, crisp warm directional studio lighting showcasing dense compressed Moso bamboo fiber grain and matte UV finish, subtle clean Bothbest / BambooFlooringChina technical spec watermark label in the corner, realistic photography, high detail, 16:9 aspect ratio --ar 16:9
+```
+
+---
