@@ -31,3 +31,17 @@ A 16:9 editorial architectural photograph of precision-milled SPC rigid core flo
 ```
 
 ---
+
+## news-detail-470 | Subfloor Leveling Requirements for Click-Lock SPC, Laminate, and Bamboo Flooring
+
+- **发布时间（北京时间）：** 2026-12-07 16:22:04
+- **生成模型：** `gemini-4-hydrogen`
+- **图片保存路径：** `public/img/2026/subfloor-leveling-click-lock-spc-laminate-bamboo.jpg`
+- **Frontmatter 引用路径：** `/img/2026/subfloor-leveling-click-lock-spc-laminate-bamboo.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial architectural construction photograph inside a modern commercial interior showing subfloor leveling inspection for click-lock flooring, a precision 2-meter brushed aluminum straightedge resting flat on smooth gray self-leveling concrete beside neat cross-section samples of click-lock SPC, high-density laminate, and carbonized strand-woven bamboo planks, crisp natural daylight from floor-to-ceiling windows, realistic concrete and wood grain textures, subtle clean technical spec overlay reading "MAX TOLERANCE: 3 MM / 2 M" and discreet "BambooFlooringChina.com" brand watermark in the bottom corner, sharp focus, industrial architectural style, 16:9 aspect ratio --ar 16:9
+```
+
+---
