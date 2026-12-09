@@ -19,3 +19,17 @@ Editorial industrial architectural photography of engineered oak flooring cross-
 ```
 
 ---
+
+## news-detail-472 | Flooring Underlayment Comparison: IXPE vs EVA vs Cork Acoustic Pads
+
+- **发布时间（北京时间）：** 2026-12-09 19:32:34
+- **生成模型：** `gemini-3.8-flash`
+- **图片保存路径：** `public/img/2026/flooring-underlayment-ixpe-eva-cork-pads.jpg`
+- **Frontmatter 引用路径：** `/img/2026/flooring-underlayment-ixpe-eva-cork-pads.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Clean editorial product comparison photograph of three architectural flooring underlayment samples: high-density black IXPE closed-cell foam, blue EVA foam, and natural agglomerated cork pad, displayed side-by-side next to a precision-milled strand woven bamboo flooring plank with a tongue-and-groove click profile, sharp macro textures, industrial studio lighting, subtle Bothbest brand technical specification overlay label, professional B2B architectural materials showcase, 16:9 aspect ratio --ar 16:9
+```
+
+---
