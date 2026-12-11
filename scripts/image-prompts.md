@@ -20,3 +20,17 @@ Editorial 16:9 industrial cover photograph of a bamboo flooring factory export b
 ```
 
 ---
+
+## news-detail-474 | Herringbone SPC Flooring from China: Patterns, Specs & Sourcing
+
+- **发布时间（北京时间）：** 2026-12-11 23:14:12
+- **生成模型：** `gemini-4-hydrogen`
+- **图片保存路径：** `public/img/2026/herringbone-spc-flooring-china-specs-sourcing.jpg`
+- **Frontmatter 引用路径：** `/img/2026/herringbone-spc-flooring-china-specs-sourcing.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial industrial architectural photograph of commercial herringbone SPC rigid core flooring planks and natural carbonized bamboo-faced SPC hybrid herringbone samples arranged in a crisp 90-degree pattern on a quality control inspection table in a modern Chinese flooring factory, precision milled A and B locking joints and IXPE acoustic backing visible in clean cross-section, balanced natural daylight and studio inspection lighting, sharp wood-grain and limestone core textures, subtle Bothbest / BambooFlooringChina logo watermark and clean technical spec label in lower right corner, 16:9 aspect ratio --ar 16:9
+```
+
+---
