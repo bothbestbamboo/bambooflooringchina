@@ -47,3 +47,17 @@ Editorial 16:9 architectural and industrial product photograph inside a bright m
 ```
 
 ---
+
+## news-detail-478 | SPC & MDF Skirting Boards from China: Manufacturing Profiles & Color Matching
+
+- **发布时间（北京时间）：** 2026-12-16 01:40:11
+- **生成模型：** `gemini-web-account`
+- **图片保存路径：** `public/img/2026/spc-mdf-skirting-boards-china-profiles-matching.jpg`
+- **Frontmatter 引用路径：** `/img/2026/spc-mdf-skirting-boards-china-profiles-matching.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial architectural and industrial product photography in 16:9 aspect ratio showing an organized display of precision-milled SPC and MDF skirting board cross-sections arranged cleanly on a matte concrete workbench beside natural strand woven bamboo flooring planks and a digital spectrophotometer colorimeter. Warm natural studio lighting highlights crisp chamfered, bullnose, and shadow-gap baseboard profiles, wood-grain PVC laminates, and solid white primer finishes. Subtle brushed-metal sample tag reading Bothbest / BambooFlooringChina rests neatly in the lower corner, shallow depth of field, ultra-sharp material textures, clean commercial catalog aesthetic.
+```
+
+---
