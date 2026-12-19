@@ -57,3 +57,17 @@ Editorial 16:9 industrial architectural photograph inside a modern flooring spec
 ```
 
 ---
+
+## news-detail-481 | Bamboo, Wood & Laminate Flooring: Natural Eco Spec Guide
+
+- **发布时间（北京时间）：** 2026-12-20 01:40:10
+- **生成模型：** `gemini-web-account`
+- **图片保存路径：** `public/img/2026/bamboo-hardwood-laminate-flooring-spec-comparison.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-hardwood-laminate-flooring-spec-comparison.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Editorial architectural studio photograph in 16:9 widescreen aspect ratio showing three precision-milled flooring sample boards arranged diagonally on a matte light-gray architectural concrete surface: a dense carbonized strand woven bamboo plank with interlocking click-lock profile showing compressed fibrous end-grain, a classic solid European white oak hardwood plank with natural cathedral grain, and a multi-layer HDF-core laminate plank revealing its melamine surface and dark fiberboard core edge. Beside the samples rest a brushed stainless steel digital vernier caliper, a raw Moso bamboo culm section, and crisp white technical sample cards with subtle minimalist grid lines. Soft diffused north-facing window lighting enters from the upper left, casting gentle architectural shadows that highlight matte UV surface sheen, micro-bevels, and milled tongue-and-groove edge tolerances. A small, understated debossed brushed-metal nameplate in the lower right corner reads "Bothbest | BambooFlooringChina" in clean sans-serif lettering. Shot on a medium-format camera, 50mm lens, f/5.6, sharp focus across the plank cross-sections, realistic industrial documentary aesthetic, restrained earthy palette of amber bamboo, warm oak, slate concrete, and muted steel, no cartoon styling, no neon accents, no floating overlays.
+```
+
+---
