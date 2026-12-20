@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-477 | WPC Waterproof Flooring China: Core Types, Surface Textures & B2B Specs
-
-- **发布时间（北京时间）：** 2026-12-15 07:23:39
-- **生成模型：** `gemini-web-account`
-- **图片保存路径：** `public/img/2026/wpc-waterproof-flooring-china-cores-textures.jpg`
-- **Frontmatter 引用路径：** `/img/2026/wpc-waterproof-flooring-china-cores-textures.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Editorial 16:9 architectural and industrial product photograph inside a bright modern flooring quality-control studio in China. Neatly arranged cross-section plank samples of WPC waterproof flooring resting on a matte charcoal slate inspection table, clearly displaying multi-layer foamed wood-plastic cores, bamboo-flour composite cores, precision click-lock milling profiles, and attached black IXPE acoustic backing pads. Top surfaces display distinct commercial textures including embossed-in-register oak grain, hand-scraped timber, and wire-brushed strand woven bamboo veneer under crisp natural directional side lighting that reveals grain depth and low-gloss matte sheen. In the soft-focus background, a minimalist architectural material wall and a brushed aluminum specification plaque feature subtle, clean laser-etched 'Bothbest | BambooFlooringChina' branding. Shot on a 50mm architectural lens, sharp foreground detail, shallow depth of field, neutral commercial color palette, 16:9 aspect ratio.
-```
-
----
-
 ## news-detail-478 | SPC & MDF Skirting Boards from China: Manufacturing Profiles & Color Matching
 
 - **发布时间（北京时间）：** 2026-12-16 01:40:11
