@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-478 | SPC & MDF Skirting Boards from China: Manufacturing Profiles & Color Matching
-
-- **发布时间（北京时间）：** 2026-12-16 01:40:11
-- **生成模型：** `gemini-web-account`
-- **图片保存路径：** `public/img/2026/spc-mdf-skirting-boards-china-profiles-matching.jpg`
-- **Frontmatter 引用路径：** `/img/2026/spc-mdf-skirting-boards-china-profiles-matching.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Editorial architectural and industrial product photography in 16:9 aspect ratio showing an organized display of precision-milled SPC and MDF skirting board cross-sections arranged cleanly on a matte concrete workbench beside natural strand woven bamboo flooring planks and a digital spectrophotometer colorimeter. Warm natural studio lighting highlights crisp chamfered, bullnose, and shadow-gap baseboard profiles, wood-grain PVC laminates, and solid white primer finishes. Subtle brushed-metal sample tag reading Bothbest / BambooFlooringChina rests neatly in the lower corner, shallow depth of field, ultra-sharp material textures, clean commercial catalog aesthetic.
-```
-
----
-
 ## news-detail-479 | Bamboo Flooring Colors and Stain Finishes: China Manufacturing Specifications
 
 - **发布时间（北京时间）：** 2026-12-17 01:40:13
