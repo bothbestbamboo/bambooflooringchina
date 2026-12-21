@@ -1,1 +1,4 @@
 node_modules
+scripts/titles.bak.json
+scripts/titles-preview.json
+scripts/auto-titles.log
