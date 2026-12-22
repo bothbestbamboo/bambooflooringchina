@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-479 | Bamboo Flooring Colors and Stain Finishes: China Manufacturing Specifications
-
-- **发布时间（北京时间）：** 2026-12-17 01:40:13
-- **生成模型：** `gemini-web-account`
-- **图片保存路径：** `public/img/2026/bamboo-flooring-colors-stain-finishes-china-specs.jpg`
-- **Frontmatter 引用路径：** `/img/2026/bamboo-flooring-colors-stain-finishes-china-specs.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Editorial 16:9 architectural and industrial studio photograph showing an organized flat-lay fan of precision-milled bamboo flooring planks in natural blonde, steamed caramel carbonized, deep thermal espresso, wire-brushed Scandinavian whitewash, and reactive smoked gray finishes arranged on a clean light concrete workbench, with subtle laser-engraved Bothbest and BambooFlooringChina branding stamped neatly on the side profile of a strand-woven sample block, soft directional natural daylight highlighting dense vascular fiber grain and matte UV lacquer sheen, shallow depth of field, high-resolution commercial photography
-```
-
----
-
 ## news-detail-480 | China Laminate Flooring: AC3 to AC5 Ratings, Wood Grains & B2B Specs
 
 - **发布时间（北京时间）：** 2026-12-19 01:40:11
