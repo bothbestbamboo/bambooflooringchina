@@ -57,3 +57,17 @@ Editorial 16:9 architectural and industrial studio photograph on a bright poured
 ```
 
 ---
+
+## news-detail-484 | Bamboo Decking Bushfire and Termite Standards in Australia: AS 3959 & AS 3660.1 Spec Guide
+
+- **发布时间（北京时间）：** 2026-12-23 01:40:11
+- **生成模型：** `gemini-web-account`
+- **图片保存路径：** `public/img/2026/bamboo-decking-australia-bushfire-termite-standards.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-decking-australia-bushfire-termite-standards.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+16:9 wide editorial architectural and industrial cover photograph of a contemporary Australian bushland-edge coastal home terrace built with deep espresso carbonized strand woven bamboo decking boards installed over galvanized steel joists using dark stainless steel hidden T-clips. Clean perimeter gravel clearance separates the suspended deck edge from native eucalyptus woodland under crisp late-afternoon Australian sunlight, illustrating bushfire setback and visible 75 mm termite inspection zone detailing. In the lower foreground rests a precision-milled rectangular cross-section sample block of dense compressed bamboo decking showing uniform fiber grain and T-clip side grooves, paired with a small matte black anodized aluminum specification tag subtly laser-engraved with "Bothbest | BambooFlooringChina". Shot on a full-frame camera with a 35mm architectural tilt-shift lens, realistic textures, balanced natural contrast, sharp focus, editorial trade publication photography style, no floating graphics or overlaid text.
+```
+
+---
