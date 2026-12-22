@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T12:17:58.318Z",
+  "updatedAt": "2026-12-22T05:00:12.124Z",
   "stats": {
     "totalSlugs": 486,
     "uniqueTitlesForDedup": 484,
-    "unpublishedInQueue": 45,
+    "unpublishedInQueue": 44,
     "lowWatermark": 15,
     "needReplenish": false,
     "nextSlugNumber": 528
@@ -2657,9 +2657,9 @@
     },
     {
       "slug": "news-detail-483",
-      "finalTitle": "Glue-Down & Loose-Lay LVT Flooring from China: Commercial Guide",
+      "finalTitle": "Glue-Down and Loose-Lay LVT Flooring: China Commercial Sourcing Guide",
       "plannedTitle": "",
-      "published": false
+      "published": true
     },
     {
       "slug": "news-detail-484",
@@ -3316,6 +3316,7 @@
     "China Laminate Flooring: AC3 to AC5 Ratings, Wood Grains & B2B Specs",
     "Bamboo, Wood & Laminate Flooring: Natural Eco Spec Guide",
     "Floating Floor Peaking, Cupping & Gapping: Technical Fixes for Bamboo Systems",
+    "Glue-Down and Loose-Lay LVT Flooring: China Commercial Sourcing Guide",
     "Few Things to Consider to Buy Bamboo Floors",
     "Unrevealing the Increasing Craze of Bamboo Flooring",
     "Why Strand Woven Bamboo Flooring Is Best Choice for Your Home",
@@ -3366,7 +3367,6 @@
     "Bamboo Plywood: The Benefits to have with, Ideally Furniture Building Material",
     "Solid Bamboo Flooring: Facts need to Know about before Purchasing",
     "Bamboo Veneer Discovering: Why choosing it is a wise option?",
-    "Glue-Down & Loose-Lay LVT Flooring from China: Commercial Guide",
     "Bushfire & Termite Standards for Bamboo Decking in Australia",
     "Flooring Transition Strips Guide: T-Molding, Reducers & End Caps",
     "Solid Hardwood Flooring from China: Timber Species & Millwork",
