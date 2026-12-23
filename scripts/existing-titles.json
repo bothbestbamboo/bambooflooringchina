@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T05:00:12.124Z",
+  "updatedAt": "2026-12-23T13:30:52.621Z",
   "stats": {
     "totalSlugs": 486,
     "uniqueTitlesForDedup": 484,
-    "unpublishedInQueue": 44,
+    "unpublishedInQueue": 43,
     "lowWatermark": 15,
     "needReplenish": false,
     "nextSlugNumber": 528
@@ -2663,9 +2663,9 @@
     },
     {
       "slug": "news-detail-484",
-      "finalTitle": "Bushfire & Termite Standards for Bamboo Decking in Australia",
+      "finalTitle": "Bamboo Decking Bushfire and Termite Standards in Australia: AS 3959 & AS 3660.1 Spec Guide",
       "plannedTitle": "",
-      "published": false
+      "published": true
     },
     {
       "slug": "news-detail-485",
@@ -3317,6 +3317,7 @@
     "Bamboo, Wood & Laminate Flooring: Natural Eco Spec Guide",
     "Floating Floor Peaking, Cupping & Gapping: Technical Fixes for Bamboo Systems",
     "Glue-Down and Loose-Lay LVT Flooring: China Commercial Sourcing Guide",
+    "Bamboo Decking Bushfire and Termite Standards in Australia: AS 3959 & AS 3660.1 Spec Guide",
     "Few Things to Consider to Buy Bamboo Floors",
     "Unrevealing the Increasing Craze of Bamboo Flooring",
     "Why Strand Woven Bamboo Flooring Is Best Choice for Your Home",
@@ -3367,7 +3368,6 @@
     "Bamboo Plywood: The Benefits to have with, Ideally Furniture Building Material",
     "Solid Bamboo Flooring: Facts need to Know about before Purchasing",
     "Bamboo Veneer Discovering: Why choosing it is a wise option?",
-    "Bushfire & Termite Standards for Bamboo Decking in Australia",
     "Flooring Transition Strips Guide: T-Molding, Reducers & End Caps",
     "Solid Hardwood Flooring from China: Timber Species & Millwork",
     "Choosing Flooring Compatible with Hydronic Underfloor Heating",
