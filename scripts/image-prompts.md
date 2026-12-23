@@ -71,3 +71,17 @@ Editorial 16:9 architectural and industrial studio photograph on a bright poured
 ```
 
 ---
+
+## news-detail-485 | Bamboo Flooring Transition Strips: T-Molding, Reducers & End Caps Guide
+
+- **发布时间（北京时间）：** 2026-12-24 01:40:11
+- **生成模型：** `gemini-web-account`
+- **图片保存路径：** `public/img/2026/bamboo-flooring-transition-strips-profiles-guide.jpg`
+- **Frontmatter 引用路径：** `/img/2026/bamboo-flooring-transition-strips-profiles-guide.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide 16:9 editorial industrial architectural cover photograph of three precision-milled solid carbonized strand-woven bamboo flooring transition strip cross-sections—a symmetrical T-molding, a tapered reducer, and a square-nose end cap—arranged neatly on a matte dark charcoal slate worktable alongside matching bamboo flooring plank cutaways and an anodized brushed aluminum U-channel mounting track. Warm natural directional window light from the left balanced by soft diffused studio fill, highlighting dense compressed bamboo fibers, sharp CNC-beveled edges, satin UV-cured surface sheen, and fine steel digital calipers resting in the upper background. Minimalist B2B architectural material library aesthetic, clean horizontal composition, shallow depth of field focused on the milled strip end-grain profiles. In the lower right corner, a subtle kraft paper specification sample tag rests flat with clean, discreet dark-brown embossed branding reading 'Bothbest' and smaller fine text 'BambooFlooringChina' underneath. Photorealistic commercial studio photography, crisp micro-texture, neutral muted palette, no bright banners or overlaid graphics.
+```
+
+---
