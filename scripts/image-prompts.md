@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-480 | China Laminate Flooring: AC3 to AC5 Ratings, Wood Grains & B2B Specs
-
-- **发布时间（北京时间）：** 2026-12-19 01:40:11
-- **生成模型：** `gemini-web-account`
-- **图片保存路径：** `public/img/2026/china-laminate-flooring-ac3-ac5-wood-grains.jpg`
-- **Frontmatter 引用路径：** `/img/2026/china-laminate-flooring-ac3-ac5-wood-grains.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Editorial 16:9 industrial architectural photograph inside a modern flooring specification studio and factory showroom. Arranged diagonally across a matte concrete workbench are precision-cut planks of high-density laminate flooring showcasing deep embossed-in-register European oak, smoked walnut, and natural strand bamboo wood grains, alongside cross-section HDF core samples displaying green moisture-resistant cores and click-lock profiles. A brushed stainless steel caliper rests beside an aluminum oxide overlay paper swatch and technical AC3, AC4, and AC5 rating cards. Subtle, understated Bothbest / BambooFlooringChina branding is laser-etched cleanly onto a small matte-black aluminum sample display plaque and the spine of a technical swatch binder in the soft-focus background. Crisp diffused north-facing studio daylight highlights the synchronized matte wood pores, micro-beveled edges, and fibrous HDF board texture. Shot on a 50mm lens, shallow depth of field, natural color grading, ultra-sharp material detail, clean commercial B2B architectural aesthetic.
-```
-
----
-
 ## news-detail-481 | Bamboo, Wood & Laminate Flooring: Natural Eco Spec Guide
 
 - **发布时间（北京时间）：** 2026-12-20 01:40:10
