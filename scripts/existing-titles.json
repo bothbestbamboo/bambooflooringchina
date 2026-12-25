@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T05:00:11.399Z",
+  "updatedAt": "2026-12-25T05:00:22.378Z",
   "stats": {
     "totalSlugs": 486,
     "uniqueTitlesForDedup": 484,
-    "unpublishedInQueue": 42,
+    "unpublishedInQueue": 41,
     "lowWatermark": 15,
     "needReplenish": false,
     "nextSlugNumber": 528
@@ -2675,9 +2675,9 @@
     },
     {
       "slug": "news-detail-486",
-      "finalTitle": "Solid Hardwood Flooring from China: Timber Species & Millwork",
+      "finalTitle": "Solid Hardwood Flooring China: Timber Species, Specs & CNC Millwork",
       "plannedTitle": "",
-      "published": false
+      "published": true
     },
     {
       "slug": "news-detail-487",
@@ -3369,7 +3369,7 @@
     "Glue-Down and Loose-Lay LVT Flooring: China Commercial Sourcing Guide",
     "Bamboo Decking Bushfire and Termite Standards in Australia: AS 3959 & AS 3660.1 Spec Guide",
     "Bamboo Flooring Transition Strips: T-Molding, Reducers & End Caps Guide",
-    "Solid Hardwood Flooring from China: Timber Species & Millwork",
+    "Solid Hardwood Flooring China: Timber Species, Specs & CNC Millwork",
     "Choosing Flooring Compatible with Hydronic Underfloor Heating",
     "Export Packaging & Moisture Control for Bamboo Flooring Shipping",
     "Wood-Plastic Composite Decking from China: Co-Extrusion Guide",

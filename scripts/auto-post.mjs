@@ -1,13 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync, spawn } from 'node:child_process';
-import { chromium } from 'playwright';
+import { execSync } from 'node:child_process';
 
-const SITE_DOMAIN = 'https://www.bambooflooringchina.com';
+const SITE_DOMAIN = '[https://www.bambooflooringchina.com](https://www.bambooflooringchina.com)';
 const START_ID_FLOOR = 460;
 const AUTO_GIT_PUSH = true;
-const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
-const GEMINI_URL = 'https://gemini.google.com/app';
 
 const ROOT_DIR = process.cwd();
 const NEWS_DIR = path.join(ROOT_DIR, 'src', 'data', 'news');
@@ -160,92 +157,119 @@ function sanitizeMarkdownBody(md) {
     .trim();
 }
 
-async function ensureDedicatedChrome() {
-  const endpoint = 'http://127.0.0.1:9222';
-  try {
-    const res = await fetch(`${endpoint}/json/version`);
-    if (res.ok) return endpoint;
-  } catch (_) {}
-
-  const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-  fs.mkdirSync(GEMINI_PROFILE_DIR, { recursive: true });
-  const child = spawn(
-    chromePath,
-    [
-      '--remote-debugging-port=9222',
-      `--user-data-dir=${GEMINI_PROFILE_DIR}`,
-      '--no-first-run',
-      '--no-default-browser-check',
-      GEMINI_URL,
-    ],
-    { detached: true, stdio: 'ignore' }
-  );
-  child.unref();
-
-  for (let i = 0; i < 15; i++) {
-    await new Promise((r) => setTimeout(r, 1000));
-    try {
-      const res = await fetch(`${endpoint}/json/version`);
-      if (res.ok) return endpoint;
-    } catch (_) {}
-  }
-  throw new Error('启动独立 Chrome 调试端口 9222 失败，请检查 Chrome 安装路径。');
-}
-
-function readClipboardText() {
-  try {
-    return execSync(
-      'powershell -NoProfile -Command "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-Clipboard -Raw"',
-      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
-    ).trim();
-  } catch (_) {
-    return '';
-  }
-}
-
-async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
+async function requestGeminiWeb(prompt, requiredMarker = '===BODY===') {
   const { requestGeminiWeb: sharedRequest } = await import('file:///D:/gemini-auto-polish/gemini-web-client.mjs');
   return await sharedRequest(prompt, requiredMarker, process.cwd());
 }
 
-function extractJsonObject(rawText) {
-  let cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+function cleanSingleLine(val) {
+  return String(val || '')
+    .replace(/^```[a-z]*\s*/i, '')
+    .replace(/\s*```$/g, '')
+    .replace(/^["'“”`]+|["'“”`]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function extractJsonObjectFallback(rawText) {
+  let cleaned = String(rawText || '').replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
   const firstBrace = cleaned.indexOf('{');
   const lastBrace = cleaned.lastIndexOf('}');
-  if (firstBrace !== -1 && lastBrace > firstBrace) cleaned = cleaned.slice(firstBrace, lastBrace + 1);
+  if (firstBrace !== -1 && lastBrace > firstBrace) {
+    cleaned = cleaned.slice(firstBrace, lastBrace + 1);
+  }
   return JSON.parse(cleaned);
+}
+
+function parseArticleResponse(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^\s*```(?:markdown|md|text|txt)?\s*\r?\n/i, '')
+    .replace(/\r?\n```\s*$/g, '')
+    .trim();
+
+  const headerRegex =
+    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?={2,}\s*(TITLE|KEYWORDS|DESCRIPTION|SUMMARY|IMAGE_FILENAME|IMAGE_PROMPT|BODY|CONTENT|END)\s*={2,}(?:\*\*|__)?[ \t]*(.*)$/gim;
+
+  const matches = [...cleaned.matchAll(headerRegex)];
+  if (matches.length > 0) {
+    const sections = {};
+    for (let i = 0; i < matches.length; i++) {
+      const key = matches[i][1].toUpperCase();
+      if (key === 'END') break;
+      const inlineVal = (matches[i][2] || '').trim();
+      const contentStart = matches[i].index + matches[i][0].length;
+      const contentEnd = i + 1 < matches.length ? matches[i + 1].index : cleaned.length;
+      const blockVal = cleaned.slice(contentStart, contentEnd).trim();
+      sections[key] = [inlineVal, blockVal].filter(Boolean).join('\n').trim();
+    }
+
+    const bodyText = (sections.BODY || sections.CONTENT || '')
+      .replace(/\r?\n```\s*$/g, '')
+      .trim();
+
+    if (sections.TITLE && bodyText) {
+      return {
+        title: cleanSingleLine(sections.TITLE),
+        keywords: cleanSingleLine(sections.KEYWORDS || ''),
+        description: cleanSingleLine(sections.DESCRIPTION || ''),
+        summary: cleanSingleLine(sections.SUMMARY || ''),
+        imageFilename: cleanSingleLine(sections.IMAGE_FILENAME || ''),
+        imagePrompt: cleanSingleLine(sections.IMAGE_PROMPT || ''),
+        content: bodyText,
+      };
+    }
+  }
+
+  // 兜底兼容：若模型仍返回 JSON，直接自动解析
+  const obj = extractJsonObjectFallback(cleaned);
+  return {
+    title: cleanSingleLine(obj.title),
+    keywords: cleanSingleLine(obj.keywords || ''),
+    description: cleanSingleLine(obj.description || ''),
+    summary: cleanSingleLine(obj.summary || ''),
+    imageFilename: cleanSingleLine(obj.imageFilename || ''),
+    imagePrompt: cleanSingleLine(obj.imagePrompt || ''),
+    content: String(obj.content || obj.body || '').trim(),
+  };
 }
 
 function buildPrompt({ presetTitle, existingTitles }) {
   const titleInstruction = presetTitle
-    ? `Target topic / working title: "${presetTitle}". Optimize this title so core commercial/technical keywords sit at the very beginning.`
-    : `Create a high-intent B2B bamboo flooring, strand woven bamboo decking, bamboo plywood, or veneer sourcing topic for international importers visiting ${SITE_DOMAIN}. Place core keywords at the very beginning. Avoid duplicating:\n- ${existingTitles.slice(-25).join('\n- ')}`;
+    ? `Target topic / working title: "${presetTitle}". Refine this title so the core commercial and technical keywords appear at the very beginning.`
+    : `Choose a practical, high-intent B2B bamboo flooring, strand woven bamboo decking, bamboo plywood, or veneer sourcing topic for international importers visiting ${SITE_DOMAIN}. Place core keywords at the very beginning and avoid duplicating:\n- ${existingTitles.slice(-25).join('\n- ')}`;
 
   return `
 You are a senior technical content strategist and bamboo building materials specialist writing for ${SITE_DOMAIN}.
-Write a comprehensive B2B English blog post of approximately 1,500 words strictly following every rule below:
+Write a thorough B2B English blog post of approximately 1,500 words following the editorial guidelines below.
 
 ${titleInstruction}
 
-STRICT RULES:
-1. GEO Structure: Conclusion-first answers beneath headings, concrete manufacturing specs (density kg/m3, Janka hardness lbf, moisture %, CARB Phase 2 / EN 717-1 E0/E1, hot-press specs), and at least one Markdown comparison/specification table.
-2. Outline Internally Only: Plan silently before writing; NEVER output the outline.
-3. Zero Citations: Strictly NO [1], [2], (Source), footnotes, or external URLs.
-4. Headings: Use ONLY H2 (##) and concise H3 (###) (under 50 characters). NEVER use H1 (#) or H4 (####) in the body.
-5. Banned Words: "ultimate guide", "elevate", "transform", "today's", "in the world of", "in conclusion", "delve", "tapestry", "testament", "game-changer", "navigate", "landscape", "unlock", "seamless", "cutting-edge", "moreover", "furthermore", "additionally". No math formulas.
-6. Single 16:9 Cover Image: Provide ONE keyword-rich image filename ending in .jpg (4-8 lowercase hyphenated words, NEVER "news-xx.jpg") and ONE detailed English 16:9 cover image prompt featuring subtle Bothbest / BambooFlooringChina branding. Do NOT embed images in the article body.
+Editorial Guidelines:
+1. GEO Structure: Start each section with a clear conclusion-first answer, include concrete manufacturing specs (density kg/m3, Janka hardness lbf, moisture %, CARB Phase 2 / EN 717-1 E0/E1, hot-press parameters), and add at least one Markdown comparison or specification table.
+2. No Visible Outline: Plan silently before writing and begin directly with the article body.
+3. Clean References: Omit [1], [2], (Source), footnotes, or external URLs.
+4. Heading Hierarchy: Use only H2 (##) and concise H3 (###) headings (under 50 characters). Avoid H1 (#) or H4 (####) in the body.
+5. Tone & Word Choice: Keep the writing direct and factual without math formulas or clichés ("ultimate guide", "elevate", "transform", "today's", "in the world of", "in conclusion", "delve", "tapestry", "testament", "game-changer", "navigate", "landscape", "unlock", "seamless", "cutting-edge", "moreover", "furthermore", "additionally").
+6. Single 16:9 Cover Image: Provide one keyword-rich lowercase hyphenated filename ending in .jpg (4–8 words, avoiding generic names like "news-xx.jpg") and one detailed English 16:9 editorial cover photograph prompt with subtle Bothbest / BambooFlooringChina branding. Do not embed images inside the body.
 
-CRITICAL OUTPUT RULE:
-Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text:
-{
-  "title": "Your Keyword-First Optimized Title",
-  "keywords": "primary keyword, secondary keyword, third keyword",
-  "description": "145-160 character factual SEO/GEO meta description",
-  "summary": "2-sentence factual summary of core findings and technical parameters",
-  "imageFilename": "keyword-rich-filename-from-title.jpg",
-  "imagePrompt": "Detailed English 16:9 editorial industrial/architectural cover photograph prompt with subtle Bothbest / BambooFlooringChina branding",
-  "content": "Full ~1500-word Markdown article body (no YAML frontmatter, no H1, with Markdown tables)"
-}
+Output Format:
+Reply in plain text using the exact section markers below (do not use JSON):
+
+===TITLE===
+Keyword-first optimized English title here
+===KEYWORDS===
+primary keyword, secondary keyword, third keyword
+===DESCRIPTION===
+145-160 character factual SEO/GEO meta description
+===SUMMARY===
+Two-sentence factual summary of core findings and technical parameters
+===IMAGE_FILENAME===
+keyword-rich-filename-from-title.jpg
+===IMAGE_PROMPT===
+Detailed English 16:9 editorial industrial or architectural cover photograph prompt with subtle Bothbest / BambooFlooringChina branding
+===BODY===
+Full ~1,500-word Markdown article body here (no YAML frontmatter, no H1, with at least one Markdown comparison or specification table)
+===END===
 `.trim();
 }
 
@@ -287,11 +311,16 @@ async function main() {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      const rawText = await requestGeminiWeb(prompt, '"content"');
-      const obj = extractJsonObject(rawText);
+      const rawText = await requestGeminiWeb(prompt, '===BODY===');
+      const obj = parseArticleResponse(rawText);
       const wordCount = String(obj.content || '').split(/\s+/).filter(Boolean).length;
       if (!obj.title || wordCount < 600) throw new Error(`正文过短（仅 ${wordCount} 词）或缺少 title`);
-      if (String(obj.imageFilename || '').includes('keyword-rich-filename-from-title')) throw new Error('检测到模板占位词');
+      if (
+        String(obj.imageFilename || '').includes('keyword-rich-filename-from-title') ||
+        String(obj.title || '').includes('Keyword-first optimized English title here')
+      ) {
+        throw new Error('检测到模板占位词');
+      }
       parsed = obj;
       break;
     } catch (err) {
