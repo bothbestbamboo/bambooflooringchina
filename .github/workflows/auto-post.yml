@@ -1,9 +1,9 @@
 name: Auto Publish Bamboo Blog Post
 
 on:
-  schedule:
-    # 北京时间 08:20 (UTC 00:20)
-    - cron: '20 0 * * *'
+  # [已迁移至 Antigravity Cloud Automations，停用旧定时触发，保留手动按钮]
+  #   # 北京时间 08:20 (UTC 00:20)
+  #   - cron: '20 0 * * *'
   workflow_dispatch:
 
 permissions:
