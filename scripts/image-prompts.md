@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-482 | Floating Floor Peaking, Cupping & Gapping: Technical Fixes for Bamboo Systems
-
-- **发布时间（北京时间）：** 2026-12-21 01:40:10
-- **生成模型：** `gemini-web-account`
-- **图片保存路径：** `public/img/2026/floating-bamboo-floor-peaking-cupping-gapping-repair.jpg`
-- **Frontmatter 引用路径：** `/img/2026/floating-bamboo-floor-peaking-cupping-gapping-repair.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Wide 16:9 editorial architectural and industrial photograph inside a sunlit commercial flooring inspection studio. Foreground features three neatly arranged cutaway samples of strand woven engineered bamboo click-lock planks on a brushed steel workbench: one angled to display tight interlocking click-profile geometry over a cross-laminated multi-ply core, a second beside a precision stainless-steel digital pinless moisture meter reading 8.2% MC and a steel straightedge checking flatness, and a third resting near brass spacer shims illustrating a 12 mm perimeter expansion gap. Midground transitions smoothly into a clean modern showroom floor of warm caramelized bamboo planks bathed in angled morning daylight from tall industrial windows. Subtle debossed matte-silver laser-etched branding reading "Bothbest" with small secondary lettering "BambooFlooringChina" appears discreetly on the end label of a sample box and a dark-slate inspection clipboard resting on the bench. Crisp shallow depth of field, authentic wood grain texture, natural architectural color grading, sharp focal clarity, no floating text overlays, no watermarks, no graphic illustrations.
-```
-
----
-
 ## news-detail-483 | Glue-Down and Loose-Lay LVT Flooring: China Commercial Sourcing Guide
 
 - **发布时间（北京时间）：** 2026-12-22 01:40:07

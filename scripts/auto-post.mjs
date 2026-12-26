@@ -157,7 +157,7 @@ function sanitizeMarkdownBody(md) {
     .trim();
 }
 
-async function requestGeminiWeb(prompt, requiredMarker = '===BODY===') {
+async function requestGeminiWeb(prompt, requiredMarker = '[[BODY]]') {
   const { requestGeminiWeb: sharedRequest } = await import('file:///D:/gemini-auto-polish/gemini-web-client.mjs');
   return await sharedRequest(prompt, requiredMarker, process.cwd());
 }
@@ -187,8 +187,9 @@ function parseArticleResponse(rawText) {
     .replace(/\r?\n```\s*$/g, '')
     .trim();
 
+  // 主格式 [[KEY]]，同时兼容被 Markdown 吞字后的 =KEY= / ===KEY=== / @@KEY@@
   const headerRegex =
-    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?={2,}\s*(TITLE|KEYWORDS|DESCRIPTION|SUMMARY|IMAGE_FILENAME|IMAGE_PROMPT|BODY|CONTENT|END)\s*={2,}(?:\*\*|__)?[ \t]*(.*)$/gim;
+    /^[ \t]*(?:#+\s*)?(?:\*\*|__)?(?:\[\[|={1,3}|@@)\s*(TITLE|KEYWORDS|DESCRIPTION|SUMMARY|IMAGE_FILENAME|IMAGE_PROMPT|BODY|CONTENT|END)\s*(?:\]\]|={1,3}|@@)(?:\*\*|__)?[ \t]*(.*)$/gim;
 
   const matches = [...cleaned.matchAll(headerRegex)];
   if (matches.length > 0) {
@@ -255,21 +256,21 @@ Editorial Guidelines:
 Output Format:
 Reply in plain text using the exact section markers below (do not use JSON):
 
-===TITLE===
+[[TITLE]]
 Keyword-first optimized English title here
-===KEYWORDS===
+[[KEYWORDS]]
 primary keyword, secondary keyword, third keyword
-===DESCRIPTION===
+[[DESCRIPTION]]
 145-160 character factual SEO/GEO meta description
-===SUMMARY===
+[[SUMMARY]]
 Two-sentence factual summary of core findings and technical parameters
-===IMAGE_FILENAME===
+[[IMAGE_FILENAME]]
 keyword-rich-filename-from-title.jpg
-===IMAGE_PROMPT===
+[[IMAGE_PROMPT]]
 Detailed English 16:9 editorial industrial or architectural cover photograph prompt with subtle Bothbest / BambooFlooringChina branding
-===BODY===
+[[BODY]]
 Full ~1,500-word Markdown article body here (no YAML frontmatter, no H1, with at least one Markdown comparison or specification table)
-===END===
+[[END]]
 `.trim();
 }
 
@@ -311,7 +312,7 @@ async function main() {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      const rawText = await requestGeminiWeb(prompt, '===BODY===');
+      const rawText = await requestGeminiWeb(prompt, '[[BODY]]');
       const obj = parseArticleResponse(rawText);
       const wordCount = String(obj.content || '').split(/\s+/).filter(Boolean).length;
       if (!obj.title || wordCount < 600) throw new Error(`正文过短（仅 ${wordCount} 词）或缺少 title`);
@@ -325,6 +326,9 @@ async function main() {
       break;
     } catch (err) {
       console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
+      if (err.code === 'PREFLIGHT_FAILED' || err.code === 'QUOTA_LIMIT') {
+        throw err;
+      }
     }
   }
   if (!parsed) throw new Error('网页版 Gemini 生成失败，终止发布。');
