@@ -57,3 +57,17 @@ Wide 16:9 editorial industrial architectural photograph inside a bright, minimal
 ```
 
 ---
+
+## news-detail-490 | Quick-Step Flooring Brand Guide: Laminate, Vinyl & Click Tech
+
+- **发布时间（北京时间）：** 2026-12-29 14:13:32
+- **生成模型：** `Pro`
+- **图片保存路径：** `public/img/2026/quick-step-flooring-laminate-vinyl-click-tech.jpg`
+- **Frontmatter 引用路径：** `/img/2026/quick-step-flooring-laminate-vinyl-click-tech.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide 16:9 editorial industrial architectural photograph inside a clean, sunlit modern flooring engineering studio and testing lab. Arranged symmetrically across a pale honed concrete workbench are four precision-cut cross-section flooring samples showing their milled locking profiles side by side: an 8 mm and 12 mm high-density fiberboard (HDF) oak-effect laminate plank displaying an angled glueless tongue-and-groove click joint and water-sealed bevel edge, a 6 mm rigid-core stone plastic composite (SPC) vinyl plank with a 0.55 mm transparent wear layer and attached 1 mm matte grey acoustic underlay, a 14 mm multi-layer engineered European oak plank with a 2.5 mm solid timber top layer over a cross-stabilized HDF core, and a dense carbonized strand woven bamboo plank showcasing compressed Moso fibers. Brushed stainless steel digital calipers angled near the click joint, a pinless moisture meter, and a compact dark-charcoal linen specification card rest neatly on the right side. Subtle debossed metallic lettering on the lower right corner of the dark linen card reads Bothbest / BambooFlooringChina. Directional natural daylight from a large side window balanced with soft architectural fill accentuates authentic embossed wood-grain micro-textures, clean CNC-milled profile geometry, and material thickness contrast. Shot on a 50mm full-frame lens, shallow depth of field, neutral palette of warm natural oak, muted stone grey, deep espresso bamboo, pale concrete, and brushed steel, photorealistic B2B trade publication quality, wide 16:9 framing, no watermarks, no third-party logos, no floating text overlays.
+```
+
+---
