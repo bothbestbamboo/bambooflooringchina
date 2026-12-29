@@ -26,7 +26,7 @@ The next process in the formation of strand woven flooring is crushing the woven
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Strand woven flooring is considered as an upgrade to the traditional bamboo flooring. Strand woven Bamboo flooring is also allergen free, which can come as a boon to many household nursing asthmatic patients.
+Strand woven flooring is considered as an upgrade to the traditional bamboo flooring. [Strand woven Bamboo flooring](/products/strand-woven-bamboo-flooring.html) is also allergen free, which can come as a boon to many household nursing asthmatic patients.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsSidebar from '../../components/NewsSidebar.astro';
+import NewsRelatedProducts from '../../components/NewsRelatedProducts.astro';
 
 export async function getStaticPaths() {
   const newsFiles = import.meta.glob('../../data/news/*.md', { eager: true });
@@ -121,7 +122,10 @@ const articleSchema = JSON.stringify({
                     <Content />
                 </div>
 
+                <NewsRelatedProducts frontmatter={frontmatter} rawBody={rawBody} limit={3} />
+
                 <nav class="bb-article-nav" aria-label="Adjacent posts">
+
                     <div>
                         {prevUrl && (
                             <a href={prevUrl} class="bb-btn bb-btn-outline-dark bb-btn-sm">&larr; Previous Guide</a>

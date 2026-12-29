@@ -63,7 +63,7 @@ Vertical Grain Bamboo Plywood</span><br>
 <span style="font-size: 14pt;"><span style="font-size: 12pt;">
 &nbsp; </span></span><br>
 <span style="font-size: 14pt;"><span style="font-size: 12pt;">
-&nbsp; Vertical bamboo plywood is made by placing the bamboo strips upright, resulting in a more consistent grain pattern with fewer visible knuckles. This style has a sleek, contemporary look and is often favored for modern interior designs.</span></span><br>
+&nbsp; [Vertical bamboo plywood](/products/bamboo-plywood-20mm-vertical-natural.html) is made by placing the bamboo strips upright, resulting in a more consistent grain pattern with fewer visible knuckles. This style has a sleek, contemporary look and is often favored for modern interior designs.</span></span><br>
 <br>
 <span style="font-size: 12pt;">
 Strand-Woven Bamboo Plywood</span><br>
@@ -93,7 +93,7 @@ Sustainability and Certifications</span><br>
 One of the main reasons people choose bamboo plywood is its eco-friendliness. However, not all bamboo products are equally sustainable. Look for certifications such as the Forest Stewardship Council (FSC) or the LEED certification to ensure the bamboo was harvested responsibly and the manufacturing process adhered to environmental standards.</span><br>
 <br>
 <span style="font-size: 12pt;">
-Adhesives and Formaldehyde Emissions</span><br>
+Adhesives and [Formaldehyde Emissions](/news/news-detail-465.html)</span><br>
 <span style="font-size: 14pt;"><span style="font-size: 12pt;">
 &nbsp; </span></span><br>
 <span style="font-size: 12pt;">

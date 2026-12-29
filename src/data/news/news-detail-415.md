@@ -11,7 +11,7 @@ summary: "When people choose bamboo flooring, they’re usually balancing two ex
 <p><span style="font-family: Verdana;"><span style="font-size: 10pt;">When people choose bamboo flooring, they’re usually balancing two expectations: a natural, warm look and the ability to stand up to daily wear. The surface finish is what connects those expectations to reality. Among the various coating systems used on bamboo, Treffert coating has earned a solid reputation for enhancing scratch resistance while maintaining clarity and color stability.</span><br>
 <br>
 <span style="font-size: 10pt;">
-From a factory technologist’s perspective, the coating is not just a final cosmetic step. It’s a functional composite layer with a specific chemistry, curing profile and mechanical behavior that directly affects performance on site. Understanding the role of Treffert coating helps explain why some bamboo floors survive years of traffic and moving furniture with minimal visible damage, while others show micro-scratches and dulling much sooner.</span><br>
+From a factory technologist’s perspective, the coating is not just a final cosmetic step. It’s a functional composite layer with a specific chemistry, curing profile and mechanical behavior that directly affects performance on site. Understanding the role of Treffert coating helps explain why some [bamboo floors](/products/product-type-BambooFlooring.html) survive years of traffic and moving furniture with minimal visible damage, while others show micro-scratches and dulling much sooner.</span><br>
 <br>
 <span style="font-size: 10pt;">
 What Makes Bamboo Different from Wood in Coating Terms</span></span>

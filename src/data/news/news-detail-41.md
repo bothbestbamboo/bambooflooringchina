@@ -59,7 +59,7 @@ Stained bamboo: bamboo planks can also be painted any colors, to match your exte
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Before installing the bamboo floors, it is left in the room where it is to be installed for a couple of days. This is done so that the board gets used to the room temperature and does not warp or twist itself out of shape after a few days. Bamboo flooring can be installed over any type of subflooring.
+Before installing the bamboo floors, it is left in the room where it is to be installed for a couple of days. This is done so that the board gets used to the room temperature and does not warp or twist itself out of shape after a few days. [Bamboo flooring](/products/product-type-BambooFlooring.html) can be installed over any type of subflooring.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

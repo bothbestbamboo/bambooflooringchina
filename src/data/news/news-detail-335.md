@@ -31,7 +31,7 @@ Standard Decking Boards Made of Bamboo</span></span></div>
 The patented Dasso CTECH technique, which compresses and heat-treats bamboo fibers, is used to create these solid boards. The end product is a thick, long-lasting substance that is perfect for decking.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-These boards, which come in both flat and grooved surfaces, are made to be easily installed with conventional screws or hidden fasteners.</span></span></div>
+These boards, which come in both flat and grooved surfaces, are made to be easily installed with conventional screws or [hidden fasteners](/products/decking-clip-screw.html).</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 2. Bamboo Composite Decking</span></span></div>

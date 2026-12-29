@@ -11,13 +11,13 @@ summary: "Strand-woven bamboo decking at 1,150–1,250 kg/m³ loses its protecti
 
 ## Bamboo Deck Oiling: The Short Answer
 
-Skipping the annual oiling routine on an exterior bamboo deck cuts realistic service life from 20–25 years down to roughly 6–9 years. The failure sequence is predictable: the factory-applied oil film wears through in high-traffic zones within 9–14 months, ultraviolet light attacks surface lignin, moisture cycles through open pores, and surface checking begins at the node lines and end grain. Strand-woven bamboo decking is dense and hard, but density does not equal weather resistance. The oil is the weather resistance.
+Skipping the annual oiling routine on an exterior bamboo deck cuts realistic service life from 20–25 years down to roughly 6–9 years. The failure sequence is predictable: the factory-applied oil film wears through in high-traffic zones within 9–14 months, ultraviolet light attacks surface lignin, moisture cycles through open pores, and surface checking begins at the node lines and end grain. [Strand-woven bamboo decking](/products/decking-profile-d.html) is dense and hard, but density does not equal weather resistance. The oil is the weather resistance.
 
 This article breaks down the material science behind that failure curve, the specifications a buyer should verify before ordering, and the correct recoat procedure for restoring a deck that has already been neglected.
 
 ## Why Unprotected Bamboo Decking Fails
 
-Exterior bamboo decking fails through three mechanisms that reinforce each other: photodegradation, moisture cycling, and biological colonization. Oil interrupts all three by sealing the pore structure of the strand matrix and blocking direct UV contact with the lignin-rich cell walls.
+Exterior [bamboo decking](/products/product-type-BambooDecking.html) fails through three mechanisms that reinforce each other: photodegradation, moisture cycling, and biological colonization. Oil interrupts all three by sealing the pore structure of the strand matrix and blocking direct UV contact with the lignin-rich cell walls.
 
 ### UV Degradation and Lignin Breakdown
 
@@ -29,7 +29,7 @@ Once the lignin matrix at the surface is compromised, the top 0.3–0.8 mm of ma
 
 ### Moisture Cycling and Cupping
 
-Strand-woven bamboo decking is manufactured at 8–10% moisture content, kiln-balanced for the destination climate. When the top face absorbs water faster than the underside, a moisture gradient forms across the board thickness. The swollen face expands while the drier underside does not, and the board cups. Cupping lifts edges above the joist line, creates trip hazards, and traps standing water in the concave face, accelerating the next cycle.
+Strand-woven bamboo decking is manufactured at 8–10% moisture content, kiln-balanced for the destination climate. When the top face absorbs water faster than the underside, a moisture gradient forms across the board thickness. The swollen face expands while the drier underside does not, and the board cups. [Cupping](/news/news-detail-482.html) lifts edges above the joist line, creates trip hazards, and traps standing water in the concave face, accelerating the next cycle.
 
 ## Specification Baseline for Exterior Bamboo Decking
 

@@ -28,12 +28,12 @@ A range of bamboo flooring solutions are available from HomeLegend, each of whic
 <span style="font-size: 11pt;">
 1. Bamboo Flooring with Strand Woven</span><br>
 <span style="font-size: 11pt;">
-One of the strongest materials on the market is bamboo that has been strand weaved. Bamboo strands are compressed under intense pressure to create this kind of flooring, which is harder than conventional hardwoods. Because Home Legend offers strand woven bamboo flooring in a variety of textures, colours, and finishes, homeowners may select the ideal complement to their interior design. Because of its durability, it is appropriate for high-traffic areas, guaranteeing resistance and longevity.</span><br>
+One of the strongest materials on the market is bamboo that has been strand weaved. Bamboo strands are compressed under intense pressure to create this kind of flooring, which is harder than conventional hardwoods. Because Home Legend offers [strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) in a variety of textures, colours, and finishes, homeowners may select the ideal complement to their interior design. Because of its durability, it is appropriate for high-traffic areas, guaranteeing resistance and longevity.</span><br>
 <br>
 <span style="font-size: 11pt;">
 2. Bamboo Flooring Horizontally</span><br>
 <span style="font-size: 11pt;">
-The traditional and organic appearance of horizontal bamboo flooring highlights the grain patterns of the bamboo. This variety has a broader plank and a more conventional appearance because bamboo strips are laminated side by side. For people who value a more organic look and wish to add cosiness and personality to their living areas, HomeLegend‘s horizontal bamboo flooring is perfect.</span><br>
+The traditional and organic appearance of [horizontal bamboo flooring](/products/horizontal-natural-bamboo-flooring.html) highlights the grain patterns of the bamboo. This variety has a broader plank and a more conventional appearance because bamboo strips are laminated side by side. For people who value a more organic look and wish to add cosiness and personality to their living areas, HomeLegend‘s horizontal bamboo flooring is perfect.</span><br>
 <br>
 <span style="font-size: 11pt;">
 3. Bamboo flooring that is vertical</span><br>

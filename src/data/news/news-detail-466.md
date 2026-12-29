@@ -9,7 +9,7 @@ image: "/img/2026/bamboo-flooring-supplier-china-spec-audit.jpg"
 summary: "A spec-first audit framework for importers vetting a bamboo flooring supplier China, covering density, Janka, moisture, formaldehyde class and press data. Includes verified export benchmarks, container loading figures and ten pre-sample questions that separate mills from trading desks."
 ---
 
-Choosing a bamboo flooring supplier China comes down to four numbers: panel density, Janka hardness, packing moisture content and formaldehyde class. A verified strand woven export panel sits at 1,150–1,250 kg/m³, 3,000–4,000 lbf on the Janka side test, 8–12% moisture at packing, and passes either CARB Phase 2 or EN 717-1 E0 depending on the destination market. Any quotation well below those benchmarks is priced on thinner material, lighter resin load or shorter press dwell, and the difference shows up in the second container, not the first.
+Choosing a [bamboo flooring](/products/product-type-BambooFlooring.html) supplier China comes down to four numbers: panel density, Janka hardness, packing moisture content and formaldehyde class. A verified strand woven export panel sits at 1,150–1,250 kg/m³, 3,000–4,000 lbf on the Janka side test, 8–12% moisture at packing, and passes either CARB Phase 2 or EN 717-1 E0 depending on the destination market. Any quotation well below those benchmarks is priced on thinner material, lighter resin load or shorter press dwell, and the difference shows up in the second container, not the first.
 
 ## Ask for the Mill Test Sheet First
 
@@ -66,7 +66,7 @@ Exterior decking uses phenol-formaldehyde at 12–18% resin solids, which is dar
 
 ## Three Product Families, Three Profiles
 
-Strand woven decking, engineered flooring and bamboo plywood are not interchangeable specifications, and a supplier strong in one is not automatically strong in the others.
+Strand woven decking, engineered flooring and [bamboo plywood](/products/bamboo-plywood.html) are not interchangeable specifications, and a supplier strong in one is not automatically strong in the others.
 
 | Product | Typical 20GP load | Key spec to confirm |
 |---|---|---|
@@ -92,7 +92,7 @@ Standard export packing runs 0.05 mm PE film, 3 mm EPE underlay, carton and fumi
 
 ### Certificates that must match the invoice
 
-FSC chain of custody, ISO 9001, CARB or EPA TSCA Title VI registration, CE marking to EN 14342 for flooring, and EN 13501-1 fire classification where the project requires it. Cross-check the certificate holder name against the invoicing entity; trading companies frequently present a partner mill's paperwork.
+FSC chain of custody, ISO 9001, CARB or EPA TSCA Title VI registration, CE marking to [EN 14342](/news/news-detail-475.html) for flooring, and EN 13501-1 fire classification where the project requires it. Cross-check the certificate holder name against the invoicing entity; trading companies frequently present a partner mill's paperwork.
 
 ## MOQ, Lead Times and Sampling
 

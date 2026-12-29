@@ -35,13 +35,13 @@ Compared to most plants, bamboo produces more oxygen and absorbs more carbon dio
 When compared to the production of hardwood, the harvesting procedure uses less energy and materials.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Low-VOC adhesives and coatings are used by many bamboo flooring producers, which lowers indoor air pollution.</span></span></div>
+Low-VOC adhesives and coatings are used by many [bamboo flooring](/products/product-type-BambooFlooring.html) producers, which lowers indoor air pollution.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Longevity and Durability: An Eco-Friendly Investment</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-A prevalent misunderstanding is that hardwood flooring is more durable than bamboo.&nbsp; Strand-woven bamboo flooring is actually among the strongest flooring materials on the market, frequently outperforming oak and maple in terms of durability.</span><br>
+A prevalent misunderstanding is that hardwood flooring is more durable than bamboo.&nbsp; [Strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) is actually among the strongest flooring materials on the market, frequently outperforming oak and maple in terms of durability.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The Significance of Durability in Sustainability</span></span></div>

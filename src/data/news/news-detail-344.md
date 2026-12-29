@@ -17,7 +17,7 @@ Presenting EcoTimber: A Leader in Eco-Friendly Flooring</span></span>
 EcoTimber is a corporation with a cause, not merely a flooring brand. One of the earliest businesses to promote environmentally friendly and sustainable flooring options was EcoTimber, which was founded in 1993. Offering items that avoided environmental impact while retaining great quality and design was the brand‘s core objective when it was first launched.</span><br>
 <br>
 <span style="font-size: 11pt;">
-EcoTimber‘s dedication to ethical material sourcing makes it stand apart. The business prioritizes environmental preservation in its manufacturing methods and concentrates on employing renewable resources like bamboo. Their commitment to sustainability and innovation is exemplified by their bamboo flooring in particular.</span><br>
+EcoTimber‘s dedication to ethical material sourcing makes it stand apart. The business prioritizes environmental preservation in its manufacturing methods and concentrates on employing renewable resources like bamboo. Their commitment to sustainability and innovation is exemplified by their [bamboo flooring](/products/product-type-BambooFlooring.html) in particular.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Why Bamboo? An Eco-Friendly Material with Contemporary Style</span></span></div>
@@ -37,7 +37,7 @@ To accommodate a range of preferences and practical requirements, EcoTimber prov
 <span style="font-size: 11pt;">
 1. Flooring made of solid bamboo</span><br>
 <span style="font-size: 11pt;">
-The compressed bamboo used to make EcoTimber‘s solid bamboo flooring gives it a smooth, consistent look. For people who want a clean, contemporary look or who prefer a minimalist style, this kind of flooring is perfect.</span><br>
+The compressed bamboo used to make EcoTimber‘s [solid bamboo flooring](/products/solid-bamboo-flooring.html) gives it a smooth, consistent look. For people who want a clean, contemporary look or who prefer a minimalist style, this kind of flooring is perfect.</span><br>
 <br>
 <span style="font-size: 11pt;">
 2. Bamboo Flooring with Strand Woven</span><br>

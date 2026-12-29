@@ -14,7 +14,7 @@ summary: "Bamboo flooring is steadily gaining attention in Brazil as a sustainab
 This blog takes a closer look at Brazil’s <a href="https://www.bambooflooringchina.com/">bamboo flooring</a> landscape—covering the major suppliers, available types, warranty standards, pricing, and what customers are saying about the quality.</span><br>
 <br>
 <span style="font-size: 12pt;">
-Bamboo Flooring in Brazil: An Overview</span></span>
+[Bamboo Flooring](/products/product-type-BambooFlooring.html) in Brazil: An Overview</span></span>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span><span style="font-size: 12pt;">
 Brazil is globally recognized for its hardwood exports, but bamboo offers a different kind of value. As a rapidly renewable resource, bamboo grows faster than native hardwoods, and when manufactured properly, it can be just as hard—if not harder—than many Brazilian species such as Jatobá or Cumaru.</span><br>
@@ -97,7 +97,7 @@ Use Case: Preferred in spaces where a more organic, Asian-inspired design is des
 3. Engineered Bamboo</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span><span style="font-size: 12pt;">
-Structure: Bamboo veneer over a plywood or HDF core.</span></span></div>
+Structure: [Bamboo veneer](/products/bamboo-veneer.html) over a plywood or HDF core.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span><span style="font-size: 12pt;">
 Benefits: Better dimensional stability, especially in regions with humidity fluctuations like the Amazon basin or coastal areas.</span></span></div>

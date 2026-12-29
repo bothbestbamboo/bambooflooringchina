@@ -23,7 +23,7 @@ The cellular makeup of natural fibers includes lignin, an organic polymer that b
 Visible light also contributes to this fading process, though at a slower pace than UV rays. Infrared heat, while not a direct cause of bleaching, dries out the fibers and the protective finish, creating microscopic fissures that allow UV light and oxygen to penetrate deeper into the material. The combination of these three forces creates a relentless assault on the warm tones of your interior surfaces.<br>
 <br>
 Structural Grain Variations and Light Absorption<br>
-The rate at which the color shifts also depends heavily on the manufacturing style of the product. Bamboo flooring and decor are typically available in three distinct grain structures: horizontal, vertical, and strand-woven.<br>
+The rate at which the color shifts also depends heavily on the manufacturing style of the product. [Bamboo flooring](/products/product-type-BambooFlooring.html) and decor are typically available in three distinct grain structures: horizontal, vertical, and strand-woven.<br>
 <br>
 Horizontal and Vertical Grains: Horizontal grain products showcase the wide, natural nodes of the stalk, presenting a very traditional look. Vertical grain products are made from thin strips turned on their side and laminated together, offering a sleek, linear appearance. Both of these styles are relatively porous compared to heavier engineered options, meaning they can absorb UV radiation and oxidize at a moderately fast rate if left unprotected.<br>
 <br>

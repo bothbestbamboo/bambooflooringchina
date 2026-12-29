@@ -11,7 +11,7 @@ summary: "This technical overview details the manufacturing standards, click pro
 
 ## Core Extrusion and Chemical Formulation
 
-China SPC (Stone Plastic Composite) flooring utilizes a rigid core formulated with 70% to 75% calcium carbonate (CaCO3) limestone powder, 20% to 25% virgin suspension-grade polyvinyl chloride (PVC) resin, and 3% to 5% calcium-zinc (Ca-Zn) thermal stabilizers. This specific mineral-to-polymer balance yields an exceptionally dense, rigid substrate with a specific gravity between 1.95 and 2.05 g/cm³. The elimination of liquid plasticizers, combined with non-heavy-metal stabilizers, prevents volatile organic compound (VOC) off-gassing and ensures the core achieves an absolute zero-formaldehyde rating compliant with CARB Phase 2, EPA TSCA Title VI, and European EN 717-1 E0 thresholds.
+China SPC (Stone Plastic Composite) flooring utilizes a rigid core formulated with 70% to 75% calcium carbonate (CaCO3) limestone powder, 20% to 25% virgin suspension-grade polyvinyl chloride (PVC) resin, and 3% to 5% calcium-zinc (Ca-Zn) thermal stabilizers. This specific mineral-to-polymer balance yields an exceptionally dense, rigid substrate with a specific gravity between 1.95 and 2.05 g/cm³. The elimination of liquid plasticizers, combined with non-heavy-metal stabilizers, prevents volatile organic compound (VOC) off-gassing and ensures the core achieves an absolute zero-formaldehyde rating compliant with [CARB Phase 2](/news/news-detail-465.html), EPA TSCA Title VI, and European EN 717-1 E0 thresholds.
 
 | Layer | Description |
 | :--- | :--- |

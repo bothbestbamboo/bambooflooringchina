@@ -19,7 +19,7 @@ Fundamentals of Sustainability: The Significance of FSC Certification</span><br>
 Eco Forest bamboo flooring‘s FSC accreditation, which ensures that the bamboo is sourced ethically and ecologically, is one of its best features. Materials bearing the FSC certification are sourced from forests that are managed with consideration for local communities, biodiversity, and soil health.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Because bamboo grows so quickly—some species may reach a height of three feet in a single day—it is a naturally renewable resource. Bamboo may be harvested in 5–7 years, as opposed to decades for traditional hardwood trees. Because of this, strand-woven bamboo flooring offers a sustainable substitute for hardwood without sacrificing durability or aesthetic appeal.</span><br>
+Because bamboo grows so quickly—some species may reach a height of three feet in a single day—it is a naturally renewable resource. Bamboo may be harvested in 5–7 years, as opposed to decades for traditional hardwood trees. Because of this, [strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) offers a sustainable substitute for hardwood without sacrificing durability or aesthetic appeal.</span><br>
 <br>
 <span style="font-size: 11pt;">
 You may actively contribute to lowering deforestation and protecting the environment for coming generations by selecting bamboo flooring that has earned the FSC certification.</span><br>

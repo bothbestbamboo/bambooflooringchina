@@ -94,7 +94,7 @@ Finish: I’m leaning toward a matte finish for a more natural, less slippery su
 VOC emissions: I’ll be selecting low-VOC adhesives and finishes to ensure indoor air quality, especially important for my child’s health.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Underlayment: A good underlayment helps reduce sound transmission—important in Tokyo apartments with neighbors below.</span></span></div>
+[Underlayment](/news/news-detail-472.html): A good underlayment helps reduce sound transmission—important in Tokyo apartments with neighbors below.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Floor heating compatibility: Some bamboo products are compatible with underfloor heating, which is a nice bonus for colder months.</span></span></div>

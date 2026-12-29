@@ -50,7 +50,7 @@ Continuous irradiation cross-linking produces a closed-cell foam with uniform mi
 
 ### Electron Beam Processing Mechanisms
 
-The industrial manufacturing of IXPE involves exposing low-density polyethylene resin sheets to high-energy electron beam accelerators. This physical radiation initiates molecular cross-linking between polymer chains without introducing chemical foaming agents or heavy metal cross-linking catalysts. The subsequent thermal expansion occurs in a vertical or horizontal oven, yielding microscopic, uniform closed cells. Because the process does not depend on azodicarbonamide chemical blowing agents, the foam generates zero toxic off-gassing and complies fully with CARB Phase 2, EPA TSCA Title VI, and California Section 01350 indoor air quality thresholds.
+The industrial manufacturing of IXPE involves exposing low-density polyethylene resin sheets to high-energy electron beam accelerators. This physical radiation initiates molecular cross-linking between polymer chains without introducing chemical foaming agents or heavy metal cross-linking catalysts. The subsequent thermal expansion occurs in a vertical or horizontal oven, yielding microscopic, uniform closed cells. Because the process does not depend on azodicarbonamide chemical blowing agents, the foam generates zero toxic off-gassing and complies fully with [CARB Phase 2](/news/news-detail-465.html), EPA TSCA Title VI, and California Section 01350 indoor air quality thresholds.
 
 ### Hydrophobic Moisture Barrier Capabilities
 
@@ -87,7 +87,7 @@ The sole justification for EVA selection in commercial tenders is low raw materi
 
 ## Natural Agglomerated Cork Underlayment Dynamics
 
-Agglomerated cork pads offer unmatched compression resistance and natural anti-microbial longevity, making them the benchmark for high-end floating or glue-down bamboo floors.
+Agglomerated cork pads offer unmatched compression resistance and natural anti-microbial longevity, making them the benchmark for high-end floating or glue-down [bamboo floors](/products/product-type-BambooFlooring.html).
 
 ```
 +-------------------------------------------------------------+
@@ -155,4 +155,4 @@ From an export and logistics perspective, IXPE provides significant freight cost
 
 ### Long-Term Value and Warranty Protection
 
-For B2B distributors, commercial flooring contractors, and OEM brands sourcing bamboo flooring systems from China, pairing high-density bamboo with IXPE or natural cork underlayment is an engineering necessity. The nominal raw material savings achieved by substituting EVA foam are rapidly wiped out by mechanical joint disengagement, squeaking, and floor failure. Specifying 100 kg/m³ density IXPE or 220 kg/m³ agglomerated cork guarantees that the underlying pad matches the 25-year structural performance lifespan of precision-milled strand woven bamboo flooring.
+For B2B distributors, commercial flooring contractors, and OEM brands sourcing bamboo flooring systems from China, pairing high-density bamboo with IXPE or natural cork underlayment is an engineering necessity. The nominal raw material savings achieved by substituting EVA foam are rapidly wiped out by mechanical joint disengagement, squeaking, and floor failure. Specifying 100 kg/m³ density IXPE or 220 kg/m³ agglomerated cork guarantees that the underlying pad matches the 25-year structural performance lifespan of precision-milled [strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html).

@@ -50,7 +50,7 @@ Costs of bamboo floors
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-When it comes to the prices of solid bamboos, they usually range between $2 and $4 per square foot. </span><span style="font-size: 12pt;">Engineered bamboo flooring</span><span style="font-size: 12pt;"> on the other hand costs around $3 and $7 per square foot. The general basis of prices is often on the thickness of the plank. The thicker it is, the more expensive it costs. Well those prices make bamboo a bit more expensive but you should consider the rather complex process of manufacturing it and the fact that most of it is harvested in East Asia.
+When it comes to the prices of solid bamboos, they usually range between $2 and $4 per square foot. </span><span style="font-size: 12pt;">[Engineered bamboo flooring](/products/engineered-strand-natural.html)</span><span style="font-size: 12pt;"> on the other hand costs around $3 and $7 per square foot. The general basis of prices is often on the thickness of the plank. The thicker it is, the more expensive it costs. Well those prices make bamboo a bit more expensive but you should consider the rather complex process of manufacturing it and the fact that most of it is harvested in East Asia.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>

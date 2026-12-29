@@ -20,13 +20,13 @@ One of the most compelling reasons homeowners are switching to strand woven bamb
 In China, where bamboo holds a special place in traditional culture, many people embrace the saying "Love China, Love Bamboo." This sentiment reflects a deep respect for bamboo as a sustainable material that embodies both beauty and practicality. By choosing strand woven bamboo, homeowners can contribute to environmental sustainability while enjoying the benefits of a unique and stylish flooring option.</span><br>
 <br>
 <span style="font-size: 10pt;">
-Customer Insight: Jessica, a homeowner who recently made the switch, shared, “I love that my new bamboo flooring is not only beautiful but also sustainable. It feels good to know I’m making an environmentally responsible choice for my home.”</span><br>
+Customer Insight: Jessica, a homeowner who recently made the switch, shared, “I love that my new [bamboo flooring](/products/product-type-BambooFlooring.html) is not only beautiful but also sustainable. It feels good to know I’m making an environmentally responsible choice for my home.”</span><br>
 <br>
 <span style="font-size: 10pt;">
 Superior Durability</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 13.3333px;"><br>
 </span><span style="font-size: 10pt;">
-Strand woven bamboo flooring is renowned for its exceptional durability. The manufacturing process involves compressing bamboo fibers into a dense product, resulting in a flooring material that is hard and resilient. This durability means that strand woven bamboo can withstand heavy foot traffic, making it ideal for busy households and commercial spaces alike.</span><br>
+[Strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) is renowned for its exceptional durability. The manufacturing process involves compressing bamboo fibers into a dense product, resulting in a flooring material that is hard and resilient. This durability means that strand woven bamboo can withstand heavy foot traffic, making it ideal for busy households and commercial spaces alike.</span><br>
 <br>
 <span style="font-size: 10pt;">
 In contrast, oak flooring, while also durable, is more susceptible to dents, scratches, and warping over time. Homeowners looking for a flooring solution that can endure the wear and tear of daily life often find that strand woven bamboo meets their needs more effectively.</span><br>

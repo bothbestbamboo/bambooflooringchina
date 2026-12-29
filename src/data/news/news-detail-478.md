@@ -9,7 +9,7 @@ image: "/img/2026/spc-mdf-skirting-boards-china-profiles-matching.jpg"
 summary: "Chinese manufacturers produce high-density SPC (1,950–2,050 kg/m³) and CARB Phase 2 / EN 717-1 E0 MDF (720–780 kg/m³) skirting boards engineered for commercial and residential flooring transitions. Buyers achieve exact visual continuity with bamboo, hardwood, and resilient flooring through synchronized PVC film lamination, hot-melt PUR wrapping, and Delta E < 1.5 spectrophotometer color matching."
 ---
 
-Chinese flooring and trim factories supply global distributors with precision-extruded Stone Plastic Composite (SPC) and high-density Medium Density Fiberboard (MDF) skirting boards engineered to pair directly with strand woven bamboo, engineered hardwood, and rigid-core vinyl planks. Selecting the right substrate depends on ambient relative humidity, subfloor flatness, impact traffic, and local indoor air quality mandates such as CARB Phase 2 and EN 717-1 E0.
+Chinese flooring and trim factories supply global distributors with precision-extruded Stone Plastic Composite (SPC) and high-density Medium Density Fiberboard (MDF) [skirting boards](/products/bamboo-flooring-molding-wall-base-skirting-board.html) engineered to pair directly with strand woven bamboo, engineered hardwood, and rigid-core vinyl planks. Selecting the right substrate depends on ambient relative humidity, subfloor flatness, impact traffic, and local indoor air quality mandates such as CARB Phase 2 and EN 717-1 E0.
 
 ## Core Material Specifications: SPC vs. MDF Substrates
 
@@ -31,7 +31,7 @@ Chinese SPC trim lines blend 70% to 75% heavy calcium carbonate powder (325–40
 
 ### MDF Fiber Refining and Hot-Press Specs
 
-Export-grade MDF skirting boards rely on debarked poplar, pine, or eucalyptus wood chips refined under steam pressure at 160°C to 180°C. Factories blend the dried fibers with low-emission melamine-urea-formaldehyde (MUF) or polymeric diphenylmethane diisocyanate (pMDI) resins to meet CARB Phase 2 and EN 717-1 E0 standards (formaldehyde emissions below 0.05 ppm). Continuous steel-belt hot presses consolidate the fiber mat at 190°C to 215°C under 3.5 to 4.5 MPa specific pressure, producing a uniform vertical density profile that resists edge chipping during high-speed four-side molder profiling.
+Export-grade MDF skirting boards rely on debarked poplar, pine, or eucalyptus wood chips refined under steam pressure at 160°C to 180°C. Factories blend the dried fibers with low-emission melamine-urea-formaldehyde (MUF) or polymeric diphenylmethane diisocyanate (pMDI) resins to meet CARB Phase 2 and EN 717-1 E0 standards ([formaldehyde emissions](/news/news-detail-465.html) below 0.05 ppm). Continuous steel-belt hot presses consolidate the fiber mat at 190°C to 215°C under 3.5 to 4.5 MPa specific pressure, producing a uniform vertical density profile that resists edge chipping during high-speed four-side molder profiling.
 
 ## Architectural Skirting Profiles and Dimensions
 
@@ -89,4 +89,4 @@ Manufacturers wrap 6 to 10 skirting boards face-to-face with EPE foam interleavi
 
 ## Sourcing Recommendations for B2B Distributors
 
-Specify SPC skirting boards for commercial renovations, multi-family wet zones, concrete slab ground floors, and projects requiring zero-formaldehyde certification without post-installation painting. Specify high-density CARB Phase 2 / EN 717-1 E0 MDF skirting boards for dry residential developments, crisp architectural shadow-gap details, and custom site-painted interiors where lower linear-meter cost and lighter freight weight maximize container margin. When ordering mixed containers of strand woven bamboo flooring and matching trims, consolidate both items under a single factory quality-control protocol to lock in ΔE less than 1.5 color consistency and synchronized delivery schedules.
+Specify SPC skirting boards for commercial renovations, multi-family wet zones, concrete slab ground floors, and projects requiring zero-formaldehyde certification without post-installation painting. Specify high-density CARB Phase 2 / EN 717-1 E0 MDF skirting boards for dry residential developments, crisp architectural shadow-gap details, and custom site-painted interiors where lower linear-meter cost and lighter freight weight maximize container margin. When ordering mixed containers of [strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) and matching trims, consolidate both items under a single factory quality-control protocol to lock in ΔE less than 1.5 color consistency and synchronized delivery schedules.

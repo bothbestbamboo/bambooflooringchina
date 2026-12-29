@@ -9,7 +9,7 @@ summary: "Which floor you want to select for home decoration? Bamboo flooring or
 ---
 
 <p><p><span style="font-family: Verdana;">
-Nowadays, there are too many floors for people to select for home or office decoration, for example, it is common to see solid wood flooring, solid wood composite flooring, strengthening composite flooring and <a href="https://www.bambooflooringchina.com">bamboo flooring</a>. All these flooring have their own advantages and disadvantages, therefore when making purchase decision, people have to weigh their merits and demerits, this is the exact article about comparison between bamboo flooring and solid wood flooring, which is useful for you to make wise decision.
+Nowadays, there are too many floors for people to select for home or office decoration, for example, it is common to see solid wood flooring, solid wood composite flooring, strengthening composite flooring and <a href="https://www.bambooflooringchina.com">bamboo flooring</a>. All these flooring have their own advantages and disadvantages, therefore when making purchase decision, people have to weigh their merits and demerits, this is the exact article about comparison between [bamboo flooring](/products/product-type-BambooFlooring.html) and solid wood flooring, which is useful for you to make wise decision.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

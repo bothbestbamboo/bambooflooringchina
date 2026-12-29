@@ -17,7 +17,7 @@ From Harvest to Hue: The Journey of Bamboo</span></span>
 Before a bamboo plank reaches a showroom or living room, it begins in managed forests across Asia, where Moso bamboo is the primary species harvested for flooring. This fast-growing grass matures in just 5–7 years, making it an ideal renewable resource. In 2025, the industry has placed even more focus on sustainable harvesting cycles, ensuring that only mature stalks are cut while younger shoots are left untouched to maintain forest health.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Post-harvest, the bamboo is transported to manufacturing facilities where the transformation from raw stalk to sleek plank begins. The color of bamboo flooring is not inherent—it‘s created through carbonization, staining, and finishing processes, which are tightly controlled during manufacturing.</span><br>
+Post-harvest, the bamboo is transported to manufacturing facilities where the transformation from raw stalk to sleek plank begins. The color of [bamboo flooring](/products/product-type-BambooFlooring.html) is not inherent—it‘s created through carbonization, staining, and finishing processes, which are tightly controlled during manufacturing.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The Manufacturing Process: Where Color is Crafted</span></span></div>

@@ -11,7 +11,7 @@ summary: "Tiger bamboo flooring is a captivating choice for homeowners looking t
 <p><span style="font-family: Verdana;"><span style="font-size: 12pt;">Tiger bamboo flooring is a captivating choice for homeowners looking to bring a balance of sustainability, aesthetics, and durability into their living spaces. Its unique, striped appearance and eco-friendly nature have made it a favorite for interior designers and environmentally conscious homeowners alike. In this blog, we will explore the fascinating world of <a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">tiger strand woven bamboo flooring</a>, examining its benefits, production process, installation tips, and real-life feedback from satisfied users.</span><br>
 <br>
 <span style="font-size: 12pt;">
-What is Tiger Bamboo Flooring?</span></span>
+What is [Tiger Bamboo Flooring](/products/strand-woven-tiger.html)?</span></span>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span>
 <span style="font-size: 12pt;">

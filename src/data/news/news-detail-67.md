@@ -15,7 +15,7 @@ summary: "It is important to know the advantages and disadvantages of anythings 
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana; font-size: 12pt;">
-This is the exact article about comprehensive analysis on bamboo flooring’s merits and demerits, are you interested?
+This is the exact article about comprehensive analysis on [bamboo flooring](/products/product-type-BambooFlooring.html)’s merits and demerits, are you interested?
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

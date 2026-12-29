@@ -17,7 +17,7 @@ Overview of Mannington: A Tradition of Excellence</span></span>
 Operating since 1915, Mannington Mills, Inc. is a family-run business. Mannington, a flooring industry pioneer with more than a century of experience, offers a variety of materials, including luxury vinyl, hardwood, laminate, and, of course, bamboo. The Salem, New Jersey-based business has established a solid reputation for creativity, superb craftsmanship, and sustainability.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Mannington is a desirable option for homeowners that care about the environment because of its emphasis on eco-friendly techniques. They place a strong emphasis on cutting-edge production processes, ethical sourcing, and long-lasting, aesthetically pleasing products. This dedication is especially seen in their bamboo flooring, which blends durability and aesthetic appeal.</span><br>
+Mannington is a desirable option for homeowners that care about the environment because of its emphasis on eco-friendly techniques. They place a strong emphasis on cutting-edge production processes, ethical sourcing, and long-lasting, aesthetically pleasing products. This dedication is especially seen in their [bamboo flooring](/products/product-type-BambooFlooring.html), which blends durability and aesthetic appeal.</span><br>
 <br>
 <span style="font-size: 11pt;">
 What Is Unique About Mannington Bamboo Flooring?</span></span></div>
@@ -47,7 +47,7 @@ Mannington Bamboo Flooring Types</span></span></div>
 Bamboo flooring from Mannington comes in a range of designs to accommodate various tastes and requirements. Here are some typical choices you might discover in their bamboo collection, however the precise kinds may change based on availability:</span><br>
 <br>
 <span style="font-size: 11pt;">
-Solid Bamboo Flooring: Made completely of bamboo, this style has a natural appearance and exceptional longevity. It is a fantastic option for spaces where you desire a traditional and genuine bamboo appearance because of its sturdy structure.</span></span></div>
+[Solid Bamboo Flooring](/products/solid-bamboo-flooring.html): Made completely of bamboo, this style has a natural appearance and exceptional longevity. It is a fantastic option for spaces where you desire a traditional and genuine bamboo appearance because of its sturdy structure.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Engineered Bamboo Flooring: An HDF core or plywood is glued to a bamboo top layer to create engineered bamboo flooring. It is therefore more stable and less likely to expand or contract as a result of variations in humidity, which makes it perfect for regions with varying climates.</span></span></div>

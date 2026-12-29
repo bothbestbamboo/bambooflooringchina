@@ -76,7 +76,7 @@ It is advised to use a glue-assist approach for planks wider than 5 inches. To r
 5. Gaps in Expansion</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Wood can expand and contract in response to seasonal variations in humidity if an expansion gap of at least ? inch is left around walls and immovable objects.</span><br>
+Wood can expand and contract in response to seasonal variations in humidity if an [expansion gap](/news/news-detail-476.html) of at least ? inch is left around walls and immovable objects.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Typical Upkeep</span></span></div>

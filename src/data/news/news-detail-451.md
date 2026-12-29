@@ -17,13 +17,13 @@ When boards shrink beyond what the fastening system can tolerate, you risk crack
 ## Why Bamboo Decks React Strongly to Cold Weather</span><br>
 <br>
 <span style="font-size: 11pt;">
-Bamboo is technically a grass, not a tree, and its cellular structure differs from oak or cedar. Strand-woven bamboo decking is made by compressing fibers under heat and resin, creating a material harder than many tropical hardwoods. That density makes it durable, but it also means boards expand and contract as a dense mass rather than flexing gradually.</span><br>
+Bamboo is technically a grass, not a tree, and its cellular structure differs from oak or cedar. [Strand-woven bamboo decking](/products/decking-profile-d.html) is made by compressing fibers under heat and resin, creating a material harder than many tropical hardwoods. That density makes it durable, but it also means boards expand and contract as a dense mass rather than flexing gradually.</span><br>
 <br>
 <span style="font-size: 11pt;">
 During winter, cold air holds less moisture than warm summer air. When your deck faces wind, low humidity, and freezing temperatures, the boards release moisture and contract. A deck that looked tight in August may show visible gaps by January. In regions with wide temperature swings, this cycle repeats constantly, accelerating wear at the edges and around fasteners.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Bamboo decking moves primarily across the width of the board rather than along its length. This means gaps between adjacent boards open and close seasonally, while the ends stay relatively stable. For natural wood decking, the standard rule is roughly one-eighth of an inch between boards. Bamboo often requires more tolerance because of its density. Manufacturers typically recommend a gap between three-sixteenths and one-quarter of an inch for strand-woven bamboo in climates with significant seasonal variation.</span><br>
+[Bamboo decking](/products/product-type-BambooDecking.html) moves primarily across the width of the board rather than along its length. This means gaps between adjacent boards open and close seasonally, while the ends stay relatively stable. For natural wood decking, the standard rule is roughly one-eighth of an inch between boards. Bamboo often requires more tolerance because of its density. Manufacturers typically recommend a gap between three-sixteenths and one-quarter of an inch for strand-woven bamboo in climates with significant seasonal variation.</span><br>
 <br>
 <span style="font-size: 11pt;">
 ## Plan Expansion Gaps During Installation</span><br>
@@ -35,7 +35,7 @@ The best time to address winter shrinkage is during the initial build. Once inst
 During acclimation, cover the boards loosely to allow air circulation while protecting them from downpours. Do not wrap them tightly in plastic, as trapped moisture can cause mold or uneven swelling. If you have a moisture meter, check the boards periodically. A reading between 12 and 16 percent is typical for outdoor-ready bamboo.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Plan your layout so the most visible areas have consistent gap spacing. Use spacers made from scrap material or plastic decking clips to maintain even gaps as you work. Eyeballing gaps leads to wavy lines and uneven shrinkage patterns that become more obvious in winter.</span><br>
+Plan your layout so the most visible areas have consistent gap spacing. Use spacers made from scrap material or plastic [decking clips](/products/decking-clip-screw.html) to maintain even gaps as you work. Eyeballing gaps leads to wavy lines and uneven shrinkage patterns that become more obvious in winter.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Consistency matters more than exact measurement. A deck with uniformly spaced gaps looks intentional and professional, even if those gaps widen in cold weather. Use the same spacer at every joint, and check your work with a tape measure every few courses to catch drift before it compounds.</span><br>

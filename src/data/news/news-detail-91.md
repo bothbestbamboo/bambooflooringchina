@@ -9,7 +9,7 @@ summary: "The real reason why we opt for bamboo veneers is its eco-friendliness.
 ---
 
 <p><p><span style="font-family: Verdana;">
-The need for sustainable products for interior décor has propelled many to opt for bamboo plywood or veneer and for the obvious reasons. There’s no doubt that it’s a great and the perfect alternative for natural plywood and can be used across a wide range of items. From professional woodworkers to homeowners, the need for bamboo is increasing by the day. You wish to get the very best in terms of your money spent, safety and durability, then look no further than bamboo veneer, as it suits almost all counter tops, panels and many more.
+The need for sustainable products for interior décor has propelled many to opt for [bamboo plywood](/products/bamboo-plywood.html) or veneer and for the obvious reasons. There’s no doubt that it’s a great and the perfect alternative for natural plywood and can be used across a wide range of items. From professional woodworkers to homeowners, the need for bamboo is increasing by the day. You wish to get the very best in terms of your money spent, safety and durability, then look no further than bamboo veneer, as it suits almost all counter tops, panels and many more.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

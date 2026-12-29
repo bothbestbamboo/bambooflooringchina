@@ -32,7 +32,7 @@ This flooring‘s FSC accreditation, which ensures that the bamboo is ethically 
 CE Certified: Fulfilling European Requirements</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The flooring satisfies stringent European safety, health, and environmental regulations thanks to its CE certification. As a result, you can be sure that your Ebony <a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">Click Lock Bamboo Flooring</a> is long-lasting and free of dangerous materials, making it a secure and environmentally responsible choice for your house.</span><br>
+The flooring satisfies stringent European safety, health, and environmental regulations thanks to its [CE certification](/news/news-detail-475.html). As a result, you can be sure that your Ebony <a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">Click Lock Bamboo Flooring</a> is long-lasting and free of dangerous materials, making it a secure and environmentally responsible choice for your house.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Why Opt for Bamboo?</span></span></div>
@@ -47,7 +47,7 @@ Bamboo is also quite sturdy and long-lasting. It is a fantastic option for high-
 The Click Lock System: Simple Setup, Smooth Outcomes</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The click lock mechanism of Ebony Click Lock Bamboo Flooring is among its most practical features. The planks can lock together thanks to this creative design, which eliminates the need for glue, nails, or other complex equipment.</span><br>
+The click lock mechanism of Ebony [Click Lock Bamboo Flooring](/products/click-strand-woven-bamboo-flooring.html) is among its most practical features. The planks can lock together thanks to this creative design, which eliminates the need for glue, nails, or other complex equipment.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The Click Lock System‘s advantages include:</span></span></div>

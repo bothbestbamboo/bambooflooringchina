@@ -38,7 +38,7 @@ Panda Bamboo offers strand woven floors in a range of finishes, such as rich car
 2. Bamboo Flooring Horizontally</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-By emphasising the distinctive grain patterns of bamboo, horizontal bamboo flooring highlights the material‘s inherent beauty. Bamboo strips are stacked horizontally and compressed together to create this kind of flooring, which has a warm, natural look.</span><br>
+By emphasising the distinctive grain patterns of bamboo, [horizontal bamboo flooring](/products/horizontal-natural-bamboo-flooring.html) highlights the material‘s inherent beauty. Bamboo strips are stacked horizontally and compressed together to create this kind of flooring, which has a warm, natural look.</span><br>
 <br>
 <span style="font-size: 11pt;">
 For individuals who appreciate the genuine appearance of bamboo, Panda Bamboo‘s horizontal flooring alternatives are ideal. These flooring, which come in a range of colours and smooth surfaces, infuse any room with a feeling of peace and organic appeal.</span><br>
@@ -47,7 +47,7 @@ For individuals who appreciate the genuine appearance of bamboo, Panda Bamboo‘
 3. Bamboo flooring that is vertical</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The smooth, consistent appearance of vertical bamboo flooring appeals to minimalist design tastes. Bamboo strips are arranged vertically to achieve this look, which is sleek and contemporary with delicate grain patterns.</span><br>
+The smooth, consistent appearance of [vertical bamboo flooring](/products/vertical-natural-bamboo-flooring.html) appeals to minimalist design tastes. Bamboo strips are arranged vertically to achieve this look, which is sleek and contemporary with delicate grain patterns.</span><br>
 <br>
 <span style="font-size: 11pt;">
 In modern spaces, Panda Bamboo‘s vertical flooring is very well-liked. It is popular with both architects and interior designers because of its sleek appearance, which goes well with contemporary furnishings and open areas.</span><br>

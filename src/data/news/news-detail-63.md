@@ -9,7 +9,7 @@ summary: "Which factors should be paid attention with selecting bamboo flooring 
 ---
 
 <p><p><span style="font-family: Verdana;">
-Because of promising market prospect, lots of floor manufacturers began to manufacture bamboo flooring, as a result, there are lots of bamboo flooring brands and products in floor market, as consumers, they want to know how to choose top <a href="https://www.bambooflooringchina.com">quality bamboo flooring</a> because in fact some retailers sell seconds at best quality prices. Here are some tips that you can follow when selecting bamboo flooring.
+Because of promising market prospect, lots of floor manufacturers began to manufacture [bamboo flooring](/products/product-type-BambooFlooring.html), as a result, there are lots of bamboo flooring brands and products in floor market, as consumers, they want to know how to choose top <a href="https://www.bambooflooringchina.com">quality bamboo flooring</a> because in fact some retailers sell seconds at best quality prices. Here are some tips that you can follow when selecting bamboo flooring.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

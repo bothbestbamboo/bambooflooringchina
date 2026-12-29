@@ -41,7 +41,7 @@ The inherent beauty of European oak engineered flooring is among its strongest a
 <span style="font-size: 11pt;">
 2. Stability and Durability</span><br>
 <span style="font-size: 11pt;">
-European oak engineered flooring is more stable than solid hardwood because of its engineered composition. Because of its cross-layer structure, engineered wood is extremely resistant to warping, cupping, and shrinking—problems that solid wood frequently faces in environments with varying temperatures and humidity.</span><br>
+European oak engineered flooring is more stable than solid hardwood because of its engineered composition. Because of its cross-layer structure, engineered wood is extremely resistant to warping, [cupping](/news/news-detail-482.html), and shrinking—problems that solid wood frequently faces in environments with varying temperatures and humidity.</span><br>
 <br>
 <span style="font-size: 11pt;">
 European oak is a hardy hardwood that is perfect for both residential and commercial settings since it can tolerate high foot traffic when paired with engineered construction. Furthermore, because the top layer is genuine oak, it can be refinished several times during the floor‘s life, guaranteeing that it will continue to look beautiful for many years to come.</span><br>

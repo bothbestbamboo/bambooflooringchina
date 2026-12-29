@@ -27,7 +27,7 @@ If one is interested in buying an engineer bamboo flooring for your use, then al
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana; font-size: 12pt;">
-Engineered bamboo flooring consists of bamboo strips on upper side of the board; they are then layered by other woods beneath. Engineered woods are considered to be vastly superior to solid wood floorings due to the blending of other types of woods. Engineered woods can be glued, nailed or floated to the subfloors.
+[Engineered bamboo flooring](/products/engineered-strand-natural.html) consists of bamboo strips on upper side of the board; they are then layered by other woods beneath. Engineered woods are considered to be vastly superior to solid wood floorings due to the blending of other types of woods. Engineered woods can be glued, nailed or floated to the subfloors.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

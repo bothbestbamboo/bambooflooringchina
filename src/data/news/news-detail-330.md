@@ -42,7 +42,7 @@ Furthermore, compared to traditional hardwood manufacturing, the production proc
 <span style="font-size: 11pt;">
 2. Sturdiness and Power</span><br>
 <span style="font-size: 11pt;">
-The strand-woven bamboo flooring from Morning Star is made to resist severe abrasion. Strand-woven bamboo, which is substantially tougher and more resilient than conventional hardwood, is created by compressing bamboo fibres with adhesive under intense pressure.</span><br>
+The [strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) from Morning Star is made to resist severe abrasion. Strand-woven bamboo, which is substantially tougher and more resilient than conventional hardwood, is created by compressing bamboo fibres with adhesive under intense pressure.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Because of its resilience, it‘s perfect for hectic homes, particularly those with energetic kids or pets. Morning Star flooring is frequently praised by customers for its resilience to dents and scratches in high-traffic areas.</span><br>

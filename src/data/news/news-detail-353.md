@@ -26,7 +26,7 @@ Examining Products from Shaw Flooring</span></span></div>
 Shaw Industries provides a wide range of flooring products, each made to satisfy certain needs and preferences. We‘ll examine some of their most well-liked categories in further detail below.</span><br>
 <br>
 <span style="font-size: 11pt;">
-1. Bamboo Flooring</span><br>
+1. [Bamboo Flooring](/products/product-type-BambooFlooring.html)</span><br>
 <span style="font-size: 11pt;">
 Bamboo flooring has become more and more popular because of its distinctive look and environmental friendliness. Shaw offers a sustainable substitute for conventional hardwoods with their long-lasting <a href="https://www.bambooflooringchina.com">bamboo flooring</a> products. Because of its strength and durability, bamboo is a great material for high-traffic areas.</span><br>
 <br>
@@ -44,7 +44,7 @@ Shaw‘s hardwood collection features popular wood species like oak, maple, and 
 <span style="font-size: 11pt;">
 3. Hardwood flooring that is engineered</span><br>
 <span style="font-size: 11pt;">
-For locations where moisture or temperature swings are an issue, engineered hardwood is a sensible substitute for genuine hardwood. The beauty of natural wood is combined with a multi-layered core for additional stability in Shaw‘s engineered hardwood products. Because of this, they can be installed above radiant heating systems as well as in kitchens and basements.</span><br>
+For locations where moisture or temperature swings are an issue, engineered hardwood is a sensible substitute for genuine hardwood. The beauty of natural wood is combined with a multi-layered core for additional stability in Shaw‘s engineered hardwood products. Because of this, they can be installed above [radiant heating](/news/news-detail-487.html) systems as well as in kitchens and basements.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Shaw offers a variety of engineered hardwood floor treatments, such as wire-brushed, smooth, and hand-scraped. One of Shaw‘s best-selling lines, Repel?, offers engineered wood alternatives that are more water-resistant than hardwood, making them more resilient to spills and moisture. Shaw is a favourite with homes who have pets or active families because of its feature.</span><br>

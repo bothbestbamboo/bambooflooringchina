@@ -37,12 +37,12 @@ To accommodate a range of tastes and needs, Lowe‘s provides a variety of bambo
 <span style="font-size: 11pt;">
 1. Flooring made of solid bamboo</span><br>
 <span style="font-size: 11pt;">
-Because solid bamboo flooring is composed completely of bamboo, it feels natural and long-lasting underfoot. This style has a simple, classic appearance and is perfect for locations with minimal foot activity.</span><br>
+Because [solid bamboo flooring](/products/solid-bamboo-flooring.html) is composed completely of bamboo, it feels natural and long-lasting underfoot. This style has a simple, classic appearance and is perfect for locations with minimal foot activity.</span><br>
 <br>
 <span style="font-size: 11pt;">
 2. Bamboo flooring that has been engineered</span><br>
 <span style="font-size: 11pt;">
-Bamboo veneer sits on a composite core in engineered bamboo flooring. It is appropriate for basements or locations with varying humidity levels because of its architecture, which increases its resistance to moisture and temperature variations.</span><br>
+[Bamboo veneer](/products/bamboo-veneer.html) sits on a composite core in engineered bamboo flooring. It is appropriate for basements or locations with varying humidity levels because of its architecture, which increases its resistance to moisture and temperature variations.</span><br>
 <br>
 <span style="font-size: 11pt;">
 3. Bamboo flooring that is strand-woven</span><br>

@@ -9,7 +9,7 @@ summary: "You may have noticed that many people were interested in installing ba
 ---
 
 <p><p><span style="font-family: Verdana;">
-When bamboo floors were introduced in the market for the first time not many people were interested to install these floorings. People actually installed bamboo floorings back then based on the advantages it provided on cost and convenience basis. It seems that those people made right move at right time, because, today almost everyone wants to install bamboo flooring in at least one of their rooms. You might want to know, why there is so much fuss about <a href="https://www.bambooflooringchina.com">bamboo floors</a> and what actually it is. Well, in this article you will at least understand some of the basic but most important aspects of bamboo floorings.
+When bamboo floors were introduced in the market for the first time not many people were interested to install these floorings. People actually installed bamboo floorings back then based on the advantages it provided on cost and convenience basis. It seems that those people made right move at right time, because, today almost everyone wants to install [bamboo flooring](/products/product-type-BambooFlooring.html) in at least one of their rooms. You might want to know, why there is so much fuss about <a href="https://www.bambooflooringchina.com">bamboo floors</a> and what actually it is. Well, in this article you will at least understand some of the basic but most important aspects of bamboo floorings.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -25,7 +25,7 @@ First, you need to know that bamboo looks and feels like wood but is a kind of g
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Engineered Bamboo Flooring: You might have heard or seen horizontal grain or horizontal cut bamboo floors, which is nothing but engineered bamboo flooring. Here flat bamboo strips with solid layer are glued to another substrate. Offering the most elegant and easiest way of installing, engineered bamboo floor offers the most elegant and distinctive horizontal ring markings on the finished floors.
+[Engineered Bamboo Flooring](/products/engineered-strand-natural.html): You might have heard or seen horizontal grain or horizontal cut bamboo floors, which is nothing but engineered bamboo flooring. Here flat bamboo strips with solid layer are glued to another substrate. Offering the most elegant and easiest way of installing, engineered bamboo floor offers the most elegant and distinctive horizontal ring markings on the finished floors.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

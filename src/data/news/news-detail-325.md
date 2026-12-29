@@ -90,7 +90,7 @@ For a polished appearance, veneers or laminates might be applied.</span></span><
 </span><span style="font-size: 11pt;">
 4. Solutions for Packaging</span><br>
 <span style="font-size: 11pt;">
-utilised in export packaging, crates, and sturdy pallets.</span><br>
+utilised in [export packaging](/news/news-detail-488.html), crates, and sturdy pallets.</span><br>
 <span style="font-size: 11pt;">
 offers dependable protection for breakable items while they are being transported.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>

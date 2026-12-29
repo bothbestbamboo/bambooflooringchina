@@ -11,9 +11,9 @@ summary: "Selecting engineered sheet goods for architectural millwork, custom fu
 <p><span style="font-family: Verdana;"><span style="font-size: 11pt;">Selecting engineered sheet goods for architectural millwork, custom furniture, or cabinetry requires careful inspection of structural integrity, particularly when edges will remain exposed. Engineered bamboo plywood has gained widespread popularity among woodworkers, interior designers, and commercial builders due to its remarkable hardness, linear aesthetic, and dimensional stability. However, the performance and visual appeal of any bamboo panel depend heavily on what lies beneath the surface veneer. Core voids—hidden gaps, overlaps, or empty pockets within the internal plies—can compromise structural strength, ruin edge profiles during routing, and lead to premature failure under load. Identifying true void-free bamboo plywood requires a clear understanding of manufacturing standards, visual indicators, and physical characteristics.</span><br>
 <br>
 <span style="font-size: 11pt;">
-The Anatomy of Bamboo Plywood Core Layers</span><br>
+The Anatomy of [Bamboo Plywood](/products/bamboo-plywood.html) Core Layers</span><br>
 <span style="font-size: 11pt;">
-Understanding how bamboo plywood is constructed explains why core quality varies across different suppliers. Unlike traditional hardwood plywood made from rotary-cut wood veneers stacked with alternating grain directions, bamboo panels are constructed from individual strips or strands of Moso bamboo.</span><br>
+Understanding how bamboo plywood is constructed explains why core quality varies across different suppliers. Unlike traditional hardwood plywood made from rotary-cut wood veneers stacked with alternating grain directions, [bamboo panels](/products/product-type-BambooPanels.html) are constructed from individual strips or strands of Moso bamboo.</span><br>
 <br>
 <span style="font-size: 11pt;">
 In a standard multi-ply horizontal or vertical bamboo sheet, raw bamboo culms are harvested, cut into narrow strips, planed flat, and kiln-dried. These strips are laminated together under high hydraulic pressure using specialized adhesives.</span><br>

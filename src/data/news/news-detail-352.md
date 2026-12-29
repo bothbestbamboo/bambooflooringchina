@@ -44,7 +44,7 @@ Bruce‘s laminate flooring is intended for homeowners seeking a gorgeous yet af
 <span style="font-size: 11pt;">
 3. Flooring made of bamboo</span><br>
 <span style="font-size: 11pt;">
-Bruce provides bamboo flooring for people looking for an environmentally friendly flooring choice. Bamboo is a fast-growing, renewable resource that is a great option for homeowners that care about the environment. Bruce‘s bamboo floors are designed to last and are available in a variety of finishes to match both traditional and modern settings.</span><br>
+Bruce provides [bamboo flooring](/products/product-type-BambooFlooring.html) for people looking for an environmentally friendly flooring choice. Bamboo is a fast-growing, renewable resource that is a great option for homeowners that care about the environment. Bruce‘s bamboo floors are designed to last and are available in a variety of finishes to match both traditional and modern settings.</span><br>
 <br>
 <span style="font-size: 11pt;">
 4. Wood flooring that has been engineered</span><br>

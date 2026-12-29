@@ -17,7 +17,7 @@ Overview of Dasso: A Trailblazer in Bamboo Innovation</span></span>
 With more than 20 years of experience in design and invention, Dasso Group is a firm that specialises in premium bamboo products. Dasso, which was established in 1993 and has its headquarters in China, has expanded to rank among the world‘s biggest producers of bamboo products. Dasso has turned bamboo, a material that grows quickly and is renewable, into a competitive substitute for conventional hardwoods by utilising cutting-edge technology and environmentally friendly methods.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Dasso‘s product selection, which includes bamboo flooring, decking, wall panels and even outdoor furniture, reflects the company‘s dedication to sustainability. The business is known for producing materials that satisfy the highest requirements for performance and durability while also being environmentally conscious.</span><br>
+Dasso‘s product selection, which includes [bamboo flooring](/products/product-type-BambooFlooring.html), decking, wall panels and even outdoor furniture, reflects the company‘s dedication to sustainability. The business is known for producing materials that satisfy the highest requirements for performance and durability while also being environmentally conscious.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Dasso Bamboo Flooring: Blending Durability and Style</span></span></div>
@@ -32,7 +32,7 @@ Dasso bamboo flooring is a flexible option for both home and commercial settings
 Bamboo Flooring Types</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Strand-woven bamboo flooring is made by compressing bamboo strands with resin under pressure and heat. It is renowned for its exceptional resilience. This produces a thick, durable surface that can tolerate a lot of foot traffic.</span></span></div>
+[Strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) is made by compressing bamboo strands with resin under pressure and heat. It is renowned for its exceptional resilience. This produces a thick, durable surface that can tolerate a lot of foot traffic.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Bamboo floors that are horizontal or vertical highlight the bamboo‘s organic grain patterns. Whereas vertical bamboo flooring appears more consistent, horizontal bamboo flooring accentuates the bamboo‘s knuckles.</span></span></div>

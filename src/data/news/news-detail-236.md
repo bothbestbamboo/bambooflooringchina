@@ -48,7 +48,7 @@ Once it is set up in your home, you will not have to worry about maintenance. Ba
 </span><br>
 <br>
 <span style="font-size: 12pt;">
-Another reason you might want to consider bamboo flooring because it‘s a cheaper choice. It is far less expensive than other materials because it can be harvested and planted by many people. If you are looking at working on your property, then cutting your stalks would make the process very easy. Likewise, if you are looking for ways to do more in the community, then by purchasing them wholesale, it would be possible for everyone to help in their area.
+Another reason you might want to consider [bamboo flooring](/products/product-type-BambooFlooring.html) because it‘s a cheaper choice. It is far less expensive than other materials because it can be harvested and planted by many people. If you are looking at working on your property, then cutting your stalks would make the process very easy. Likewise, if you are looking for ways to do more in the community, then by purchasing them wholesale, it would be possible for everyone to help in their area.
 </span><br>
 <br>
 <span style="font-size: 12pt;">

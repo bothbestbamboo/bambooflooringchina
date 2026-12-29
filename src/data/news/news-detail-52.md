@@ -9,7 +9,7 @@ summary: "Once you have installed bamboo flooring, you need to make some regular
 ---
 
 <p><p><span style="font-family: Verdana;">
-Although there are different types of hardwood flooring available in market, in this age of going green bamboo flooring is definitely major player in hardwood flooring. However not many people are concerned about maintenance and taking care of their already installed bamboo flooring. In case if you want to know about the best ways of taking care of your <a href="https://www.bambooflooringchina.com">bamboo floor</a> then just keep on reading.
+Although there are different types of hardwood flooring available in market, in this age of going green [bamboo flooring](/products/product-type-BambooFlooring.html) is definitely major player in hardwood flooring. However not many people are concerned about maintenance and taking care of their already installed bamboo flooring. In case if you want to know about the best ways of taking care of your <a href="https://www.bambooflooringchina.com">bamboo floor</a> then just keep on reading.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -25,7 +25,7 @@ Cleaning Dust, Dirt and Grit: The only thing that can damage look and feel of yo
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Cleaning Strand Woven Bamboo Flooring: Although you can use any hardwood floor cleaner to clean bamboo floor it is recommended that you prefer using non-alkaline and non-abrasive cleaning material. You are aware that bamboo is much water resistant but even bamboo is susceptible to warping if enough moisture is left onboard bamboo floors. Therefore, following all the necessary directions with utmost care when you are using cleaning agents that need to be added in the water is much necessary. Never use steel wool, rather prefer using sponge or clean rag for cleaning bamboo floors. After finished make sure to mop the excess moisture and water from the floor using dry towel or any other material.
+Cleaning [Strand Woven Bamboo Flooring](/products/strand-woven-bamboo-flooring.html): Although you can use any hardwood floor cleaner to clean bamboo floor it is recommended that you prefer using non-alkaline and non-abrasive cleaning material. You are aware that bamboo is much water resistant but even bamboo is susceptible to warping if enough moisture is left onboard bamboo floors. Therefore, following all the necessary directions with utmost care when you are using cleaning agents that need to be added in the water is much necessary. Never use steel wool, rather prefer using sponge or clean rag for cleaning bamboo floors. After finished make sure to mop the excess moisture and water from the floor using dry towel or any other material.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

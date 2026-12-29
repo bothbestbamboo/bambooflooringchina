@@ -107,7 +107,7 @@ available in a range of board widths, wood species, and finishes.</span></span><
 less expensive than real hardwood floors.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Where traditional hardwood might not be appropriate, engineered wood is a flexible option that can be laid over concrete, radiant heating systems, and other surfaces.</span><br>
+Where traditional hardwood might not be appropriate, engineered wood is a flexible option that can be laid over concrete, [radiant heating](/news/news-detail-487.html) systems, and other surfaces.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Why Opt for LL Flooring?</span></span></div>

@@ -10,7 +10,7 @@ summary: "When choosing a material for these spaces, bamboo decking has emerged 
 
 <p><span style="font-family: Verdana;">Outdoor living spaces are an extension of the home, providing a place to unwind, entertain, and connect with nature. When choosing a material for these spaces, bamboo decking has emerged as a premium contender. It offers a striking, modern aesthetic, exceptional hardness, and impressive environmental credentials.<br>
 <br>
-However, like any premium natural wood alternative, bamboo requires specific installation practices to ensure its longevity. One of the most common issues homeowners and builders face when shortcuts are taken is cupping.<br>
+However, like any premium natural wood alternative, bamboo requires specific installation practices to ensure its longevity. One of the most common issues homeowners and builders face when shortcuts are taken is [cupping](/news/news-detail-482.html).<br>
 <br>
 Understanding why cupping happens and how proper ventilation and drainage act as the ultimate defense will ensure your deck remains flat, beautiful, and structural for decades.<br>
 <br>
@@ -23,9 +23,9 @@ If the bottom of a decking board remains constantly damp while the top surface i
 <br>
 Because the bottom is wider than the top, the edges are forced upward.<br>
 <br>
-While strand-woven bamboo decking is incredibly dense and highly resistant to moisture compared to traditional softwoods, it is still a natural fiber product. It breathes, absorbs, and releases moisture.<br>
+While [strand-woven bamboo decking](/products/decking-profile-d.html) is incredibly dense and highly resistant to moisture compared to traditional softwoods, it is still a natural fiber product. It breathes, absorbs, and releases moisture.<br>
 <br>
-If you trap humidity beneath the deck, even the toughest bamboo boards will eventually succumb to the physical pressures of an unequal moisture profile.<br>
+If you trap humidity beneath the deck, even the toughest [bamboo boards](/products/product-type-BambooPanels.html) will eventually succumb to the physical pressures of an unequal moisture profile.<br>
 <br>
 The Silent Culprit: Poor Sub-Deck Ventilation<br>
 Many people assume that deck failures are caused by direct rain hitting the top of the boards. In reality, the most severe damage usually starts from underneath. Sub-deck ventilation is the process of allowing air to flow freely beneath the deck structure, preventing stagnant, humid air from building up.<br>

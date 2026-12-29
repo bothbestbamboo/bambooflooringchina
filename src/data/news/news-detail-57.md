@@ -17,7 +17,7 @@ When you are remodeling, refurbishing or renovating your homes then it has been 
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-1) These days’ not only household but also commercial establishments are preferring bamboo flooring due to added advantages offered by them. Bamboo is comparatively strong and dense than other hardwood floorings and due to its string resistant to moisture; these floorings are widely gaining popularity. Furthermore, being cost effective and ease of installment is offers more and more people prefer to have their floorings made of bamboo.
+1) These days’ not only household but also commercial establishments are preferring [bamboo flooring](/products/product-type-BambooFlooring.html) due to added advantages offered by them. Bamboo is comparatively strong and dense than other hardwood floorings and due to its string resistant to moisture; these floorings are widely gaining popularity. Furthermore, being cost effective and ease of installment is offers more and more people prefer to have their floorings made of bamboo.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

@@ -11,7 +11,7 @@ summary: "Bamboo molding and trim bridge architecture and aesthetics. They frame
 <p><span style="font-family: Verdana;"><span style="font-size: 10pt;">Bamboo has long been appreciated for its balance of strength, beauty, and sustainability. While most discussions around bamboo tend to focus on flooring, paneling, or furniture, one area that often goes unnoticed—yet plays a surprisingly powerful role—is bamboo molding and trim. These subtle architectural details can shape the character of a room, bring cohesion to interior design, and enhance the durability of finishing touches. Though small in scale, they carry considerable influence over how a space feels and functions.</span><br>
 <br>
 <span style="font-size: 10pt;">
-Bamboo molding and trim bridge architecture and aesthetics. They frame doors and windows, finish floor-to-wall transitions, and highlight cabinetry or built-in features. Because they sit at eye level and outline the boundaries of a room, they help define the visual rhythm of an interior, even when their presence is quiet. When crafted from bamboo, they introduce warmth, texture, and a refinement that many homeowners and designers are seeking—not only for style but also for performance.</span><br>
+[Bamboo molding](/products/product-type-BambooCollection.html) and trim bridge architecture and aesthetics. They frame doors and windows, finish floor-to-wall transitions, and highlight cabinetry or built-in features. Because they sit at eye level and outline the boundaries of a room, they help define the visual rhythm of an interior, even when their presence is quiet. When crafted from bamboo, they introduce warmth, texture, and a refinement that many homeowners and designers are seeking—not only for style but also for performance.</span><br>
 <br>
 <span style="font-size: 10pt;">
 Below is an in-depth look at why bamboo molding and trim are gaining recognition, how they’re used in both traditional and contemporary spaces, and what makes them a valuable choice for modern interiors.</span><br>
@@ -46,7 +46,7 @@ Bamboo molding and trim come in various profiles, each serving a specific design
 <span style="font-size: 10pt;">
 Baseboards</span><br>
 <span style="font-size: 10pt;">
-Baseboards create the transition between flooring and walls. Bamboo baseboards stand out because they harmonize naturally with bamboo flooring while blending just as easily with hardwood, tile, or polished concrete. The linear grain reinforces the horizontal line created at the floor, grounding the room visually.</span><br>
+Baseboards create the transition between flooring and walls. Bamboo baseboards stand out because they harmonize naturally with [bamboo flooring](/products/product-type-BambooFlooring.html) while blending just as easily with hardwood, tile, or polished concrete. The linear grain reinforces the horizontal line created at the floor, grounding the room visually.</span><br>
 <br>
 <span style="font-size: 10pt;">
 Quarter-Round and Shoe Molding</span><br>

@@ -1,0 +1,563 @@
+---
+export interface Props {
+  frontmatter: Record<string, any>;
+  rawBody?: string;
+  limit?: number;
+}
+
+const { frontmatter = {}, rawBody = '', limit = 3 } = Astro.props;
+
+const productFiles = import.meta.glob('../data/products/*.md', { eager: true });
+const nonEnglishPrefix = /^(fr|de|jp|es|it|ru|nl|pt|ko|ar)-/i;
+const nonLatinChars = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
+
+// 优先提升核心支柱单品权重，同分时优先推荐主推款而非生僻色号
+const PILLAR_SLUGS = new Set([
+  'strand-woven-bamboo-flooring',
+  'click-strand-woven-bamboo-flooring',
+  'solid-bamboo-flooring',
+  'engineered-strand-natural',
+  'wide-plank-bamboo-flooring',
+  'strand-hand-scraped-caramel',
+  'strand-woven-tiger',
+  'vertical-natural-bamboo-flooring',
+  'horizontal-natural-bamboo-flooring',
+  'bamboo-stairs',
+  'decking-profile-d',
+  'bamboo-decking-deep-groove-carbonized',
+  'bamboo-decking-25mm-30mm-40mm-carbonized',
+  'decking-tile',
+  'outdoor-bamboo-wall-cladding-panel',
+  'decking-joist',
+  'decking-clip-screw',
+  'bamboo-plywood',
+  'bamboo-veneer',
+  'bamboo-plywood-20mm-vertical-natural',
+  'bamboo-ply-5mm-horizontal-natural',
+  'panels-beam',
+  'panels-lumber',
+  'bamboo-flooring-moulding-t-molding-quarter-round',
+  'bamboo-flooring-molding-overlap-reducer-threshold',
+  'bamboo-flooring-molding-wall-base-skirting-board',
+  'bamboo-flooring-moulding-overlap-stair-nosing',
+  'mat-11n',
+]);
+
+const cleanDisplayTitle = (raw: string) =>
+  String(raw || '')
+    .replace(/Carbonzied/gi, 'Carbonized')
+    .replace(/\bNatual\b/gi, 'Natural')
+    .split('|')[0]
+    .replace(/\s*:\s*$/g, '')
+    .replace(/\s*:\s*/g, ' · ')
+    .trim();
+
+const cleanSummary = (raw: string) => {
+  const s = String(raw || '')
+    .replace(/Carbonzied/gi, 'Carbonized')
+    .replace(/\bNatual\b/gi, 'Natural')
+    .replace(/,([^\s])/g, ', $1')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+};
+
+interface CategoryRule {
+  key: string;
+  url: string;
+  label: string;
+  signals: string[];
+}
+
+const CATEGORY_RULES: CategoryRule[] = [
+  {
+    key: 'BambooDecking',
+    url: '/products/product-type-BambooDecking.html',
+    label: 'Outdoor Bamboo Decking',
+    signals: [
+      'decking',
+      'deck',
+      'outdoor',
+      'patio',
+      'terrace',
+      'poolside',
+      'cladding',
+      'joist',
+      'fastener',
+      'wpc',
+      'composite decking',
+      'bushfire',
+      'as 3959',
+      'thermo-treated',
+      'oiling',
+      'coastal',
+      'balcony',
+      'pavilion',
+    ],
+  },
+  {
+    key: 'BambooPanels',
+    url: '/products/product-type-BambooPanels.html',
+    label: 'Bamboo Panels & Plywood',
+    signals: [
+      'plywood',
+      'panel',
+      'panels',
+      'veneer',
+      'cabinet',
+      'cabinetry',
+      'furniture',
+      'countertop',
+      'tabletop',
+      'beam',
+      'beams',
+      'lumber',
+      'cnc',
+      'mdf',
+      'carb',
+      'woodworking',
+      'ply',
+    ],
+  },
+  {
+    key: 'BambooCollection',
+    url: '/products/product-type-BambooCollection.html',
+    label: 'Bamboo Moldings & Accessories',
+    signals: [
+      'molding',
+      'moulding',
+      't-molding',
+      'reducer',
+      'skirting',
+      'baseboard',
+      'stair nosing',
+      'stair nose',
+      'quarter round',
+      'transition strip',
+      'threshold',
+      'trim',
+      'accessories',
+    ],
+  },
+  {
+    key: 'BambooMats',
+    url: '/products/product-type-BambooMats.html',
+    label: 'Bamboo Mats & Rugs',
+    signals: ['bamboo mat', 'bamboo rug', 'matting', 'lamella'],
+  },
+  {
+    key: 'BambooFlooring',
+    url: '/products/product-type-BambooFlooring.html',
+    label: 'Bamboo Flooring',
+    signals: [
+      'flooring',
+      'floor',
+      'floors',
+      'click',
+      'floating',
+      'strand woven',
+      'engineered',
+      'parquet',
+      'plank',
+      'underfloor heating',
+      'underlayment',
+      'subfloor',
+      'hardwood',
+      'laminate',
+      'spc',
+      'lvt',
+      'stair',
+    ],
+  },
+];
+
+const STOP_WORDS = new Set([
+  'bamboo',
+  'china',
+  'bothbest',
+  'guide',
+  'specs',
+  'complete',
+  'buying',
+  'sourcing',
+  'factory',
+  'wholesale',
+  'reviews',
+  'review',
+  'from',
+  'with',
+  'that',
+  'this',
+  'your',
+  'what',
+  'which',
+  'best',
+  'most',
+  'more',
+  'color',
+  'natural',
+  'carbonized',
+  'caramel',
+]);
+
+function normalizeText(text: string): string {
+  return String(text || '')
+    .replace(/[\u2010-\u2015\u2212]/g, '-')
+    .toLowerCase();
+}
+
+function tokenize(text: string): string[] {
+  return normalizeText(text)
+    .replace(/[^a-z0-9]+/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length >= 3 && !STOP_WORDS.has(w));
+}
+
+const titleKw = normalizeText(
+  `${frontmatter.title || ''} ${frontmatter.keywords || ''}`
+);
+const summaryDesc = normalizeText(
+  `${frontmatter.summary || ''} ${frontmatter.description || ''}`
+);
+const bodyHead = normalizeText(rawBody.slice(0, 1600));
+
+// 1. 判定文章主分类
+let activeCat: CategoryRule = CATEGORY_RULES[CATEGORY_RULES.length - 1];
+let bestCatScore = -1;
+
+for (const rule of CATEGORY_RULES) {
+  let score = 0;
+  for (const sig of rule.signals) {
+    if (titleKw.includes(sig)) score += 12;
+    if (summaryDesc.includes(sig)) score += 5;
+    if (bodyHead.includes(sig)) score += 2;
+  }
+  if (score > bestCatScore) {
+    bestCatScore = score;
+    activeCat = rule;
+  }
+}
+
+const titleTokens = new Set(tokenize(titleKw));
+const descTokens = new Set(tokenize(summaryDesc));
+
+// 2. 筛选全部 185 款英文产品并按相关性打分
+const englishProducts = Object.values(productFiles)
+  .map((p: any) => {
+    const fm = p.frontmatter || {};
+    const slug = String(fm.slug || '').trim();
+    const title = cleanDisplayTitle(fm.pageTitle || fm.title || '');
+    const summary = cleanSummary(fm.summary || fm.description || '');
+    const img = fm.thumb || fm.images?.[0]?.src || '';
+    const categoryUrl = String(fm.categoryUrl || '');
+    const categoryLabel = String(fm.categoryName || activeCat.label);
+    return {
+      slug,
+      title,
+      summary,
+      url: `/products/${slug}.html`,
+      quoteUrl: `/about.html?product=${encodeURIComponent(title)}#RequestAQuote`,
+      img,
+      categoryUrl,
+      categoryLabel,
+    };
+  })
+  .filter(
+    (item) =>
+      item.slug &&
+      item.title &&
+      item.img &&
+      !item.slug.startsWith('product-type-') &&
+      !nonEnglishPrefix.test(item.slug) &&
+      !nonLatinChars.test(item.title)
+  );
+
+const scored = englishProducts.map((item) => {
+  let score = 0;
+
+  // 分类命中权重
+  if (item.categoryUrl === activeCat.url) {
+    score += 36;
+  } else if (
+    activeCat.key === 'BambooMats' &&
+    item.slug.startsWith('mat-')
+  ) {
+    score += 42;
+  }
+
+  // 支柱单品优先权
+  if (PILLAR_SLUGS.has(item.slug)) {
+    score += 14;
+  }
+
+  // 细分产品词匹配（如 click / engineered / stair / nosing / reducer / skirting / cladding / tile / veneer / beam）
+  const pTokens = new Set(tokenize(`${item.slug} ${item.title} ${item.summary}`));
+  for (const tok of pTokens) {
+    if (titleTokens.has(tok)) score += 11;
+    else if (descTokens.has(tok)) score += 4;
+  }
+
+  return { item, score };
+});
+
+scored.sort((a, b) => b.score - a.score || a.item.slug.localeCompare(b.item.slug));
+
+// 避免同一前缀系列重复占满 3 格（例如避免同时推 3 款几乎相同的 panels-20-*）
+const relatedProducts: typeof englishProducts = [];
+const usedGroups = new Set<string>();
+
+for (const { item } of scored) {
+  if (relatedProducts.length >= limit) break;
+  const groupKey = item.slug.split('-').slice(0, 2).join('-');
+  if (usedGroups.has(groupKey) && scored.length > limit * 2) continue;
+  usedGroups.add(groupKey);
+  relatedProducts.push(item);
+}
+
+// 兜底补齐至 limit 条
+for (const { item } of scored) {
+  if (relatedProducts.length >= limit) break;
+  if (!relatedProducts.some((p) => p.slug === item.slug)) {
+    relatedProducts.push(item);
+  }
+}
+---
+
+{relatedProducts.length > 0 && (
+  <section class="bb-nrp-section" aria-labelledby="bb-nrp-heading">
+    <div class="bb-nrp-head">
+      <div>
+        <span class="bb-nrp-eyebrow">Anji Factory Wholesale</span>
+        <h2 id="bb-nrp-heading" class="bb-nrp-title">
+          Recommended {activeCat.label}
+        </h2>
+      </div>
+      <a href={activeCat.url} class="bb-nrp-all">
+        Explore All {activeCat.label} &rarr;
+      </a>
+    </div>
+
+    <div class="bb-nrp-grid">
+      {relatedProducts.map((item) => (
+        <article class="bb-nrp-card">
+          <a href={item.url} class="bb-nrp-thumb" aria-label={item.title}>
+            <span class="bb-nrp-badge">{item.categoryLabel}</span>
+            <img
+              src={item.img}
+              alt={item.title}
+              width="480"
+              height="360"
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <div class="bb-nrp-body">
+            <h3 class="bb-nrp-card-title">
+              <a href={item.url}>{item.title}</a>
+            </h3>
+            {item.summary && <p class="bb-nrp-summary">{item.summary}</p>}
+          </div>
+          <div class="bb-nrp-foot">
+            <a href={item.url} class="bb-nrp-more">
+              View Details <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href={item.quoteUrl} class="bb-nrp-quote">Quote</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .bb-nrp-section {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid #e5ece8;
+  }
+
+  .bb-nrp-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px 16px;
+    margin-bottom: 20px;
+  }
+
+  .bb-nrp-eyebrow {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #1f5c3a;
+    margin-bottom: 4px;
+  }
+
+  .bb-nrp-title {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1a2421;
+  }
+
+  .bb-nrp-all {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1f5c3a;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.18s ease;
+  }
+
+  .bb-nrp-all:hover {
+    color: #143d26;
+    text-decoration: underline;
+  }
+
+  .bb-nrp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .bb-nrp-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e5ece8;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  }
+
+  .bb-nrp-card:hover {
+    transform: translateY(-3px);
+    border-color: #1f5c3a;
+    box-shadow: 0 12px 24px rgba(26, 36, 33, 0.08);
+  }
+
+  .bb-nrp-thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #f4f7f5;
+  }
+
+  .bb-nrp-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+
+  .bb-nrp-card:hover .bb-nrp-thumb img {
+    transform: scale(1.04);
+  }
+
+  .bb-nrp-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(26, 36, 33, 0.84);
+    color: #ffffff;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .bb-nrp-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 14px 15px 12px;
+  }
+
+  .bb-nrp-card-title {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .bb-nrp-card-title a {
+    color: #1a2421;
+    text-decoration: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    transition: color 0.18s ease;
+  }
+
+  .bb-nrp-card:hover .bb-nrp-card-title a {
+    color: #1f5c3a;
+  }
+
+  .bb-nrp-summary {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #5c6b64;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .bb-nrp-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 15px 13px;
+    border-top: 1px solid #f0f4f2;
+  }
+
+  .bb-nrp-more {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1f5c3a;
+    text-decoration: none;
+  }
+
+  .bb-nrp-more:hover {
+    text-decoration: underline;
+  }
+
+  .bb-nrp-quote {
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #eef5f0;
+    color: #1f5c3a;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease;
+  }
+
+  .bb-nrp-quote:hover {
+    background: #1f5c3a;
+    color: #ffffff;
+  }
+
+  @media (max-width: 1024px) {
+    .bb-nrp-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    .bb-nrp-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

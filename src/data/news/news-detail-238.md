@@ -24,7 +24,7 @@ Harvesting: Timing is Everything
 </span><br>
 <br>
 <span style="font-size: 12pt;">
-Hand-scraped bamboo flooring begins its journey in the forest. Bamboo plants reach their peak hardness between 5-6 years, and it is within this timeframe that they are carefully harvested. This stage is paramount, as early or late harvesting can compromise bamboo&nbsp; durability and aesthetic quality.
+[Hand-scraped bamboo flooring](/products/strand-hand-scraped-caramel.html) begins its journey in the forest. Bamboo plants reach their peak hardness between 5-6 years, and it is within this timeframe that they are carefully harvested. This stage is paramount, as early or late harvesting can compromise bamboo&nbsp; durability and aesthetic quality.
 </span><br>
 <br>
 <span style="font-size: 12pt;">
@@ -76,7 +76,7 @@ Once the finished planks arrive at their new home, they are allowed to acclimate
 </span><br>
 <br>
 <span style="font-size: 12pt;">
-Hand-scraped bamboo flooring creation is an intricate process demanding accuracy, experience, and an artistic touch. Its production captures the synergy between tradition and innovation to offer an eco-friendly flooring solution characterized by resilience, a quaint appeal, and a compelling story of conscientious craftsmanship.
+Hand-scraped [bamboo flooring](/products/product-type-BambooFlooring.html) creation is an intricate process demanding accuracy, experience, and an artistic touch. Its production captures the synergy between tradition and innovation to offer an eco-friendly flooring solution characterized by resilience, a quaint appeal, and a compelling story of conscientious craftsmanship.
 </span><br>
 <br>
 <span style="font-size: 12pt;">

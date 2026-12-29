@@ -21,7 +21,7 @@ Are you in search for different things needed in your home? Well, you need to ha
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana;">
-There are 3 reason to why bamboo flooring is an excellent material you can use and these are:
+There are 3 reason to why [bamboo flooring](/products/product-type-BambooFlooring.html) is an excellent material you can use and these are:
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

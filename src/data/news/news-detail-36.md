@@ -21,7 +21,7 @@ While considering it, you can see that this material is even tougher when compar
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana;">
-It is found to be highly durable, and not say, very beautiful in its looks. Strand woven bamboo flooring is becoming much popular lately as the strength it gains through the stranding process is far higher than that of the raw material.
+It is found to be highly durable, and not say, very beautiful in its looks. [Strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) is becoming much popular lately as the strength it gains through the stranding process is far higher than that of the raw material.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

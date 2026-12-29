@@ -70,7 +70,7 @@ When installing over concrete subfloors, the wood planks are bonded directly to 
 3. Adjustment Prior to Installation</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Brazilian cherries react strongly to variations in temperature and humidity. The wood needs to be acclimated to the indoor atmosphere for at least 7–14 days prior to installation in order to avoid excessive expansion or contraction. By taking this step, stability is guaranteed and problems like gapping or cupping are avoided.</span><br>
+Brazilian cherries react strongly to variations in temperature and humidity. The wood needs to be acclimated to the indoor atmosphere for at least 7–14 days prior to installation in order to avoid excessive expansion or contraction. By taking this step, stability is guaranteed and problems like gapping or [cupping](/news/news-detail-482.html) are avoided.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Continual Upkeep for Durable Beauty</span></span></div>

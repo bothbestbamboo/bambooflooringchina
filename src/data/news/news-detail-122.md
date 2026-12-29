@@ -20,7 +20,7 @@ summary: "Bothbest’s Click Strand Woven Bamboo Flooring combines beauty and st
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-&nbsp;</span><span style="font-size: 12pt;">At Bothbest, the Click Strand Woven Bamboo Flooring is made from quality bamboo strands, which are compressed in the same direction under extreme pressures. Because of their systematic manufacturing process, the flooring becomes harder and more durable and is also quick in installation. With an official Janka Hardness Test Rating of 3000 PSI, this woven bamboo flooring is the hardest type of flooring available today on the planet. The flooring features a distinctive grain that replicates the looks of the traditional teak hardwood. However, it is much harder and durable than the teak hardwood flooring.</span>
+&nbsp;</span><span style="font-size: 12pt;">At Bothbest, the Click [Strand Woven Bamboo Flooring](/products/strand-woven-bamboo-flooring.html) is made from quality bamboo strands, which are compressed in the same direction under extreme pressures. Because of their systematic manufacturing process, the flooring becomes harder and more durable and is also quick in installation. With an official Janka Hardness Test Rating of 3000 PSI, this woven bamboo flooring is the hardest type of flooring available today on the planet. The flooring features a distinctive grain that replicates the looks of the traditional teak hardwood. However, it is much harder and durable than the teak hardwood flooring.</span>
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

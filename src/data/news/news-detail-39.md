@@ -14,7 +14,7 @@ summary: "If you have deep insight into the bamboo properties, you will consider
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-About Bamboo Flooring and Its Increasing Popularity
+About [Bamboo Flooring](/products/product-type-BambooFlooring.html) and Its Increasing Popularity
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>

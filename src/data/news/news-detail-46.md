@@ -9,7 +9,7 @@ summary: "Before installing bamboo floors, you should get to know different type
 ---
 
 <p><p><span style="font-family: Verdana;">
-Until now, you might have heard a lot about bamboo floors, its advantages, its durability, its cost effectiveness and its environment friendliness. Chances are more that you also might have heard about ease it provides in installing floor planks. The only thing you might not have heard or read is about the different types of bamboo floor installation techniques. Here we will consider few commonly used installation methods as each method has its pros and cons. Therefore having outright knowledge of <a href="https://www.bambooflooringchina.com">bamboo floor</a> installation you can easily decide on the best installation method that suits your budget and your requirements.
+Until now, you might have heard a lot about [bamboo floors](/products/product-type-BambooFlooring.html), its advantages, its durability, its cost effectiveness and its environment friendliness. Chances are more that you also might have heard about ease it provides in installing floor planks. The only thing you might not have heard or read is about the different types of bamboo floor installation techniques. Here we will consider few commonly used installation methods as each method has its pros and cons. Therefore having outright knowledge of <a href="https://www.bambooflooringchina.com">bamboo floor</a> installation you can easily decide on the best installation method that suits your budget and your requirements.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

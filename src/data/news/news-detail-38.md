@@ -14,7 +14,7 @@ summary: "Solid bamboo flooring is made of several solid pieces of bamboo that h
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;"><a href="https://www.bambooflooringchina.com">
-Bamboo flooring</a> sales have shot up over the years and the reasons are quite obvious; they are attractive, versatile, affordable and above all environment friendly.
+[Bamboo flooring](/products/product-type-BambooFlooring.html)</a> sales have shot up over the years and the reasons are quite obvious; they are attractive, versatile, affordable and above all environment friendly.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -34,7 +34,7 @@ Solid, tongue and groove bamboo is handled and installed similar to the other re
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-The good news is, </span><strong><span style="font-size: 12pt;">solid bamboo flooring</span></strong><span style="font-size: 12pt;">&nbsp; produces a permanent and rock solid floor; they also come prefinished and one can transport all your things&nbsp; as soon as you finish flooring instead of having to wait until the finishing’s polish dries.
+The good news is, </span><strong><span style="font-size: 12pt;">[solid bamboo flooring](/products/solid-bamboo-flooring.html)</span></strong><span style="font-size: 12pt;">&nbsp; produces a permanent and rock solid floor; they also come prefinished and one can transport all your things&nbsp; as soon as you finish flooring instead of having to wait until the finishing’s polish dries.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>

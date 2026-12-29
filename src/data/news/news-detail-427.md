@@ -17,14 +17,14 @@ summary: "We are the outdoor moso bamboo decking factory, the only one supplier 
 </span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 10.5pt;"><br>
 </span></span></div>
-The global demand for high-performance outdoor surfacing has shifted dramatically toward sustainable, engineered materials. Among these, MOSO bamboo decking has carved out a significant share of the luxury and commercial markets. However, a common point of confusion for architects and importers lies in the differing standard lengths requested across various geographical regions. Specifically, the preference for 2900mm planks in the European market, particularly in France, versus the 3050mm standard favored in the United States.</span></span>
+The global demand for high-performance outdoor surfacing has shifted dramatically toward sustainable, engineered materials. Among these, MOSO [bamboo decking](/products/product-type-BambooDecking.html) has carved out a significant share of the luxury and commercial markets. However, a common point of confusion for architects and importers lies in the differing standard lengths requested across various geographical regions. Specifically, the preference for 2900mm planks in the European market, particularly in France, versus the 3050mm standard favored in the United States.</span></span>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><img src="https://www.bambooindustry.com/img/moso-3050-3.jpg" border="0"><br>
 </span>
 <br>
 <span style="font-size: 10.5pt;">
-This distinction is not merely a matter of arbitrary numbers; it is rooted in logistics, architectural standards, and the physical constraints of global shipping. Understanding these nuances is essential for any professional involved in the sourcing or installation of strand-woven bamboo decking.</span><br>
+This distinction is not merely a matter of arbitrary numbers; it is rooted in logistics, architectural standards, and the physical constraints of global shipping. Understanding these nuances is essential for any professional involved in the sourcing or installation of [strand-woven bamboo decking](/products/decking-profile-d.html).</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 The Technical Foundation of MOSO Bamboo Decking</span><br>
@@ -93,7 +93,7 @@ Regardless of whether the length is 2900mm or 3050mm, both markets generally agr
 A 20mm thickness provides the structural rigidity necessary to prevent "bouncing" when walking across the deck. It also allows for the side-groove milling required for hidden fastener systems. These clips allow for the natural expansion and contraction of the bamboo without the need for visible screws, which is a global aesthetic standard for high-end projects.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-The width of the boards typically ranges between 137mm and 140mm. This width provides a balanced look that mimics traditional hardwood planks while ensuring that the boards remain stable. Wider boards are more prone to cupping, so keeping the width around 140mm is a technical safeguard used by manufacturers to guarantee the longevity of the product in both the French and American climates.</span><br>
+The width of the boards typically ranges between 137mm and 140mm. This width provides a balanced look that mimics traditional hardwood planks while ensuring that the boards remain stable. Wider boards are more prone to [cupping](/news/news-detail-482.html), so keeping the width around 140mm is a technical safeguard used by manufacturers to guarantee the longevity of the product in both the French and American climates.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Maintenance and Aging: A Global Reality</span><br>

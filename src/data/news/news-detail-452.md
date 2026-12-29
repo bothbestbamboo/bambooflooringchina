@@ -46,7 +46,7 @@ Emissivity, meaning how efficiently a surface sheds heat back out as infrared ra
 Airflow underneath matters too. A ground-level deck trapped over a stagnant air pocket builds more heat than a raised deck with open ventilation below, simply because there is nowhere for the warm air to go. The gap spacing between boards also influences how much heat can escape through the surface layer.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-How Bamboo Decking Behaves in the Sun</span></span></div>
+How [Bamboo Decking](/products/product-type-BambooDecking.html) Behaves in the Sun</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Exterior bamboo decking is almost always strand-woven bamboo, made by shredding the stalks into fiber bundles, saturating them with resin, and compressing them under heat into an extremely dense plank, usually finished with a UV-stabilized coating that includes aluminum oxide. The result is a natural-fiber product with the density of hardwood, typically harder than ipe, and with very little plastic in it.</span></span></div>

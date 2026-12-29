@@ -11,7 +11,7 @@ summary: "Homeowners and commercial developers spend considerable time weighing 
 <p><span style="font-family: Verdana;"><span style="font-size: 11pt;">Choosing the right material for an outdoor living space involves many decisions. Homeowners and commercial developers spend considerable time weighing aesthetics, structural integrity, maintenance schedules, and resistance to natural elements. However, one critical performance metric often receives less attention until after installation: slip resistance.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Outdoor decks are constantly exposed to moisture. Morning dew, intense rainfall, splashes from nearby swimming pools, and seasonal ice create wet conditions that test the safety of any walking surface. High-density fused bamboo decking has surged in popularity across North America and Europe due to its rich appearance, exceptional hardness, and sustainable footprint. Yet potential buyers frequently ask a fundamental practical question: Is grooved bamboo decking slippery when wet?</span><br>
+Outdoor decks are constantly exposed to moisture. Morning dew, intense rainfall, splashes from nearby swimming pools, and seasonal ice create wet conditions that test the safety of any walking surface. High-density fused bamboo decking has surged in popularity across North America and Europe due to its rich appearance, exceptional hardness, and sustainable footprint. Yet potential buyers frequently ask a fundamental practical question: Is [grooved bamboo decking](/products/bamboo-decking-deep-groove-carbonized.html) slippery when wet?</span><br>
 <br>
 <span style="font-size: 11pt;">
 Understanding how surface profiling, material density, manufacturing processes, and environmental factors interact allows property owners to make informed choices for their outdoor spaces.</span><br>
@@ -53,7 +53,7 @@ In high-density strand-woven bamboo, the grooving process exposes deeper layers 
 <span style="font-size: 11pt;">
 Grooved vs. Smooth Bamboo Deck Boards: A Comparative Analysis</span><br>
 <span style="font-size: 11pt;">
-Many exterior bamboo decking products feature a dual-profile design: one side is grooved, while the reverse side is smooth. This gives builders and architects the flexibility to choose their preferred aesthetic or combine both profiles in a single project.</span><br>
+Many exterior [bamboo decking](/products/product-type-BambooDecking.html) products feature a dual-profile design: one side is grooved, while the reverse side is smooth. This gives builders and architects the flexibility to choose their preferred aesthetic or combine both profiles in a single project.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Grooved Profile Performance</span><br>
@@ -87,7 +87,7 @@ Debris Accumulation:&nbsp;&nbsp;&nbsp; Minimal</span><br>
 Smooth bamboo deck boards are far from slick when dry and perform admirably in light moisture due to the natural grain texture of fused bamboo. However, in pool surrounds, coastal installations, docks, or regions with high annual rainfall, grooved boards offer a measurable advantage in wet slip resistance.</span><br>
 <br>
 <span style="font-size: 11pt;">
-For commercial boardwalks, hotel patios, and public walkways, specifying grooved bamboo boards is often the preferred choice to meet stringent local building accessibility and safety standards.</span><br>
+For commercial boardwalks, hotel patios, and public walkways, specifying grooved [bamboo boards](/products/product-type-BambooPanels.html) is often the preferred choice to meet stringent local building accessibility and safety standards.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Material Properties: Beyond the Grooves</span><br>

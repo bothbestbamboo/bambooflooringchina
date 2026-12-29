@@ -13,7 +13,7 @@ People interested to create eco friendly homes are more and more interested to u
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Designs Available in Bamboo Flooring
+Designs Available in [Bamboo Flooring](/products/product-type-BambooFlooring.html)
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -33,7 +33,7 @@ Bottom Line
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Due to the modern technology, it has been easy these days to process bamboo boards in variety of colors and patterns. The best thing is bamboo surface can be keep finished or unfinished offering consumers all the flexibility in selecting bamboo flooring as per their preference and needs. Therefore, you need to understand and evaluate every option you have at hand while opting for bamboo flooring.
+Due to the modern technology, it has been easy these days to process [bamboo boards](/products/product-type-BambooPanels.html) in variety of colors and patterns. The best thing is bamboo surface can be keep finished or unfinished offering consumers all the flexibility in selecting bamboo flooring as per their preference and needs. Therefore, you need to understand and evaluate every option you have at hand while opting for bamboo flooring.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

@@ -9,7 +9,7 @@ summary: "In real life, not all the people are familiar with bamboo flooring, wh
 ---
 
 <p><p><span style="font-family: Verdana;">
-Because bamboo flooring is the new type flooring which was only appeared in recent years, I am sure not all the people are familiar with it, what’s worse, some people have wrong viewpoints on bamboo flooring, for example, when talking about <a href="https://www.bambooflooringchina.com">bamboo flooring</a>, people would think that it is easy to be damaged by worms because it is mainly made from bamboo raw material. In fact, manufactured with modern technology, bamboo flooring has better performance on its durability compared with other flooring such as solid wood flooring, so please take it easy to make your purchase decision.
+Because [bamboo flooring](/products/product-type-BambooFlooring.html) is the new type flooring which was only appeared in recent years, I am sure not all the people are familiar with it, what’s worse, some people have wrong viewpoints on bamboo flooring, for example, when talking about <a href="https://www.bambooflooringchina.com">bamboo flooring</a>, people would think that it is easy to be damaged by worms because it is mainly made from bamboo raw material. In fact, manufactured with modern technology, bamboo flooring has better performance on its durability compared with other flooring such as solid wood flooring, so please take it easy to make your purchase decision.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

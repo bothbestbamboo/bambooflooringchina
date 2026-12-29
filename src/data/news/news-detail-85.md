@@ -14,7 +14,7 @@ summary: "Bothbest takes pride in using superior-quality European-standard glue.
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-Bothbest takes pride in using superior-quality European-standard glue. We also use the lowest amount of formaldehyde in the industry. We know that the regulatory agencies in several European countries and in North America are very particular about the product quality and the health and safety aspects. Therefore, we always try to maintain full compliance with Chinese domestic rules as well as international standards for bamboo decking and </span><span style="font-size: 12pt;">bamboo flooring</span><span style="font-size: 12pt;"> products, a top manager of Bothbest told during the press conference. However, he indicated that Bothbest has still a long way to go to capture major markets in the west.
+Bothbest takes pride in using superior-quality European-standard glue. We also use the lowest amount of formaldehyde in the industry. We know that the regulatory agencies in several European countries and in North America are very particular about the product quality and the health and safety aspects. Therefore, we always try to maintain full compliance with Chinese domestic rules as well as international standards for bamboo decking and </span><span style="font-size: 12pt;">[bamboo flooring](/products/product-type-BambooFlooring.html)</span><span style="font-size: 12pt;"> products, a top manager of Bothbest told during the press conference. However, he indicated that Bothbest has still a long way to go to capture major markets in the west.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>

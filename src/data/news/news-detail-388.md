@@ -77,7 +77,7 @@ The floor‘s lifespan can be increased by refinishing it more frequently if the
 Suggested Installation Techniques</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-American Walnut wide planks, an engineered flooring product, are more stable than pure hardwood.&nbsp; Because the HDF core or multi-layer plywood minimizes expansion and contraction, it is perfect for a variety of installation settings, including radiant heating rooms.</span><br>
+American Walnut wide planks, an engineered flooring product, are more stable than pure hardwood.&nbsp; Because the HDF core or multi-layer plywood minimizes expansion and contraction, it is perfect for a variety of installation settings, including [radiant heating](/news/news-detail-487.html) rooms.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Methods of Installation: Glue-Down (Suggested for Wide Planks)</span></span></div>

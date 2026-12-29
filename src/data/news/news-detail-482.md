@@ -9,7 +9,7 @@ image: "/img/2026/floating-bamboo-floor-peaking-cupping-gapping-repair.jpg"
 summary: "Peaking, cupping, and gapping in floating bamboo floors typically stem from moisture imbalance, inadequate perimeter expansion clearance, or subfloor flatness variance rather than isolated milling flaws. Pairing disciplined field remediation with verified strand woven specifications—including ~1,050 to 1,180 kg/m³ density, ~3,000 to 4,200 lbf Janka hardness, ~6% to 9% target moisture, controlled hot-press curing, and CARB Phase 2 or EN 717-1 E1/E0 grades—helps reduce commercial installation claims."
 ---
 
-Floating bamboo floor failures—specifically peaking, cupping, and gapping—typically trace back to moisture differentials, constrained perimeter expansion, or subfloor flatness variance rather than isolated milling defects. For importers, distributors, and commercial contractors, correcting field claims means separating site-driven stress from factory tolerances. Pairing practical remediation with balanced engineered cores, hot-press curing controls, and verified emissions standards lowers repeat callback risk across projects.
+[Floating bamboo floor](/products/click-strand-woven-bamboo-flooring.html) failures—specifically peaking, cupping, and gapping—typically trace back to moisture differentials, constrained perimeter expansion, or subfloor flatness variance rather than isolated milling defects. For importers, distributors, and commercial contractors, correcting field claims means separating site-driven stress from factory tolerances. Pairing practical remediation with balanced engineered cores, hot-press curing controls, and verified emissions standards lowers repeat callback risk across projects.
 
 ## Diagnosing Peaking, Cupping, and Gapping
 
@@ -24,7 +24,7 @@ Fast jobsite diagnosis combines visual profile inspection with calibrated moistu
 
 ## How to Fix Peaking in Floating Floors
 
-Relieving lateral pressure around perimeters and freeing pinned points generally lets peaked floating floors settle back onto their underlayment within days, provided the locking shoulders remain intact.
+Relieving lateral pressure around perimeters and freeing pinned points generally lets peaked floating floors settle back onto their [underlayment](/news/news-detail-472.html) within days, provided the locking shoulders remain intact.
 
 ### Relieving Perimeter Compression
 

@@ -12,7 +12,7 @@ summary: "bamboo flooring has gained significant traction among homeowners in Ja
 <br>
 Sustainability at the Core</span>
 <div><span style="font-family: Verdana;"><br>
-One of the primary reasons homeowners are turning to bamboo flooring is its environmental sustainability. Bamboo is a fast-growing grass that can reach full maturity in just three to five years, compared to hardwood trees, which can take decades to grow. This rapid growth cycle makes bamboo a renewable resource that can be harvested without depleting forests or damaging ecosystems.<br>
+One of the primary reasons homeowners are turning to [bamboo flooring](/products/product-type-BambooFlooring.html) is its environmental sustainability. Bamboo is a fast-growing grass that can reach full maturity in just three to five years, compared to hardwood trees, which can take decades to grow. This rapid growth cycle makes bamboo a renewable resource that can be harvested without depleting forests or damaging ecosystems.<br>
 <br>
 Moreover, bamboo absorbs 35% more carbon dioxide compared to equivalent stand-alone hardwood forests. This characteristic not only contributes to a lower carbon footprint but also enhances air quality. For environmentally conscious consumers, these attributes align perfectly with the values of sustainable living.<br>
 <br>

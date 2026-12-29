@@ -9,7 +9,7 @@ image: "/img/2026/bamboo-decking-australia-bushfire-termite-standards.jpg"
 summary: "Strand woven bamboo decking can comply with Australian bushfire requirements up to BAL-29 under AS 3959:2018 when backed by AS 1530.8.1:2018 furnace test data or an approved Performance Solution, and supports termite-risk decks when paired with AS 3660.1:2014 barriers and AS/NZS 1604 H3 or H4 framing. Core resistance originates in factory specifications, including 5-to-6-year Moso bamboo thermally modified at 195°C to 210°C, waterproof phenolic resin hot-pressed to 1,150-1,200 kg/m³ density, 3,000-3,200 lbf Janka hardness, 8%-10% delivery moisture content, and formaldehyde emissions at or below 0.05 ppm (CARB Phase 2 / E0)."
 ---
 
-Strand woven bamboo decking can meet Australian bushfire regulations up to BAL-29 and resist termite degradation on high-risk coastal and regional builds, provided specifiers pair verified factory engineering with Australian test documentation and compliant subfloor detailing. Overseas fire labels and dense fiber sheets alone do not secure building approval. Under AS 3959:2018, AS 3660.1:2014, AS 5604:2022, and the AS/NZS 1604 series, importers and builders must treat board manufacture, full-assembly bushfire testing, and site-level termite barriers as separate compliance layers.
+[Strand woven bamboo decking](/products/decking-profile-d.html) can meet Australian bushfire regulations up to BAL-29 and resist termite degradation on high-risk coastal and regional builds, provided specifiers pair verified factory engineering with Australian test documentation and compliant subfloor detailing. Overseas fire labels and dense fiber sheets alone do not secure building approval. Under AS 3959:2018, AS 3660.1:2014, AS 5604:2022, and the AS/NZS 1604 series, importers and builders must treat board manufacture, full-assembly bushfire testing, and site-level termite barriers as separate compliance layers.
 
 ## Australian Regulatory Framework for Decking Imports
 
@@ -41,7 +41,7 @@ European EN 13501-1 Bfl-s1 classifications and North American ASTM E84 Class A r
 
 ### Appendix E, Appendix F, and Bamboo
 
-Reconstituted strand woven bamboo is absent from AS 3959:2018 Appendix E and Appendix F, so Deemed-to-Satisfy hardwood timber exemptions do not apply automatically to imported bamboo decking.
+Reconstituted strand woven bamboo is absent from AS 3959:2018 Appendix E and Appendix F, so Deemed-to-Satisfy hardwood timber exemptions do not apply automatically to imported [bamboo decking](/products/product-type-BambooDecking.html).
 
 Appendix F designates seven solid hardwoods as bushfire-resisting timbers (BRTs): Blackbutt, Kwila (Merbau), Red Ironbark, River Red Gum, Silvertop Ash, Spotted Gum, and Turpentine. Appendix E1 lists timber species with air-dry density of at least 750 kg/m³ at 12% moisture content for lower-BAL applications such as BAL-12.5 and BAL-19 glazing setbacks. Although compressed outdoor bamboo typically reaches 1,150-1,200 kg/m³ in density, building surveyors cannot approve it as an Appendix F species on density alone without formal Australian bushfire test evidence.
 
@@ -63,7 +63,7 @@ Clause 2.3 directly governs attached exterior structures. Deck ledgers, steps, r
 
 ### Why EN 350 Differs from AS 5604
 
-European EN 350 Class 1 durability certificates cannot be presented to Australian certifiers as equivalent to AS 5604:2022 Class 1 ratings. Published in December 2022 as the third edition replacing AS 5604-2005, AS 5604 classifies decay durability solely for solid timber heartwood across Classes 1 to 4, treating all sapwood as non-durable.
+European EN 350 [Class 1 durability](/news/news-detail-467.html) certificates cannot be presented to Australian certifiers as equivalent to AS 5604:2022 Class 1 ratings. Published in December 2022 as the third edition replacing AS 5604-2005, AS 5604 classifies decay durability solely for solid timber heartwood across Classes 1 to 4, treating all sapwood as non-durable.
 
 Two technical distinctions prevent cross-standard conversion. First, natural decay durability does not measure termite resistance—a separate classification applies. Second, bamboo is a monocot grass built from axial vascular bundles and parenchyma cells, lacking botanical heartwood and sapwood rings. Consequently, treated pine and engineered substructure components must reference AS/NZS 1604 hazard classes directly rather than relying on European durability paperwork.
 

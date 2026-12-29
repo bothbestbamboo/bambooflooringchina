@@ -9,7 +9,7 @@ image: "/img/2026/bamboo-plywood-sourcing-carb-phase-2-specs-moq-and-inspection.
 summary: "Qualified Chinese bamboo plywood suppliers should deliver 5–6-year Moso panels at 680–750 kg/m³, 8–10% moisture, and CARB Phase 2 or EN 717-1 E1/E0 compliance. Buyers should lock thickness tolerance, glue-bond class, and pre-shipment inspection before placing volume orders."
 ---
 
-Bamboo plywood sourcing succeeds when the buyer specifies measurable panel data before price negotiation. For furniture, cabinetry, and flooring substrates, a qualified Chinese supplier should offer 5–6-year Moso bamboo, 680–750 kg/m³ density, 8–10% packed moisture, CARB Phase 2 or EN 717-1 E1/E0 formaldehyde compliance, and thickness tolerance within ±0.2 mm. These figures control screw pull-out, machining stability, and customs clearance more reliably than a low quote.
+[Bamboo plywood](/products/bamboo-plywood.html) sourcing succeeds when the buyer specifies measurable panel data before price negotiation. For furniture, cabinetry, and flooring substrates, a qualified Chinese supplier should offer 5–6-year Moso bamboo, 680–750 kg/m³ density, 8–10% packed moisture, CARB Phase 2 or EN 717-1 E1/E0 formaldehyde compliance, and thickness tolerance within ±0.2 mm. These figures control screw pull-out, machining stability, and customs clearance more reliably than a low quote.
 
 ## Bamboo Plywood Sourcing: Key Takeaway
 
@@ -49,7 +49,7 @@ Phenolic glue is specified for exterior or structural use; MUF and urea-formalde
 
 ### Moisture Balance After Pressing
 
-After hot pressing, panels should cool and equalize to 8–10% equilibrium moisture before sanding. Skipping this step leaves a moisture gradient that shows up as cupping or edge lift after machining. Stack panels flat on stickers in a conditioned area for 48–72 hours, then check moisture at the core and faces.
+After hot pressing, panels should cool and equalize to 8–10% equilibrium moisture before sanding. Skipping this step leaves a moisture gradient that shows up as [cupping](/news/news-detail-482.html) or edge lift after machining. Stack panels flat on stickers in a conditioned area for 48–72 hours, then check moisture at the core and faces.
 
 ## Formaldehyde Compliance by Market
 

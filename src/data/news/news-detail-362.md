@@ -32,7 +32,7 @@ Already well-known for its remarkable density and durability, strand-woven bambo
 Stability Engineered</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Engineered bamboo flooring is constructed in layers, as opposed to solid bamboo boards. The natural expansion and contraction brought on by variations in temperature and humidity is reduced by this design. The end product is a sturdy flooring option that works well in a variety of settings, including ones with different climates.</span></span></div>
+[Engineered bamboo flooring](/products/engineered-strand-natural.html) is constructed in layers, as opposed to solid bamboo boards. The natural expansion and contraction brought on by variations in temperature and humidity is reduced by this design. The end product is a sturdy flooring option that works well in a variety of settings, including ones with different climates.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Sustainable Design</span></span></div>
@@ -50,7 +50,7 @@ Bamboo‘s warm tones and distinctive grain patterns add a sense of tranquilly t
 Adaptability to Any Space</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Varuna Waterproof Engineered Strand Woven Bamboo Flooring‘s adaptability is one of its best qualities. This flooring can be put in places where hardwood or bamboo flooring might not be appropriate because of its engineered stability and waterproof qualities.</span><br>
+Varuna Waterproof Engineered [Strand Woven Bamboo Flooring](/products/strand-woven-bamboo-flooring.html)‘s adaptability is one of its best qualities. This flooring can be put in places where hardwood or bamboo flooring might not be appropriate because of its engineered stability and waterproof qualities.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Kitchens and Bathrooms</span></span></div>

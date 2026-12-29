@@ -26,7 +26,7 @@ From Culm to Plank: The Manufacturing Journey</span></span></div>
 Once harvested, bamboo culms (the cylindrical stalks) undergo a series of mechanical and chemical processes to transform into flooring material. The journey begins with cutting the culms into strips and removing the outer green layer and inner nodes. These strips are then steamed or boiled to remove starches and sugars, which helps prevent pest infestations and minimizes shrinkage.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-The next step—carbonization or bleaching—depends on the desired color tone. Carbonized bamboo is heat-treated, giving it a rich, amber hue, while natural bamboo retains its light, blonde appearance. After drying, the strips are laminated or compressed into boards. Two primary types of bamboo flooring emerge from this process:</span><br>
+The next step—carbonization or bleaching—depends on the desired color tone. Carbonized bamboo is heat-treated, giving it a rich, amber hue, while natural bamboo retains its light, blonde appearance. After drying, the strips are laminated or compressed into boards. Two primary types of [bamboo flooring](/products/product-type-BambooFlooring.html) emerge from this process:</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Horizontal and vertical grain bamboo: Created by gluing strips side-by-side with either the flat or narrow edge facing up.</span></span></div>
@@ -41,7 +41,7 @@ The Chemistry of Adhesives: A Balancing Act</span></span></div>
 Adhesives play a pivotal role in bamboo flooring, especially in strand-woven varieties. The most common glue used is a type of urea-formaldehyde or phenol-formaldehyde resin. However, due to growing health and environmental concerns around volatile organic compounds (VOCs), many manufacturers have shifted toward low-emission adhesives.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-Technological advancements now allow for the use of modified resins or even bio-based alternatives that meet stringent indoor air quality standards such as CARB Phase II or E1. These glues maintain strong bonding performance while limiting formaldehyde emissions, ensuring that the final product is both safe and sustainable.</span><br>
+Technological advancements now allow for the use of modified resins or even bio-based alternatives that meet stringent indoor air quality standards such as CARB Phase II or E1. These glues maintain strong bonding performance while limiting [formaldehyde emissions](/news/news-detail-465.html), ensuring that the final product is both safe and sustainable.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Lacquer Layers: The Finishing Touch</span></span></div>

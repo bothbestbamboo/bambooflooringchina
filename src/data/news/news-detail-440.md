@@ -46,7 +46,7 @@ Because MDI contains zero formaldehyde from the start, floors manufactured with 
 Sifting Through Safety Standards and Certifications<br>
 When sourcing materials for a green project, you cannot rely solely on a product brochure that claims a material is non-toxic or eco-friendly. True environmental transparency requires checking third-party laboratory test data and international compliance ratings.<br>
 <br>
-The global benchmark for composite wood and grass emissions is dictated by strict regional regulations. In North America, the primary standards are set by the California Air Resources Board and the federal EPA TSCA Title VI framework. These regulations restrict formaldehyde emissions to exceptionally low limits, typically requiring composite materials to emit less than 0.05 parts per million during airtight chamber testing.<br>
+The global benchmark for composite wood and grass emissions is dictated by strict regional regulations. In North America, the primary standards are set by the California Air Resources Board and the federal EPA TSCA Title VI framework. These regulations restrict [formaldehyde emissions](/news/news-detail-465.html) to exceptionally low limits, typically requiring composite materials to emit less than 0.05 parts per million during airtight chamber testing.<br>
 <br>
 In European and international markets, emissions are classified using alphanumeric ratings:<br>
 <br>

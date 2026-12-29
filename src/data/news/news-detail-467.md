@@ -9,7 +9,7 @@ image: "/img/2026/strand-woven-bamboo-decking-specifications-b2b.jpg"
 summary: "Technical specification overview for commercial strand woven bamboo decking covering thermal modification, mechanical ratings, and emission compliance. Provides verified factory QC parameters, substructure tolerances, and containerization metrics for international B2B importers and contractors."
 ---
 
-Commercial-grade exterior strand woven bamboo decking achieves EN 350 Durability Class 1 biological resistance, a compressed density of 1,150 to 1,200 kg/m³, and a Janka hardness rating exceeding 3,000 lbf when manufactured from 5-to-6-year-old Moso bamboo culms treated via high-temperature steam modification and exterior phenolic resin curing. For international importers, landscape architects, and commercial contractors, sourcing reliable exterior decking requires verifying raw culm maturity, thermal carbonization parameters, hot-press tonnage, and kiln moisture equilibrium rather than relying on surface appearance alone. Substandard boards processed with indoor-grade urea resins or insufficient thermal treatment experience rapid surface checking, fungal decay, and irreversible swelling within the first wet-dry seasonal cycle.
+Commercial-grade exterior [strand woven bamboo decking](/products/decking-profile-d.html) achieves EN 350 Durability Class 1 biological resistance, a compressed density of 1,150 to 1,200 kg/m³, and a Janka hardness rating exceeding 3,000 lbf when manufactured from 5-to-6-year-old Moso bamboo culms treated via high-temperature steam modification and exterior phenolic resin curing. For international importers, landscape architects, and commercial contractors, sourcing reliable exterior decking requires verifying raw culm maturity, thermal carbonization parameters, hot-press tonnage, and kiln moisture equilibrium rather than relying on surface appearance alone. Substandard boards processed with indoor-grade urea resins or insufficient thermal treatment experience rapid surface checking, fungal decay, and irreversible swelling within the first wet-dry seasonal cycle.
 
 ## Raw Material Harvesting and Thermal Modification Engineering
 
@@ -29,7 +29,7 @@ Unlike interior strand woven flooring that often uses melamine-urea-formaldehyde
 
 ## Technical Parameter Benchmarks and Material Comparison
 
-Properly compressed exterior strand woven bamboo decking delivers higher compressive strength and lower thermal expansion than capped wood-plastic composite (WPC) while matching the biological resistance of dense tropical hardwoods such as Ipe. Importers evaluating municipal boardwalks, hotel terraces, and commercial rooftops can benchmark verified laboratory metrics across competing exterior surfacing materials below.
+Properly compressed exterior strand woven [bamboo decking](/products/product-type-BambooDecking.html) delivers higher compressive strength and lower thermal expansion than capped wood-plastic composite (WPC) while matching the biological resistance of dense tropical hardwoods such as Ipe. Importers evaluating municipal boardwalks, hotel terraces, and commercial rooftops can benchmark verified laboratory metrics across competing exterior surfacing materials below.
 
 | Technical Specification | Strand Woven Bamboo Decking | Ipe Tropical Hardwood | Capped WPC Composite |
 | :--- | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ With a densified specific gravity above 1.15, strand woven bamboo resists point-
 
 ### Formaldehyde and VOC Compliance
 
-Although exterior decking is installed outdoors, international importers in North America, the European Union, and Australasia require strict chemical safety documentation for warehouse handling and municipal green-building tenders. High-grade PF resins cure under intense heat and pressure into stable methylene bridges, yielding chamber test emissions below 0.05 ppm under CARB Phase 2 and EPA TSCA Title VI standards, as well as ≤ 0.05 mg/m³ under EN 717-1 E0 classifications. Reputable factories provide third-party SGS or TUV chamber test reports tied to specific resin batch numbers rather than generic legacy certificates.
+Although exterior decking is installed outdoors, international importers in North America, the European Union, and Australasia require strict chemical safety documentation for warehouse handling and municipal green-building tenders. High-grade PF resins cure under intense heat and pressure into stable methylene bridges, yielding chamber test emissions below 0.05 ppm under [CARB Phase 2](/news/news-detail-465.html) and EPA TSCA Title VI standards, as well as ≤ 0.05 mg/m³ under EN 717-1 E0 classifications. Reputable factories provide third-party SGS or TUV chamber test reports tied to specific resin batch numbers rather than generic legacy certificates.
 
 ## Hot-Press Curing and Precision CNC Milling Tolerances
 

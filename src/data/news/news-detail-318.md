@@ -11,7 +11,7 @@ summary: "Bamboo beams are becoming a very popular, eco-friendly, and fashionabl
 <p><span style="font-family: Verdana;"><span style="font-size: 11pt;">Bamboo beams are becoming a very popular, eco-friendly, and fashionable material for building beautiful exteriors or interiors. Bamboo beams provide a special blend of organic beauty, toughness, and environmental friendliness, whether you‘re creating a decorative wall lattice for your garden or giving a rustic feel to the interior of your house.</span><br>
 <br>
 <span style="font-size: 11pt;">
-In this article, we‘ll explore why bamboo beams make great wall lattices and how their appeal and functionality may change your environments.</span><br>
+In this article, we‘ll explore why [bamboo beams](/products/panels-beam.html) make great wall lattices and how their appeal and functionality may change your environments.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Why Use Bamboo Beams?</span></span>

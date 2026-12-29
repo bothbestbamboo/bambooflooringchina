@@ -22,7 +22,7 @@ Why Bamboo Suits Hand Scraping So Well</span></div>
 <div><span style="font-family: Verdana;"><br>
 Bamboo is a hard, dense material. When processed correctly, it rivals or exceeds many hardwoods in strength. The natural grain of bamboo responds beautifully to scraping, creating a balanced pattern that feels authentic rather than overly dramatic. Because bamboo regenerates rapidly—reaching full maturity in four to six years—it offers a sustainable alternative to slow?growth hardwood species traditionally used for hand scraped flooring.<br>
 <br>
-Modern bamboo flooring undergoes extensive treatment before manufacturing. This includes removing sugars and fats from the raw bamboo, which helps prevent issues such as mold, insects, or inconsistent moisture absorption. The result is a product with improved stability and predictable performance over time. When pressed, bonded, and milled using current techniques, bamboo forms a hard, dimensionally stable plank that responds very well to surface texturing.<br>
+Modern [bamboo flooring](/products/product-type-BambooFlooring.html) undergoes extensive treatment before manufacturing. This includes removing sugars and fats from the raw bamboo, which helps prevent issues such as mold, insects, or inconsistent moisture absorption. The result is a product with improved stability and predictable performance over time. When pressed, bonded, and milled using current techniques, bamboo forms a hard, dimensionally stable plank that responds very well to surface texturing.<br>
 <br>
 Engineered bamboo planks take this a step further. Built with a cross?layered core, these boards minimize expansion and contraction when exposed to seasonal temperature and humidity changes. This structure supports a hand scraped wear layer that retains its look even in challenging climates or installations over concrete.<br>
 <br>
@@ -35,7 +35,7 @@ Engineered bamboo stands out in:<br>
 Dimensional stability across seasons<br>
 Resistance to dents and surface wear<br>
 Strength under heavy foot traffic<br>
-Compatibility with underfloor heating<br>
+Compatibility with [underfloor heating](/news/news-detail-487.html)<br>
 Performance in multi?level homes and condos</span></div>
 <div><span style="font-family: Verdana;"><br>
 Because bamboo fibers are long and tightly bound during manufacturing, the surface has excellent resistance to impact. The hand scraped texture adds an extra layer of forgiveness, making everyday contact far less noticeable than on smooth, glossy floors.<br>
@@ -44,7 +44,7 @@ Ideal for Commercial Use</span></div>
 <div><span style="font-family: Verdana;"><br>
 Commercial spaces demand flooring that combines style and function. Restaurants, boutique shops, office lobbies, and hospitality environments frequently look for materials that help define their aesthetic while holding up to steady use.<br>
 <br>
-Hand scraped bamboo flooring fits well in these areas because of its:<br>
+[Hand scraped bamboo flooring](/products/strand-hand-scraped-caramel.html) fits well in these areas because of its:<br>
 <br>
 Ability to withstand constant foot traffic<br>
 Warm, natural look that suits many design themes<br>

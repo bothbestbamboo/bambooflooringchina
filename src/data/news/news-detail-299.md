@@ -15,7 +15,7 @@ Why Opt for Woven Bamboo with Serrated Strands?</span></span>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span>
 <span style="font-size: 11pt;">
-Let‘s first examine what makes serrated strand woven bamboo so unique before delving into the appeal of black bamboo flooring.</span><br>
+Let‘s first examine what makes serrated strand woven bamboo so unique before delving into the appeal of black [bamboo flooring](/products/product-type-BambooFlooring.html).</span><br>
 <br>
 <span style="font-size: 11pt;">
 Unmatched Sturdiness</span></span></div>

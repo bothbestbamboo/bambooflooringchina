@@ -9,13 +9,13 @@ image: "/img/2026/power-dekor-strand-woven-bamboo-flooring-export.jpg"
 summary: "Power Dekor flooring spans solid strand woven boards, multi-layer engineered bamboo, and wide-format panels with 1,000–1,200 kg/m³ density, 3,000–4,000 lbf Janka, and 8–10% packing moisture. Export lines ship to CARB Phase 2, EPA TSCA Title VI, and EN 717-1 E0 limits with 25–35 day production windows."
 ---
 
-Power Dekor Flooring covers three commercial product families for export buyers: solid strand woven bamboo flooring, multi-layer engineered bamboo flooring and panels, and matched moldings. Verified plant figures for these lines sit at 1,000–1,200 kg/m³ density on solid strand woven boards, surface Janka readings of 3,000–4,000 lbf, kiln-balanced moisture content of 8–10% at packing, and formaldehyde results inside CARB Phase 2, EPA TSCA Title VI, and EN 717-1 E0 limits.
+Power Dekor Flooring covers three commercial product families for export buyers: solid [strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html), multi-layer engineered bamboo flooring and panels, and matched moldings. Verified plant figures for these lines sit at 1,000–1,200 kg/m³ density on solid strand woven boards, surface Janka readings of 3,000–4,000 lbf, kiln-balanced moisture content of 8–10% at packing, and formaldehyde results inside CARB Phase 2, EPA TSCA Title VI, and EN 717-1 E0 limits.
 
 The brand's production sits in the Anhui–Zhejiang bamboo belt, drawing 5-to-6-year Moso culms and running them through steam carbonization, resin impregnation, high-tonnage hot pressing, and tongue-and-groove milling. Output is sold mainly into North American distribution, EU retail programs, Middle East project supply, and Australian commercial flooring. This overview sets out the actual specification envelope of each line so importers can compare quotations on numbers rather than brochure language.
 
 ## Power Dekor Flooring Product Lines
 
-Power Dekor runs three product families rather than one SKU range, and each carries a separate specification envelope, tooling set, and export packaging format.
+Power Dekor runs three product families rather than one SKU range, and each carries a separate specification envelope, tooling set, and [export packaging](/news/news-detail-488.html) format.
 
 ### Solid strand woven flooring
 
@@ -23,7 +23,7 @@ Solid strand woven boards are the flagship line. Moso strips are crushed into fi
 
 ### Multi-layer engineered bamboo
 
-The engineered range bonds a strand woven or sliced bamboo face to a cross-ply eucalyptus or bamboo plywood core. Cross-ply layup cancels most of the seasonal movement of the face layer, which makes these boards the practical choice over concrete slabs, underfloor heating, and in rooms where relative humidity swings between 35% and 70%. Thickness bands are 10–15 mm, and the format suits floating click installation as well as full-trowel adhesive fixing.
+The engineered range bonds a strand woven or sliced bamboo face to a cross-ply eucalyptus or [bamboo plywood](/products/bamboo-plywood.html) core. Cross-ply layup cancels most of the seasonal movement of the face layer, which makes these boards the practical choice over concrete slabs, underfloor heating, and in rooms where relative humidity swings between 35% and 70%. Thickness bands are 10–15 mm, and the format suits floating click installation as well as full-trowel adhesive fixing.
 
 ### Engineered bamboo panels
 

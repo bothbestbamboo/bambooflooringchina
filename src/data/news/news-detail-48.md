@@ -9,7 +9,7 @@ summary: "Bamboo flooring can have longer lifetime depends on 2 basic issues - g
 ---
 
 <p><p><span style="font-family: Verdana;">
-In this era of green building, bamboo flooring is a favorite among many homeowners. A versatile, durable, affordable and sustainable form of hardwood flooring, bamboo is the floor of choice for those building or renovating houses with an eco-friendly edge. <a href="https://www.bambooflooringchina.com">Bamboo floors</a> can be adapted to any style of decoration, offering a stunning look to any room. The material itself can be kept natural or dyed into various colors, whether finished or unfinished. Bamboo can also be found at reasonable prices, making it an ideal option when redecorating on a budget.
+In this era of green building, [bamboo flooring](/products/product-type-BambooFlooring.html) is a favorite among many homeowners. A versatile, durable, affordable and sustainable form of hardwood flooring, bamboo is the floor of choice for those building or renovating houses with an eco-friendly edge. <a href="https://www.bambooflooringchina.com">Bamboo floors</a> can be adapted to any style of decoration, offering a stunning look to any room. The material itself can be kept natural or dyed into various colors, whether finished or unfinished. Bamboo can also be found at reasonable prices, making it an ideal option when redecorating on a budget.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -21,7 +21,7 @@ Bamboo has a great appearance with characteristics such as knuckles and growth r
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana;">
-If bamboo flooring installation is to be done on a cement floor, using glue is the way to go. The homeowner can work in small sections, connecting bamboo boards as he/she goes. A mallet can be used to ensure they fit tightly. Otherwise, the flooring can be held down using nails or the homeowner can create a floating floor by snapping together the strips on top of a foam layer. A horizontal cut is recommended since it offers a wider strip and also shows more bamboo markings.
+If bamboo flooring installation is to be done on a cement floor, using glue is the way to go. The homeowner can work in small sections, connecting [bamboo boards](/products/product-type-BambooPanels.html) as he/she goes. A mallet can be used to ensure they fit tightly. Otherwise, the flooring can be held down using nails or the homeowner can create a floating floor by snapping together the strips on top of a foam layer. A horizontal cut is recommended since it offers a wider strip and also shows more bamboo markings.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

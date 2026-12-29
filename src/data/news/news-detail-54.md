@@ -9,7 +9,7 @@ summary: "If you are interested in engineered flooring, engineered bamboo floori
 ---
 
 <p><p><span style="font-family: Verdana;">
-By any chance, if you are thinking to change your home flooring but you are not satisfied with the traditional flooring options then suppose this is a hint to incline your thoughts towards <a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">eco friendly bamboo flooring</a>. Without going in to the introductory facts, let us be clear that engineered bamboo flooring is the best flooring option today. In any way if you happen to have came across engineered hardwood flooring then be assured that engineered bamboo flooring is same but the only difference is material.
+By any chance, if you are thinking to change your home flooring but you are not satisfied with the traditional flooring options then suppose this is a hint to incline your thoughts towards <a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">eco friendly bamboo flooring</a>. Without going in to the introductory facts, let us be clear that [engineered bamboo flooring](/products/engineered-strand-natural.html) is the best flooring option today. In any way if you happen to have came across engineered hardwood flooring then be assured that engineered bamboo flooring is same but the only difference is material.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -17,7 +17,7 @@ By any chance, if you are thinking to change your home flooring but you are not 
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Engineered bamboo planks are developed from solid bamboo after multiple cross-branded bamboos stem are glued together. These planks are durable, moisture resistant and stronger that traditional hardwood flooring like red oak or maple wood. However, for further durability and health concerns it is recommended that this flooring be laid on ply subfloor. Remember the more ply you use the more stable and moisture resistant floor you get preventing its expansion, contraction, warping, cupping and fading. It does not matter whether you are laying bamboo floor or concrete floor or in basement, due to natural properties of bamboo to expand less it will stay as it is for years.
+Engineered bamboo planks are developed from solid bamboo after multiple cross-branded bamboos stem are glued together. These planks are durable, moisture resistant and stronger that traditional hardwood flooring like red oak or maple wood. However, for further durability and health concerns it is recommended that this flooring be laid on ply subfloor. Remember the more ply you use the more stable and moisture resistant floor you get preventing its expansion, contraction, warping, [cupping](/news/news-detail-482.html) and fading. It does not matter whether you are laying bamboo floor or concrete floor or in basement, due to natural properties of bamboo to expand less it will stay as it is for years.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

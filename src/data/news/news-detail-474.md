@@ -13,7 +13,7 @@ Herringbone SPC flooring exported from China combines a limestone-polymer rigid 
 
 ## What Defines Commercial Herringbone SPC Flooring in China
 
-Commercial herringbone SPC flooring from China is defined by a high-filler calcium carbonate core, a minimum 5.0 mm rigid board thickness, a 0.5 mm to 0.7 mm commercial wear layer, and dedicated left-hand and right-hand click profiles. Standard straight-lay SPC often ships at 4.0 mm total thickness, which performs adequately across long linear joints. Short-format herringbone planks concentrate foot traffic and thermal expansion forces across hundreds of short end-joints per square meter, making thinner 4.0 mm profiles prone to joint peaking and click fracture under rolling loads.
+Commercial herringbone SPC flooring from China is defined by a high-filler calcium carbonate core, a minimum 5.0 mm rigid board thickness, a 0.5 mm to 0.7 mm commercial wear layer, and dedicated left-hand and right-hand click profiles. Standard straight-lay SPC often ships at 4.0 mm total thickness, which performs adequately across long linear joints. Short-format herringbone planks concentrate foot traffic and thermal expansion forces across hundreds of short end-joints per square meter, making thinner 4.0 mm profiles prone to joint [peaking](/news/news-detail-482.html) and click fracture under rolling loads.
 
 ### Core Formulation and Extrusion Specs
 

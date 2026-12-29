@@ -9,7 +9,7 @@ summary: "Bamboo flooring is regarded as the best flooring choice for its durabi
 ---
 
 <p><p><span style="font-family: Verdana;">
-In past few years, bamboo flooring has received a tremendous applause that lead to increased sales of this flooring choice. With changing choices and increasing preference bamboo flooring is made available in different colors and in different varieties making it one of the prime choices when flooring options are concerned. One other reason that might have increased consumers leaning towards <a href="https://www.bambooflooringchina.com">bamboo flooring</a> is its harvesting in natural and in environmental responsible manner. Not only people cautious to preserve their environment prefer bamboo hardwood for their flooring but also people who want to bring aesthetic appeal and luxury to their homes.
+In past few years, [bamboo flooring](/products/product-type-BambooFlooring.html) has received a tremendous applause that lead to increased sales of this flooring choice. With changing choices and increasing preference bamboo flooring is made available in different colors and in different varieties making it one of the prime choices when flooring options are concerned. One other reason that might have increased consumers leaning towards <a href="https://www.bambooflooringchina.com">bamboo flooring</a> is its harvesting in natural and in environmental responsible manner. Not only people cautious to preserve their environment prefer bamboo hardwood for their flooring but also people who want to bring aesthetic appeal and luxury to their homes.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -29,7 +29,7 @@ The best thing is bamboo being type of grass can be harvested in environment fri
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-As of now, two varieties that are in most demand are engineered planks and solid bamboo planks used commonly for flooring. Usually engineered planks are installed using floating floor method wherein the bamboo floor planks are attached together on the thin foal rubber, which is typically used as underlayment for flooring. Due to this kind of installation in no way bamboo floor from engineered planks is attached to the subfloor speeding up the installation process in cost effective manner.
+As of now, two varieties that are in most demand are engineered planks and [solid bamboo planks](/products/solid-bamboo-flooring.html) used commonly for flooring. Usually engineered planks are installed using floating floor method wherein the bamboo floor planks are attached together on the thin foal rubber, which is typically used as underlayment for flooring. Due to this kind of installation in no way bamboo floor from engineered planks is attached to the subfloor speeding up the installation process in cost effective manner.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

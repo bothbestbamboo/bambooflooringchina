@@ -62,7 +62,7 @@ Acclimation: Give the hickory flooring at least five to seven days to adjust to 
 Make sure the subfloor is dry, clean, and level before proceeding. The nail-down method requires a wooden subfloor.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The moisture barrier To safeguard the flooring from possible moisture problems, use a moisture-resistant underlayment or vapour barrier.</span></span></div>
+The moisture barrier To safeguard the flooring from possible moisture problems, use a moisture-resistant [underlayment](/news/news-detail-472.html) or vapour barrier.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Expansion Gaps: To enable the wood to naturally expand and contract in response to variations in humidity, leave a tiny expansion gap around the room‘s perimeter.</span></span></div>

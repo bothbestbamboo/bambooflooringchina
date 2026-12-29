@@ -25,7 +25,7 @@ Being environmentally responsible more and more homeowners are inclined towards 
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-First thing to consider before buying bamboo flooring is color. You have to be specific and should possess clear and concise idea of what type of color you need in bamboo that sill justify and suit the existing interior theme of your home. Usually there are two major options in bamboo flooring when it comes to color, natural and carbonized. If you prefer natural color then it will be little pale having natural bamboo color but if you want darker shade of color then you should settle for carbonized bamboo boards.
+First thing to consider before buying [bamboo flooring](/products/product-type-BambooFlooring.html) is color. You have to be specific and should possess clear and concise idea of what type of color you need in bamboo that sill justify and suit the existing interior theme of your home. Usually there are two major options in bamboo flooring when it comes to color, natural and carbonized. If you prefer natural color then it will be little pale having natural bamboo color but if you want darker shade of color then you should settle for carbonized bamboo boards.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
@@ -37,7 +37,7 @@ Second thing is style, although there are different patterns and styles in bambo
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
-Recently a new pattern called engineered flooring has become increasingly popular in bamboo floors. When you have rooms with sufficient amount of moisture, then using engineered bamboo floors is the best option. Due to unmatched water resistant this type of flooring will prevent cupping, wrapping and warping of floor compared to its other counterparts.
+Recently a new pattern called engineered flooring has become increasingly popular in bamboo floors. When you have rooms with sufficient amount of moisture, then using engineered bamboo floors is the best option. Due to unmatched water resistant this type of flooring will prevent [cupping](/news/news-detail-482.html), wrapping and warping of floor compared to its other counterparts.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

@@ -260,11 +260,11 @@ I am closest to is Tampa, Florida.
 We are currently working on Palmyra Palm Glamping (tents) hotel project.
 I would like to have your recommendations concerning the better reference of bamboo to use for our project.
 OUTDOOR
-Bamboo decking profile B: you specify caramel color but the photo is very dark. Is it indeed possible to have it in caramel (like photo profile C)?
+[Bamboo decking](/products/product-type-BambooDecking.html) profile B: you specify caramel color but the photo is very dark. Is it indeed possible to have it in caramel (like photo profile C)?
 INDOOR
 Bamboo will also be installed into the bathroom area, where we will have wash basins and bathtub (shower will be outside).
 We will therefore have to be careful concerning humidity, and choose the more stable reference of bamboo.
-Would you recommend </span><span style="font-size: 12pt;">strand woven bamboo flooring or solid bamboo flooring</span><span style="font-size: 12pt;">?
+Would you recommend </span><span style="font-size: 12pt;">[strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) or solid bamboo flooring</span><span style="font-size: 12pt;">?
 Which type seems to be better adapted in our context?
 Or do you suggest an other reference in regards of hardness and stability (engineered Strand Bamboo flooring)?
 Should it be possible for you to send to me and my clients following samples:

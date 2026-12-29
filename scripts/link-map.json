@@ -1,0 +1,524 @@
+[
+  {
+    "url": "/products/strand-woven-bamboo-flooring.html",
+    "label": "Strand Woven Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 100,
+    "keywords": [
+      "strand woven bamboo flooring",
+      "strand-woven bamboo flooring",
+      "strand bamboo flooring",
+      "fossilized bamboo flooring"
+    ]
+  },
+  {
+    "url": "/products/click-strand-woven-bamboo-flooring.html",
+    "label": "Click Lock Strand Woven Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 99,
+    "keywords": [
+      "click strand woven bamboo flooring",
+      "click strand bamboo flooring",
+      "click-lock bamboo flooring",
+      "click lock bamboo flooring",
+      "floating bamboo flooring",
+      "floating bamboo floor"
+    ]
+  },
+  {
+    "url": "/products/solid-bamboo-flooring.html",
+    "label": "Solid Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 97,
+    "keywords": [
+      "solid bamboo flooring",
+      "solid bamboo planks",
+      "classic 3-ply bamboo"
+    ]
+  },
+  {
+    "url": "/products/engineered-strand-natural.html",
+    "label": "Engineered Strand Woven Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 97,
+    "keywords": [
+      "engineered bamboo flooring",
+      "multi-ply engineered bamboo",
+      "engineered strand woven bamboo"
+    ]
+  },
+  {
+    "url": "/products/wide-plank-bamboo-flooring.html",
+    "label": "Wide Plank Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "wide plank bamboo flooring",
+      "wide-plank bamboo flooring",
+      "wide bamboo planks"
+    ]
+  },
+  {
+    "url": "/products/strand-hand-scraped-caramel.html",
+    "label": "Hand-Scraped Strand Woven Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "hand-scraped bamboo flooring",
+      "hand scraped bamboo flooring",
+      "distressed bamboo flooring"
+    ]
+  },
+  {
+    "url": "/products/strand-woven-tiger.html",
+    "label": "Tiger Strand Woven Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 95,
+    "keywords": [
+      "tiger bamboo flooring",
+      "tiger strand woven bamboo"
+    ]
+  },
+  {
+    "url": "/products/vertical-natural-bamboo-flooring.html",
+    "label": "Vertical Natural Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 94,
+    "keywords": [
+      "vertical bamboo flooring",
+      "edge grain bamboo flooring",
+      "side-pressed bamboo flooring"
+    ]
+  },
+  {
+    "url": "/products/horizontal-natural-bamboo-flooring.html",
+    "label": "Horizontal Natural Bamboo Flooring",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 94,
+    "keywords": [
+      "horizontal bamboo flooring",
+      "flat-pressed bamboo flooring"
+    ]
+  },
+  {
+    "url": "/products/bamboo-stairs.html",
+    "label": "Bamboo Stair Treads, Risers & Steps",
+    "category": "Bamboo Flooring",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "bamboo stair treads",
+      "bamboo stairs",
+      "bamboo stair steps"
+    ]
+  },
+  {
+    "url": "/products/decking-profile-d.html",
+    "label": "Thermo-Treated Outdoor Bamboo Decking (Profile D)",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 100,
+    "keywords": [
+      "strand woven bamboo decking",
+      "strand-woven bamboo decking",
+      "thermo-treated bamboo decking",
+      "thermo-treated strand woven bamboo",
+      "thermo bamboo decking"
+    ]
+  },
+  {
+    "url": "/products/bamboo-decking-deep-groove-carbonized.html",
+    "label": "Deep Groove Anti-Slip Bamboo Decking",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 97,
+    "keywords": [
+      "grooved bamboo decking",
+      "deep groove bamboo decking",
+      "anti-slip bamboo decking",
+      "grooved bamboo deck boards"
+    ]
+  },
+  {
+    "url": "/products/bamboo-decking-25mm-30mm-40mm-carbonized.html",
+    "label": "Heavy-Duty 25mm / 30mm / 40mm Bamboo Decking",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "commercial bamboo decking",
+      "heavy-duty bamboo decking",
+      "30mm bamboo decking"
+    ]
+  },
+  {
+    "url": "/products/decking-tile.html",
+    "label": "Interlocking Strand Woven Bamboo Deck Tiles",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "bamboo deck tiles",
+      "bamboo decking tiles",
+      "interlocking bamboo tiles"
+    ]
+  },
+  {
+    "url": "/products/outdoor-bamboo-wall-cladding-panel.html",
+    "label": "Outdoor Bamboo Wall Cladding Panels",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 97,
+    "keywords": [
+      "outdoor bamboo wall cladding",
+      "bamboo wall cladding",
+      "exterior bamboo cladding",
+      "bamboo facade cladding"
+    ]
+  },
+  {
+    "url": "/products/decking-joist.html",
+    "label": "Bamboo Decking Subframe Joists",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 95,
+    "keywords": [
+      "bamboo decking joist",
+      "bamboo joists",
+      "decking joists"
+    ]
+  },
+  {
+    "url": "/products/decking-clip-screw.html",
+    "label": "Bamboo Decking Hidden Clips & Stainless Screws",
+    "category": "Bamboo Decking",
+    "tier": 1,
+    "priority": 95,
+    "keywords": [
+      "hidden fasteners",
+      "hidden clips",
+      "decking clips",
+      "stainless clips"
+    ]
+  },
+  {
+    "url": "/products/bamboo-plywood.html",
+    "label": "Architectural Bamboo Plywood Sheets",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 99,
+    "keywords": [
+      "bamboo plywood sheets",
+      "bamboo plywood",
+      "bamboo furniture boards"
+    ]
+  },
+  {
+    "url": "/products/bamboo-veneer.html",
+    "label": "Natural & Carbonized Bamboo Veneer Sheets",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 99,
+    "keywords": [
+      "bamboo veneer sheets",
+      "bamboo veneer",
+      "sliced bamboo veneer"
+    ]
+  },
+  {
+    "url": "/products/bamboo-plywood-20mm-vertical-natural.html",
+    "label": "20mm Vertical Natural Bamboo Plywood",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 95,
+    "keywords": [
+      "20mm bamboo plywood",
+      "vertical bamboo plywood",
+      "bamboo cabinetry",
+      "bamboo countertop"
+    ]
+  },
+  {
+    "url": "/products/bamboo-ply-5mm-horizontal-natural.html",
+    "label": "5mm Thin Bamboo Plywood Sheet",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 94,
+    "keywords": [
+      "5mm bamboo plywood",
+      "thin bamboo plywood",
+      "bamboo ply"
+    ]
+  },
+  {
+    "url": "/products/panels-beam.html",
+    "label": "Structural Strand Woven Bamboo Beams",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "structural bamboo beams",
+      "bamboo beams",
+      "bamboo beam"
+    ]
+  },
+  {
+    "url": "/products/panels-lumber.html",
+    "label": "Multi-Layer Vertical Bamboo Lumber",
+    "category": "Bamboo Panels",
+    "tier": 1,
+    "priority": 95,
+    "keywords": [
+      "bamboo lumber",
+      "bamboo timber",
+      "solid bamboo tabletops"
+    ]
+  },
+  {
+    "url": "/products/bamboo-flooring-moulding-t-molding-quarter-round.html",
+    "label": "Bamboo T-Molding & Quarter Round Transitions",
+    "category": "Bamboo Collection",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "T-molding",
+      "quarter round",
+      "transition strips"
+    ]
+  },
+  {
+    "url": "/products/bamboo-flooring-molding-overlap-reducer-threshold.html",
+    "label": "Bamboo Overlap Reducer & Threshold Molding",
+    "category": "Bamboo Collection",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "overlap reducer",
+      "bamboo reducer",
+      "end caps",
+      "threshold molding"
+    ]
+  },
+  {
+    "url": "/products/bamboo-flooring-molding-wall-base-skirting-board.html",
+    "label": "Bamboo Wall Base, Skirting Board & Baseboard",
+    "category": "Bamboo Collection",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "skirting boards",
+      "skirting board",
+      "bamboo baseboard",
+      "wall base"
+    ]
+  },
+  {
+    "url": "/products/bamboo-flooring-moulding-overlap-stair-nosing.html",
+    "label": "Bamboo Overlap Stair Nosing & Stair Nose",
+    "category": "Bamboo Collection",
+    "tier": 1,
+    "priority": 96,
+    "keywords": [
+      "stair nosing",
+      "stair nose",
+      "bamboo stair nosing"
+    ]
+  },
+  {
+    "url": "/products/mat-11n.html",
+    "label": "Natural 11mm Lamella Bamboo Mat & Rug",
+    "category": "Bamboo Mats",
+    "tier": 1,
+    "priority": 94,
+    "keywords": [
+      "bamboo mat",
+      "bamboo mats",
+      "bamboo rug",
+      "bamboo matting"
+    ]
+  },
+  {
+    "url": "/products/product-type-BambooFlooring.html",
+    "label": "Wholesale Bamboo Flooring Collection",
+    "category": "Bamboo Flooring",
+    "tier": 2,
+    "priority": 82,
+    "keywords": [
+      "bamboo flooring",
+      "bamboo floors",
+      "bamboo floor"
+    ]
+  },
+  {
+    "url": "/products/product-type-BambooDecking.html",
+    "label": "Outdoor Bamboo Decking Collection",
+    "category": "Bamboo Decking",
+    "tier": 2,
+    "priority": 82,
+    "keywords": [
+      "outdoor bamboo decking",
+      "bamboo decking",
+      "outdoor bamboo"
+    ]
+  },
+  {
+    "url": "/products/product-type-BambooPanels.html",
+    "label": "Bamboo Panels, Plywood & Veneer Collection",
+    "category": "Bamboo Panels",
+    "tier": 2,
+    "priority": 82,
+    "keywords": [
+      "bamboo panels",
+      "bamboo panel",
+      "bamboo boards",
+      "bamboo board"
+    ]
+  },
+  {
+    "url": "/products/product-type-BambooCollection.html",
+    "label": "Bamboo Moldings, Trims & Accessories",
+    "category": "Bamboo Collection",
+    "tier": 2,
+    "priority": 80,
+    "keywords": [
+      "bamboo molding",
+      "bamboo moulding",
+      "flooring accessories",
+      "bamboo trim"
+    ]
+  },
+  {
+    "url": "/products/product-type-BambooMats.html",
+    "label": "Bamboo Mats & Natural Rugs Collection",
+    "category": "Bamboo Mats",
+    "tier": 2,
+    "priority": 78,
+    "keywords": [
+      "woven bamboo mats",
+      "bamboo rugs"
+    ]
+  },
+  {
+    "url": "/news/news-detail-488.html",
+    "label": "Export Packaging & Moisture Control for Bamboo Flooring Shipping",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 62,
+    "keywords": [
+      "container rain",
+      "export packaging",
+      "ISPM 15"
+    ]
+  },
+  {
+    "url": "/news/news-detail-487.html",
+    "label": "Hydronic Underfloor Heating Flooring: Thermal Resistance & Specs",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 62,
+    "keywords": [
+      "underfloor heating",
+      "radiant heating"
+    ]
+  },
+  {
+    "url": "/news/news-detail-485.html",
+    "label": "Bamboo Flooring Transition Strips: T-Molding, Reducers & End Caps",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "flooring transitions",
+      "expansion transitions"
+    ]
+  },
+  {
+    "url": "/news/news-detail-484.html",
+    "label": "Bamboo Decking Bushfire & Termite Standards in Australia (AS 3959)",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "AS 3959",
+      "bushfire ratings",
+      "termite resistance"
+    ]
+  },
+  {
+    "url": "/news/news-detail-482.html",
+    "label": "Floating Floor Peaking, Cupping & Gapping: Technical Fixes",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "cupping",
+      "edge swelling",
+      "peaking"
+    ]
+  },
+  {
+    "url": "/news/news-detail-476.html",
+    "label": "Floating Bamboo Floor Expansion Gap Rules for Humid Climates",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "expansion gap",
+      "expansion gaps"
+    ]
+  },
+  {
+    "url": "/news/news-detail-475.html",
+    "label": "CE and E1 Certification for Importing Bamboo Flooring to Europe",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "EN 14342",
+      "CE certification",
+      "EN 717-1"
+    ]
+  },
+  {
+    "url": "/news/news-detail-472.html",
+    "label": "Flooring Underlayment Comparison: IXPE vs EVA vs Cork Pads",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "underlayment",
+      "acoustic pads"
+    ]
+  },
+  {
+    "url": "/news/news-detail-467.html",
+    "label": "Strand Woven Bamboo Decking Specifications: Class 1 Durability",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "Class 1 durability",
+      "EN 350"
+    ]
+  },
+  {
+    "url": "/news/news-detail-465.html",
+    "label": "Bamboo Plywood Sourcing: CARB Phase 2 Specs, MOQ & Inspection",
+    "category": "Guide",
+    "tier": 3,
+    "priority": 60,
+    "keywords": [
+      "CARB Phase 2",
+      "formaldehyde emissions"
+    ]
+  }
+]

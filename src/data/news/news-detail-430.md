@@ -43,7 +43,7 @@ Once you have established a solid strand-woven core, the focus shifts entirely t
 <span style="font-size: 10.5pt;">
 The Traditional Polyurethane Finish</span><br>
 <span style="font-size: 10.5pt;">
-For many years, polyurethane was the standard for all hardwood and bamboo floors. It is a plastic-like liquid that cures into a solid, transparent film. Polyurethane is flexible and provides a beautiful, warm glow that enhances the natural grain. However, traditional polyurethane is relatively soft. If you install a bamboo floor with a basic polyurethane finish, a medium-to-large dog will begin leaving visible micro-scratches within a few months. These scratches typically look like cloudy, white lines where the clear coat has been disturbed. While you can screen and recoat a polyurethane floor, dog owners usually find themselves trapped in a frustrating cycle of constant maintenance and refinishing.</span><br>
+For many years, polyurethane was the standard for all hardwood and [bamboo floors](/products/product-type-BambooFlooring.html). It is a plastic-like liquid that cures into a solid, transparent film. Polyurethane is flexible and provides a beautiful, warm glow that enhances the natural grain. However, traditional polyurethane is relatively soft. If you install a bamboo floor with a basic polyurethane finish, a medium-to-large dog will begin leaving visible micro-scratches within a few months. These scratches typically look like cloudy, white lines where the clear coat has been disturbed. While you can screen and recoat a polyurethane floor, dog owners usually find themselves trapped in a frustrating cycle of constant maintenance and refinishing.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 The Aluminum Oxide Upgrade</span><br>

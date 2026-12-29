@@ -9,19 +9,19 @@ image: "/img/2026/carb-phase-2-bamboo-furniture-boards.jpg"
 summary: "CARB Phase 2 bamboo furniture boards limit formaldehyde off-gassing to 0.05 ppm under ASTM E1333 testing, matching EPA TSCA Title VI rules through low-emission resins and audited mill controls."
 ---
 
-CARB Phase 2 compliant bamboo furniture boards must emit no more than 0.05 parts per million (ppm) of formaldehyde when evaluated under ASTM E1333 large-chamber testing. This threshold aligns directly with federal EPA TSCA Title VI regulations and represents the baseline requirement for engineered bamboo panels entering North American residential, hospitality, and commercial furniture supply chains.
+CARB Phase 2 compliant [bamboo furniture boards](/products/bamboo-plywood.html) must emit no more than 0.05 parts per million (ppm) of formaldehyde when evaluated under ASTM E1333 large-chamber testing. This threshold aligns directly with federal EPA TSCA Title VI regulations and represents the baseline requirement for engineered bamboo panels entering North American residential, hospitality, and commercial furniture supply chains.
 
 Raw bamboo culms contain almost no free formaldehyde. Off-gassing in finished cabinetry, shelving, and tabletops comes from the synthetic adhesives used to bond bamboo strips or crushed fibers together under heat and pressure. Furniture manufacturers and importers who understand resin chemistry, press curing parameters, and third-party certification protocols can eliminate regulatory hold-ups at port while delivering low-VOC furniture that meets strict indoor air quality specifications.
 
 ## Why Formaldehyde Off-Gassing Occurs in Engineered Bamboo
 
-Measurable formaldehyde emissions in bamboo furniture boards originate from unreacted free formaldehyde trapped inside cured adhesive glue lines and from slow chemical breakdown of unstable resin bonds over time. Natural Moso bamboo (*Phyllostachys edulis*) holds only trace biogenic formaldehyde between 0.005 and 0.015 ppm, meaning the adhesive formulation and hot-press cycle govern nearly all off-gassing behavior.
+Measurable [formaldehyde emissions](/news/news-detail-465.html) in bamboo furniture boards originate from unreacted free formaldehyde trapped inside cured adhesive glue lines and from slow chemical breakdown of unstable resin bonds over time. Natural Moso bamboo (*Phyllostachys edulis*) holds only trace biogenic formaldehyde between 0.005 and 0.015 ppm, meaning the adhesive formulation and hot-press cycle govern nearly all off-gassing behavior.
 
 ### Resin Chemistry and Hydrolysis
 
 Traditional urea-formaldehyde (UF) resins remain inexpensive and cure rapidly, yet their chemical cross-links are vulnerable to moisture. When ambient humidity rises above 55 percent or indoor temperatures climb, water vapor reacts with weakly bonded methylol groups inside standard UF glue lines. This reaction, known as hydrolysis, releases formaldehyde gas steadily into surrounding room air for months or even years after assembly.
 
-High-grade bamboo board mills prevent chronic hydrolysis by replacing standard UF binders with melamine-fortified urea-formaldehyde (MUF), phenol-formaldehyde (PF), or no-added-formaldehyde (NAF) adhesives such as polymeric diphenylmethane diisocyanate (pMDI) and modified soy proteins. These denser polymer networks resist moisture attack and lock residual volatiles inside the cured bond line.
+High-grade [bamboo board](/products/product-type-BambooPanels.html) mills prevent chronic hydrolysis by replacing standard UF binders with melamine-fortified urea-formaldehyde (MUF), phenol-formaldehyde (PF), or no-added-formaldehyde (NAF) adhesives such as polymeric diphenylmethane diisocyanate (pMDI) and modified soy proteins. These denser polymer networks resist moisture attack and lock residual volatiles inside the cured bond line.
 
 ### Grain Structure and Glue Volume
 

@@ -11,7 +11,7 @@ summary: "Wellmade Performance Flooring stands out for its innovation, product r
 <p><span style="font-family: Verdana;"><span style="font-size: 10.5pt;">For homeowners, contractors, and designers seeking a sustainable and durable flooring option, bamboo continues to gain traction as a stylish and eco-conscious alternative to hardwood. Among the key players in the bamboo flooring industry, Wellmade Performance Flooring stands out for its innovation, product range, and consistent reputation. With over two decades of experience, Wellmade has built a brand that blends performance with environmental responsibility.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-This article explores Wellmade‘s history, product types, best-selling bamboo floors, and what customers are saying about their experience with the brand.</span><br>
+This article explores Wellmade‘s history, product types, best-selling [bamboo floors](/products/product-type-BambooFlooring.html), and what customers are saying about their experience with the brand.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 A Closer Look at Wellmade Flooring</span></span>
@@ -20,7 +20,7 @@ A Closer Look at Wellmade Flooring</span></span>
 Wellmade Performance Flooring is based in Wilsonville, Oregon, with manufacturing operations in China. The company was founded in the early 2000s and has since grown into a recognized leader in engineered and strand-woven </span><a href="https://www.bambooflooringchina.com/"><span style="font-size: 10.5pt;">bamboo flooring</span></a><span style="font-size: 10.5pt;">. It also produces luxury vinyl plank (LVP), rigid core SPC flooring, and other engineered hardwood products.</span></span><br>
 <br>
 <span style="font-size: 10.5pt;">
-What sets Wellmade apart is its commitment to combining technology and sustainability. Their products are FloorScore? certified for indoor air quality, and they manufacture bamboo flooring using low-VOC adhesives, often meeting or exceeding CARB Phase 2 standards.</span><br>
+What sets Wellmade apart is its commitment to combining technology and sustainability. Their products are FloorScore? certified for indoor air quality, and they manufacture bamboo flooring using low-VOC adhesives, often meeting or exceeding [CARB Phase 2](/news/news-detail-465.html) standards.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Their patented HDPC? (High-Density Plastic Composite) core technology is another standout innovation, providing enhanced water resistance and dimensional stability — a feature especially attractive to homeowners in moisture-prone regions.</span><br>

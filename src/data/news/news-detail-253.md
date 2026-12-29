@@ -59,7 +59,7 @@ Now that we understand the basics of nail-down and floating installations, letâ€
 &nbsp;&nbsp; - Nail-Down: Requires specialized tools like a flooring nailer and precise measurement skills. The process is time-consuming and often requires professional help.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span><span style="font-size: 12pt;">
-&nbsp;&nbsp; - Floating: Involves laying down an underlayment, followed by interlocking the planks. This can typically be completed in a day, depending on the area size.</span><br>
+&nbsp;&nbsp; - Floating: Involves laying down an [underlayment](/news/news-detail-472.html), followed by interlocking the planks. This can typically be completed in a day, depending on the area size.</span><br>
 <br>
 <span style="font-size: 12pt;">
 2. Cost Considerations</span></span></div>

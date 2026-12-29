@@ -15,12 +15,12 @@ summary: "If you want to know bamboo flooring clearly, you should know some basi
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana; font-size: 12pt;">
-What is bamboo flooring?
+What is [bamboo flooring](/products/product-type-BambooFlooring.html)?
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-Just as its name implies, </span><span style="font-size: 12pt;"><a href="https://www.bambooflooringchina.com">bamboo flooring</a> is mainly made from mao bamboo as raw material</span><span style="font-size: 12pt;">, at the beginning, it is small size bamboo board, and then connected together with strong glue to form bamboo floor.
+Just as its name implies, </span><span style="font-size: 12pt;"><a href="https://www.bambooflooringchina.com">bamboo flooring</a> is mainly made from mao bamboo as raw material</span><span style="font-size: 12pt;">, at the beginning, it is small size [bamboo board](/products/product-type-BambooPanels.html), and then connected together with strong glue to form bamboo floor.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>

@@ -43,7 +43,7 @@ Click-Lock System</span><br>
 The Click-Lock system features a mechanism that allows planks to snap together effortlessly without the need for glue or nails. This floating installation method is favored for its ease of use and adaptability. For many homeowners, it means faster installation and the flexibility to change flooring without damaging the subfloor.</span><br>
 <br>
 <span style="font-size: 11pt;">
-From a manufacturing standpoint, Click-Lock bamboo flooring requires precise engineering to ensure that the locking mechanism functions flawlessly. Quality control measures are crucial during this stage. Each plank must meet specific tolerances to ensure a snug fit, preventing gaps that could lead to moisture intrusion or movement over time.</span><br>
+From a manufacturing standpoint, [Click-Lock bamboo flooring](/products/click-strand-woven-bamboo-flooring.html) requires precise engineering to ensure that the locking mechanism functions flawlessly. Quality control measures are crucial during this stage. Each plank must meet specific tolerances to ensure a snug fit, preventing gaps that could lead to moisture intrusion or movement over time.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Tongue &amp; Groove System</span><br>

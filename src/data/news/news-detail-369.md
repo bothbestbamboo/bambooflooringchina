@@ -11,7 +11,7 @@ summary: "As an eco-friendly, fashionable, and long-lasting substitute for conve
 <p><span style="font-family: Verdana;"><span style="font-size: 11pt;">As an eco-friendly, fashionable, and long-lasting substitute for conventional timber floors, bamboo flooring has become increasingly popular in Australia over the years. Its eco-friendliness, affordability, and adaptability make it a popular option for both interior designers and homeowners. However, what is so unique about bamboo flooring, and who are Australia‘s top suppliers? Let‘s examine the major figures and the hottest trends that are changing Australian homes.</span><br>
 <br>
 <span style="font-size: 11pt;">
-For what reason is bamboo flooring used?</span></span>
+For what reason is [bamboo flooring](/products/product-type-BambooFlooring.html) used?</span></span>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Because bamboo flooring is made from a rapidly expanding renewable resource, it stands out as an environmentally beneficial choice. Bamboo grows to full size in 5-7 years, as opposed to 20-50 years for hardwood trees. This not only makes it a sustainable resource, but it also makes it frequently less expensive than conventional timber flooring.</span><br>
@@ -89,7 +89,7 @@ Bamboo flooring that is hand-scraped and weathered is a popular option for homeo
 5. Bamboo flooring with wide planks</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The capacity of wide plank bamboo flooring to enlarge compact areas has led to its recent appeal. Open-concept living spaces benefit greatly from the smooth, expansive appearance created by the wider planks. From light natural tones to deep espresso hues, wide plank alternatives come in a variety of finishes.</span><br>
+The capacity of [wide plank bamboo flooring](/products/wide-plank-bamboo-flooring.html) to enlarge compact areas has led to its recent appeal. Open-concept living spaces benefit greatly from the smooth, expansive appearance created by the wider planks. From light natural tones to deep espresso hues, wide plank alternatives come in a variety of finishes.</span><br>
 <br>
 <span style="font-size: 11pt;">
 How to Pick the Best Bamboo Flooring</span></span></div>

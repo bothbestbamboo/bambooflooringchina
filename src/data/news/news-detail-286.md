@@ -49,7 +49,7 @@ The click-lock installation techniques found in both SPC and laminate flooring m
 <span style="font-size: 11pt;">
 4. Insulation for Comfort and Sound</span><br>
 <span style="font-size: 11pt;">
-A padded underlayment is frequently included with SPC flooring, improving foot comfort and sound absorption. Compared to laminate flooring‘s somewhat tougher surface, this can significantly improve the quietness and comfort of your home.</span><br>
+A padded [underlayment](/news/news-detail-472.html) is frequently included with SPC flooring, improving foot comfort and sound absorption. Compared to laminate flooring‘s somewhat tougher surface, this can significantly improve the quietness and comfort of your home.</span><br>
 <br>
 <span style="font-size: 11pt;">
 5. Versatility in Style</span><br>

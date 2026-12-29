@@ -9,7 +9,7 @@ image: "/img/2026/wpc-co-extrusion-decking-china-b2b-specs.jpg"
 summary: "Second-generation co-extruded WPC decking from China bonds a 0.5 to 0.8 mm virgin HDPE or ASA cap over a recycled HDPE and wood-flour core, cutting 24-hour water absorption to 0.3% to 0.8%. For B2B importers comparing capped WPC with strand woven bamboo, reliable sourcing hinges on capping CaCO3 filler at 10%, verifying 360-degree shell adhesion, and matching plank lengths to 20GP or 40HQ containers."
 ---
 
-Second-generation co-extruded wood-plastic composite (WPC) decking from China delivers the lowest warranty risk for residential poolside, balcony, and coastal projects when built with a 0.5 to 0.8 mm 360-degree virgin HDPE or ASA cap, recycled HDPE core resin, dried 60 to 80 mesh wood or bamboo flour below 1.5% moisture, and calcium carbonate (CaCO3) filler capped at 10%. Uncapped first-generation boards fade and stain rapidly, whereas full-cap profiles lower 24-hour water absorption to 0.3% to 0.8% and hold color drift within Delta E 2.0 to 3.0 after UV aging. Importers should benchmark capped WPC against thermo-treated strand woven bamboo before committing annual container allocations.
+Second-generation co-extruded wood-plastic composite (WPC) decking from China delivers the lowest warranty risk for residential poolside, balcony, and coastal projects when built with a 0.5 to 0.8 mm 360-degree virgin HDPE or ASA cap, recycled HDPE core resin, dried 60 to 80 mesh wood or bamboo flour below 1.5% moisture, and calcium carbonate (CaCO3) filler capped at 10%. Uncapped first-generation boards fade and stain rapidly, whereas full-cap profiles lower 24-hour water absorption to 0.3% to 0.8% and hold color drift within Delta E 2.0 to 3.0 after UV aging. Importers should benchmark capped WPC against [thermo-treated strand woven bamboo](/products/decking-profile-d.html) before committing annual container allocations.
 
 ## What Co-Extrusion Means in Chinese WPC Production
 
@@ -25,7 +25,7 @@ Modified virgin HDPE or ASA-alloy shells seal the walking face, side grooves, an
 
 ## Technical Specs: WPC vs Strand Woven Bamboo
 
-Distributors often treat capped WPC and outdoor bamboo as direct substitutes, yet density, Janka hardness, flexural stiffness, and linear expansion fit distinct site conditions. Compare all three categories below.
+Distributors often treat capped WPC and [outdoor bamboo](/products/product-type-BambooDecking.html) as direct substitutes, yet density, Janka hardness, flexural stiffness, and linear expansion fit distinct site conditions. Compare all three categories below.
 
 | Specification | 1st-Gen Uncapped WPC | 2nd-Gen Co-Extruded WPC | Strand Woven Bamboo Decking |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Hollow round-hole WPC boards (138 to 146 mm × 22.5 to 25 mm) transfer load thro
 
 ### Formaldehyde and Structural Benchmarks
 
-Thermoplastic HDPE replaces urea-formaldehyde glues, keeping WPC emissions non-detectable to 0.01 mg/m3—far below CARB Phase 2 (0.05 ppm), EN 717-1 E0 (0.05 mg/m3), and E1 (0.124 mg/m3). Still, EU REACH and RoHS require screening recycled HDPE for heavy metals and PAHs. By comparison, strand woven bamboo delivers nearly triple the Janka hardness (3,000 to 3,400 lbf) and quadruple the flexural strength for hospitality decks carrying heavy stone tables and planters.
+Thermoplastic HDPE replaces urea-formaldehyde glues, keeping WPC emissions non-detectable to 0.01 mg/m3—far below [CARB Phase 2](/news/news-detail-465.html) (0.05 ppm), EN 717-1 E0 (0.05 mg/m3), and E1 (0.124 mg/m3). Still, EU REACH and RoHS require screening recycled HDPE for heavy metals and PAHs. By comparison, strand woven bamboo delivers nearly triple the Janka hardness (3,000 to 3,400 lbf) and quadruple the flexural strength for hospitality decks carrying heavy stone tables and planters.
 
 ## Chinese Manufacturing Hubs and Process Controls
 

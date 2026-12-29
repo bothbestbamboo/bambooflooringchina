@@ -38,7 +38,7 @@ One of the most striking benefits of carbonization is the enhancement of bambooâ
 1. Visual Impact</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 13.3333px;"><br>
 </span><span style="font-size: 10pt;">
-The deep, darker colors achieved through carbonization provide a sophisticated look that can complement various architectural styles. This aesthetic quality makes carbonized bamboo decking a favorite among homeowners and designers looking to create inviting outdoor environments.</span><br>
+The deep, darker colors achieved through carbonization provide a sophisticated look that can complement various architectural styles. This aesthetic quality makes carbonized [bamboo decking](/products/product-type-BambooDecking.html) a favorite among homeowners and designers looking to create inviting outdoor environments.</span><br>
 <br>
 <span style="font-size: 10pt;">
 Natural Beauty: The unique grain patterns of bamboo are accentuated during the carbonization process, resulting in a visually appealing texture that adds character to any deck.</span><br>

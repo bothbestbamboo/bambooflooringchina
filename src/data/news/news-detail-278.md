@@ -439,7 +439,7 @@ Partitions: For dividing spaces in offices, warehouses, or temporary setups.</sp
 </span><span style="font-size: 12pt;">
 5. Roofing Applications</span><br>
 <span style="font-size: 12pt;">
-Film-faced bamboo plywood is sometimes used in roofing applications, particularly for sheathing or underlayment beneath shingles, metal roofing, or other roofing materials.</span><br>
+Film-faced bamboo plywood is sometimes used in roofing applications, particularly for sheathing or [underlayment](/news/news-detail-472.html) beneath shingles, metal roofing, or other roofing materials.</span><br>
 <br>
 <span style="font-size: 12pt;">
 Why Film-Faced Bamboo Plywood Works for Roofing:</span></span></div>

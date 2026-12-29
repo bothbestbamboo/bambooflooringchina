@@ -20,7 +20,7 @@ Since its founding in 1886, Tarkett has developed into a world leader in sports 
 From its first days of manufacturing linoleum flooring to its current line of innovative products, Tarkett has continuously adjusted to shifting consumer preferences and market trends. By employing closed-loop recycling systems and recycled materials in its manufacturing operations, the company is also a leader in environmentally friendly activities. Tarkett has gained notoriety as a conscientious and progressive brand as a result of its emphasis on sustainability.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Bamboo Flooring: An Eco-Friendly and Contemporary Choice</span></span></div>
+[Bamboo Flooring](/products/product-type-BambooFlooring.html): An Eco-Friendly and Contemporary Choice</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Homeowners that care about the environment are increasingly choosing <a href="https://www.bambooflooringchina.com">bamboo flooring</a>, and Tarkett has premium solutions that blend sustainability and design. Bamboo is an environmentally favourable substitute for conventional hardwood trees because it is a renewable resource that grows considerably more quickly.</span><br>

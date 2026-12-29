@@ -44,7 +44,7 @@ Because Johnson Hardwood‘s engineered flooring come in a variety of widths, le
 3. Flooring made of bamboo</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Bamboo flooring from Johnson Hardwood is a great choice for environmentally conscious households. Bamboo is a sustainable substitute for conventional hardwoods since it is a rapidly growing, renewable resource. Bamboo flooring from this manufacturer is renowned for being as strong and long-lasting as some of the hardest wood species. Additionally, bamboo flooring‘s smooth, clean lines and range of treatments give it a modern look.</span><br>
+[Bamboo flooring](/products/product-type-BambooFlooring.html) from Johnson Hardwood is a great choice for environmentally conscious households. Bamboo is a sustainable substitute for conventional hardwoods since it is a rapidly growing, renewable resource. Bamboo flooring from this manufacturer is renowned for being as strong and long-lasting as some of the hardest wood species. Additionally, bamboo flooring‘s smooth, clean lines and range of treatments give it a modern look.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Johnson Hardwood goes above and above to make sure its bamboo products are prepared to withstand wear, moisture, and scratches, making them a durable option for hectic homes.</span><br>

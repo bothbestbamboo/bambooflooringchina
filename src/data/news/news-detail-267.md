@@ -20,7 +20,7 @@ Before we dive into why strand woven bamboo is a fantastic flooring choice, let 
 <span style="font-size: 12pt;">
 1. Durability: Built to Last</span><br>
 <span style="font-size: 12pt;">
-One of the most significant advantages of strand woven bamboo flooring is its incredible durability. Bedrooms might not experience as much foot traffic as other parts of the house, but they are still subject to daily use. If you have pets, kids, or even heavy furniture, strand woven bamboo can withstand the impact without showing wear.</span><br>
+One of the most significant advantages of [strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) is its incredible durability. Bedrooms might not experience as much foot traffic as other parts of the house, but they are still subject to daily use. If you have pets, kids, or even heavy furniture, strand woven bamboo can withstand the impact without showing wear.</span><br>
 <br>
 <span style="font-size: 12pt;">
 Strand woven bamboo is often rated two to three times harder than traditional hardwoods like oak or maple. This means it is resistant to scratches, dents, and other damage that can occur over time. With proper care, your bedroom floor can look as good as new for years to come.</span><br>

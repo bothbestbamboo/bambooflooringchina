@@ -14,7 +14,7 @@ summary: "Strand woven bamboo flooring offers a unique blend of durability, sust
 1. Exceptional Durability and Hardness:</span><br>
 <br>
 <span style="font-size: 12pt;">
-Strand woven bamboo flooring surpasses the hardness of many hardwoods, boasting a Janka hardness rating of 1,300 or higher. This exceptional hardness makes it highly resistant to scratches, dents, and wear, ensuring a long-lasting and resilient floor that can withstand heavy foot traffic. </span><br>
+[Strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html) surpasses the hardness of many hardwoods, boasting a Janka hardness rating of 1,300 or higher. This exceptional hardness makes it highly resistant to scratches, dents, and wear, ensuring a long-lasting and resilient floor that can withstand heavy foot traffic. </span><br>
 <br>
 <span style="font-size: 12pt;">
 2. Sustainable and Eco-Friendly:</span><br>

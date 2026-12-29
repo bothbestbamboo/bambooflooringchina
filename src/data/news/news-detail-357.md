@@ -23,7 +23,7 @@ A Wide Variety of Flooring Choices</span></span></div>
 The range of products offered by Pergo is as diverse as its clientele. Every kind of flooring is made to satisfy particular needs, whether you‘re searching for something opulent, environmentally friendly, or incredibly durable. The most popular flooring categories offered by Pergo are broken down as follows:</span><br>
 <br>
 <span style="font-size: 11pt;">
-Bamboo Floors</span></span></div>
+[Bamboo Floors](/products/product-type-BambooFlooring.html)</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Bamboo flooring from Pergo is a great option for anyone who appreciate natural beauty and sustainability. Bamboo is an environmentally friendly choice because it is a resource that is rapidly regenerated. <a href="https://www.bambooflooringchina.com">Bamboo floors</a> from Pergo are made to last thanks to its resilient surface, which can withstand dents and scratches. Additionally, they are coated to resist moisture, which makes them appropriate for high-traffic areas like kitchens.</span><br>

@@ -23,7 +23,7 @@ The stiff core of SPC flooring for bathroom offers comfort in a bathroom setting
 Outstanding Structural Soundness</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-SPC flooring‘s structural integrity is still another important benefit, particularly in areas where spills and moisture are common. The rigid core, an underlayment, a wear layer, and a design layer are all parts of the multi-layer construction. Even when exposed to water, the flooring will stay functional and intact because to this multi-layered method.</span><br>
+SPC flooring‘s structural integrity is still another important benefit, particularly in areas where spills and moisture are common. The rigid core, an [underlayment](/news/news-detail-472.html), a wear layer, and a design layer are all parts of the multi-layer construction. Even when exposed to water, the flooring will stay functional and intact because to this multi-layered method.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Because it shields the surface from stains, dents, and scratches, the wear layer is especially crucial in bathrooms. This implies that routine tasks like getting out of the shower or wiping up spills won‘t damage the flooring‘s integrity or appearance. Beautiful, long-lasting flooring that is both practical and aesthetically pleasing is available to homeowners.</span><br>

@@ -91,7 +91,7 @@ Many Chinese vendors are implementing eco-friendly methods as sustainability gai
 sources of sustainable wood for core ingredients and veneers.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-adhesives with low emissions that meet international environmental requirements (such as formaldehyde emissions E0 and E1).</span></span></div>
+adhesives with low emissions that meet international environmental requirements (such as [formaldehyde emissions](/news/news-detail-465.html) E0 and E1).</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 plantation-grown or recycled materials, lessening the effect on wild forests.</span></span></div>

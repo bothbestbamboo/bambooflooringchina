@@ -10,7 +10,7 @@ summary: "Bamboo plywood, often produced as laminated sheets of pressed bamboo s
 
 <p><span style="font-family: Verdana;">As sustainability and indoor air quality gain importance in modern architecture and design, the materials used in construction are scrutinized not just for strength and visual appeal, but for what lies beneath the surface. In the case of bamboo plywood panels—celebrated for their renewable nature and sleek aesthetic—the type of glue used during manufacturing can make a profound difference. While bamboo itself is a rapidly renewable material, the adhesives that bond its fibers together can introduce volatile compounds that affect both the environment and human health. That’s why NAUF (No Added Urea Formaldehyde) glue has become an essential criterion for quality-conscious designers, builders, and consumers.<br>
 <br>
-Understanding Bamboo Plywood and Its Uses</span>
+Understanding [Bamboo Plywood](/products/bamboo-plywood.html) and Its Uses</span>
 <div><span style="font-family: Verdana;"><br>
 Bamboo plywood, often produced as laminated sheets of pressed bamboo strips, has become a favorite among architects, furniture makers, and interior designers. Its dense grain, impressive stability, and resistance to warping make it suitable for cabinets, countertops, wall panels, and flooring. Beyond its durability, bamboo offers natural visual warmth—its fine vertical lines and honey-colored tones easily blend with both minimalist and natural interiors.<br>
 <br>
@@ -28,7 +28,7 @@ What NAUF Glue Means</span></div>
 <div><span style="font-family: Verdana;"><br>
 NAUF stands for No Added Urea Formaldehyde, indicating that during manufacturing, no urea-formaldehyde resin is used in the adhesive formulation. It’s important to note that “no added” doesn’t always mean “formaldehyde-free”—trace amounts can still be present naturally in some raw materials—but it does signify that no additional formaldehyde-based binder was intentionally included in the process.<br>
 <br>
-The main purpose of NAUF technology is to reduce airborne formaldehyde emissions from finished products. This distinction is vital because formaldehyde, classified as a potential carcinogen, can cause irritation of the eyes, nose, and respiratory system even at low concentrations. NAUF adhesives ensure that bamboo panels contribute to cleaner, healthier interior spaces, aligning with standards like CARB Phase 2 (California Air Resources Board) and LEED certification requirements for green buildings.<br>
+The main purpose of NAUF technology is to reduce airborne formaldehyde emissions from finished products. This distinction is vital because formaldehyde, classified as a potential carcinogen, can cause irritation of the eyes, nose, and respiratory system even at low concentrations. NAUF adhesives ensure that [bamboo panels](/products/product-type-BambooPanels.html) contribute to cleaner, healthier interior spaces, aligning with standards like CARB Phase 2 (California Air Resources Board) and LEED certification requirements for green buildings.<br>
 <br>
 By selecting bamboo plywood with NAUF glue, architects and builders consciously reduce exposure risks while advancing construction practices that prioritize long-term human well-being.<br>
 <br>
@@ -36,7 +36,7 @@ Health and Environmental Implications of Traditional Glues</span></div>
 <div><span style="font-family: Verdana;"><br>
 To appreciate why NAUF adhesives matter, it helps to understand the implications of conventional ones. Traditional urea-formaldehyde glue, while strong, breaks down over time when exposed to humidity or heat. As the chemical bonds degrade, formaldehyde molecules are released into the surrounding air. Although emissions may decrease after a few years, they never fully disappear—meaning every panel continues to contribute minor pollutants to an indoor environment throughout its lifespan.<br>
 <br>
-Formaldehyde emissions not only affect users but also factory workers exposed during the manufacturing process. Elevated exposure levels can lead to chronic irritation and long-term respiratory problems. Environmental contamination also results from production waste and off-gassing during cutting and installation.<br>
+[Formaldehyde emissions](/news/news-detail-465.html) not only affect users but also factory workers exposed during the manufacturing process. Elevated exposure levels can lead to chronic irritation and long-term respiratory problems. Environmental contamination also results from production waste and off-gassing during cutting and installation.<br>
 <br>
 Switching to NAUF formulations significantly reduces these concerns. Many NAUF adhesives are based on alternatives like soy-based resin, phenol-formaldehyde with ultra-low emissions, or urethanized binders, which remain stable even under high humidity. These chemical substitutes provide similar bonding power without releasing harmful gases, making them preferable both ethically and technically.<br>
 <br>

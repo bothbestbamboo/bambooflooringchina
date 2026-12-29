@@ -13,7 +13,7 @@ summary: "When you plan to apply a thin layer of natural material like bamboo ve
 <br>
 <br>
 <span style="font-size: 11pt;">
-Understanding how these two common engineered wood products compare when paired with bamboo veneer requires examining structural integrity, indoor air quality, fire behavior, and long-term environmental safety. Evaluating these factors helps ensure your completed project remains durable, safe to construct, and visually striking over time.</span><br>
+Understanding how these two common engineered wood products compare when paired with [bamboo veneer](/products/bamboo-veneer.html) requires examining structural integrity, indoor air quality, fire behavior, and long-term environmental safety. Evaluating these factors helps ensure your completed project remains durable, safe to construct, and visually striking over time.</span><br>
 <br>
 <br>
 <br>
@@ -129,7 +129,7 @@ When comparing standard grades off the shelf, high-grade cabinet plywood typical
 To ensure maximum safety in residential or commercial settings:</span><br>
 <br>
 <span style="font-size: 11pt;">
-- Look for panels certified as CARB Phase 2 compliant or EPA TSCA Title VI compliant.</span><br>
+- Look for panels certified as [CARB Phase 2](/news/news-detail-465.html) compliant or EPA TSCA Title VI compliant.</span><br>
 <br>
 <span style="font-size: 11pt;">
 - Select Ultra-Low Emitting Formaldehyde (ULEF) or No Added Formaldehyde (NAF) substrates.</span><br>
@@ -265,7 +265,7 @@ When cutting and assembling Plywood:</span><br>
 - Splinters are a common hazard when handling raw plywood edges, requiring protective work gloves.</span><br>
 <br>
 <span style="font-size: 11pt;">
-- Tear-out along panel edges can occur if sharp, fine-tooth saw blades are not used, requiring clean trimming before edge-banding bamboo panels.</span><br>
+- Tear-out along panel edges can occur if sharp, fine-tooth saw blades are not used, requiring clean trimming before edge-banding [bamboo panels](/products/product-type-BambooPanels.html).</span><br>
 <br>
 <br>
 <br>

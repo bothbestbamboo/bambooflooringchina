@@ -11,7 +11,7 @@ summary: "Building cabinets with bamboo plywood offers a unique set of rewards a
 <p><span style="font-family: Verdana;"><span style="font-size: 10.5pt;">Building cabinets with bamboo plywood offers a unique set of rewards and structural challenges. As a material, bamboo brings an undeniable aesthetic appeal, incredible hardness, and a compelling sustainability narrative to custom furniture and cabinetry. However, the exact manufacturing processes that give bamboo its strength and visual character also impart a characteristic that catches many woodworkers and cabinet makers off guard: extreme density. When you transition from working with standard hardwood veneer core plywood to solid bamboo panels, you are moving into a completely different weight class.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-The most pressing issue this weight creates is found in the moving parts of the cabinetry. Designing, building, and hanging cabinet doors using bamboo plywood requires a strategic approach to hardware, structural support, and overall cabinet design. Failing to account for the sheer mass of a solid bamboo door will inevitably lead to sagging hinges, stripped screws, out-of-square cabinet boxes, and frustrated clients. Navigating this challenge requires a deep understanding of the material, precise hardware selection, and a few modifications to standard cabinet-making techniques.</span><br>
+The most pressing issue this weight creates is found in the moving parts of the cabinetry. Designing, building, and hanging cabinet doors using [bamboo plywood](/products/bamboo-plywood.html) requires a strategic approach to hardware, structural support, and overall cabinet design. Failing to account for the sheer mass of a solid bamboo door will inevitably lead to sagging hinges, stripped screws, out-of-square cabinet boxes, and frustrated clients. Navigating this challenge requires a deep understanding of the material, precise hardware selection, and a few modifications to standard cabinet-making techniques.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 The Material Science of Bamboo Plywood Density</span><br>
@@ -38,7 +38,7 @@ Substitute that same door with bamboo, and the physics shift dramatically. Gravi
 <span style="font-size: 10.5pt;">
 Selecting the Right Hardware for the Job</span><br>
 <span style="font-size: 10.5pt;">
-Mitigating the risks associated with heavy bamboo doors begins with hardware selection. Standard cabinet hinges are simply not engineered to handle the load of oversized or strand-woven bamboo panels.</span><br>
+Mitigating the risks associated with heavy bamboo doors begins with hardware selection. Standard cabinet hinges are simply not engineered to handle the load of oversized or strand-woven [bamboo panels](/products/product-type-BambooPanels.html).</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Assessing Hinge Load Capacities</span><br>
@@ -100,7 +100,7 @@ For modern, flat-panel slab doors, you can use 1/2-inch bamboo plywood instead o
 <span style="font-size: 10.5pt;">
 Splitting the Load</span><br>
 <span style="font-size: 10.5pt;">
-Large single doors are the enemy of longevity in bamboo cabinetry. If a design calls for a 24-inch wide door, the leverage exerted on the hinges is severe. By splitting that opening into two 12-inch wide double doors, you cut the weight on each set of hinges in half and drastically reduce the leverage factor.</span><br>
+Large single doors are the enemy of longevity in [bamboo cabinetry](/products/bamboo-plywood-20mm-vertical-natural.html). If a design calls for a 24-inch wide door, the leverage exerted on the hinges is severe. By splitting that opening into two 12-inch wide double doors, you cut the weight on each set of hinges in half and drastically reduce the leverage factor.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 Similarly, for tall pantry cabinets, avoid using a single full-length door. Break the vertical space into an upper and lower door. This not only makes the doors lighter and easier to manage but also prevents the severe bowing and warping that frequently plagues excessively tall, dense panels.</span><br>

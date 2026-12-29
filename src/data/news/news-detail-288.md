@@ -184,7 +184,7 @@ Joists and beams make up the deck‘s frame, which gives the decking material st
 <span style="font-size: 11pt;">
 2. Put in decking boards</span><br>
 <span style="font-size: 11pt;">
-You can start putting the decking planks in place after the frame is in place. To secure the boards to the frame, you might need screws, nails, or hidden fasteners, depending on the material you‘re using. Make sure the boards are level and equally spaced when you begin at one end of the deck and move across.</span><br>
+You can start putting the decking planks in place after the frame is in place. To secure the boards to the frame, you might need screws, nails, or [hidden fasteners](/products/decking-clip-screw.html), depending on the material you‘re using. Make sure the boards are level and equally spaced when you begin at one end of the deck and move across.</span><br>
 <br>
 <span style="font-size: 11pt;">
 If you‘re using wood, think about leaving a tiny space between each board to accommodate expansion and contraction brought on by variations in temperature and humidity. PVC and composite decking materials frequently include spacing recommendations from the manufacturer.</span><br>

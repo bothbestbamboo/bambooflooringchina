@@ -83,7 +83,7 @@ Organic Cork</span></span></div>
 For individuals looking for a comfortable and environmentally friendly flooring alternative, US Floors‘ cork flooring is an exceptional choice. It is perfect for areas where comfort and silence are valued due to its inherent thermal and acoustic insulation qualities.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Strand Woven Bamboo Customers who adore the appearance of hardwood but prefer a more environmentally friendly option are drawn to US Floors‘ strand-woven bamboo flooring. It is a sensible option for homes with kids and dogs because of its high density and scratch resistance.</span><br>
+Strand Woven Bamboo Customers who adore the appearance of hardwood but prefer a more environmentally friendly option are drawn to US Floors‘ [strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html). It is a sensible option for homes with kids and dogs because of its high density and scratch resistance.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The US Floors‘ Journey</span></span></div>

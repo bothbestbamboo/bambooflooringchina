@@ -15,7 +15,7 @@ summary: "If you are still hesitating which floor will be used for decoration, t
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana; font-size: 12pt;">
-In addition to have better decorative effect, believe it or not, bamboo flooring is beneficial for people’s health.
+In addition to have better decorative effect, believe it or not, [bamboo flooring](/products/product-type-BambooFlooring.html) is beneficial for people’s health.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

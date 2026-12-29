@@ -62,7 +62,7 @@ MgO boards are utilized in many different construction applications because of t
 Wall and Ceiling Panels: When building interior walls and ceilings, magnesium oxide (MgO) boards are frequently utilized as an alternative to drywall. They are perfect for basements, bathrooms, and kitchens because of their resistance to damp and fire.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Underlayment for Flooring: MgO boards offer a sturdy and fireproof foundation for a variety of flooring materials, such as hardwood, vinyl, and tiles.</span><br>
+[Underlayment](/news/news-detail-472.html) for Flooring: MgO boards offer a sturdy and fireproof foundation for a variety of flooring materials, such as hardwood, vinyl, and tiles.</span><br>
 <br>
 <span style="font-size: 11pt;">
 External Sheathing: MgO boards offer insulation and fire resistance when used as external sheathing in buildings.</span><br>

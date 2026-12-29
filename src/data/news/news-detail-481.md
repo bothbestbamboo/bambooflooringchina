@@ -24,7 +24,7 @@ Strand woven bamboo leads natural flooring categories in bulk density and indent
 | Refinishing Cycles | Typically 1-3 (solid) | Typically 2-3 | Typically 3-5+ | Typically 0-3 (by veneer) | None (replace plank) |
 | Emission Tiers | CARB P2 / E1, E0 | CARB P2 / E1, E0 | Solid exempt | CARB P2 / E1, E0 | CARB P2 / E1, E0 |
 
-Comparing Janka hardness directly against EN 13329 laminate abrasion classes skews procurement evaluations. Janka tests the static force needed to embed a steel ball halfway into wood or bamboo fiber, indicating resistance to dropped objects and concentrated heel loads. Laminate AC ratings measure surface wear resistance against rotating abrasive paper; an AC5 overlay resists scuffs and pet claws well on the surface, yet heavy impacts can still crush the thin decorative paper and fiberboard core below. Subfloor method also shifts acoustic performance: full glue-down solid oak or strand bamboo dampens hollow footfall sound more effectively than floating laminate assemblies, which rely on dedicated foam or cork underlayment to improve impact-sound reduction.
+Comparing Janka hardness directly against EN 13329 laminate abrasion classes skews procurement evaluations. Janka tests the static force needed to embed a steel ball halfway into wood or bamboo fiber, indicating resistance to dropped objects and concentrated heel loads. Laminate AC ratings measure surface wear resistance against rotating abrasive paper; an AC5 overlay resists scuffs and pet claws well on the surface, yet heavy impacts can still crush the thin decorative paper and fiberboard core below. Subfloor method also shifts acoustic performance: full glue-down solid oak or strand bamboo dampens hollow footfall sound more effectively than floating laminate assemblies, which rely on dedicated foam or cork [underlayment](/news/news-detail-472.html) to improve impact-sound reduction.
 
 ## Wood Flooring Construction and Trade-Offs
 
@@ -52,7 +52,7 @@ Procurement teams select laminate when strict unit budgets, rapid tenant turnove
 
 ## Bamboo Flooring Manufacturing Specs
 
-Industrial bamboo flooring achieves mechanical hardness exceeding temperate oak through disciplined culm harvesting, controlled steam carbonization, resin impregnation, and high-tonnage hydraulic densification held to tight moisture tolerances.
+Industrial [bamboo flooring](/products/product-type-BambooFlooring.html) achieves mechanical hardness exceeding temperate oak through disciplined culm harvesting, controlled steam carbonization, resin impregnation, and high-tonnage hydraulic densification held to tight moisture tolerances.
 
 ### Carbonization and Strand Fiber Prep
 
@@ -95,7 +95,7 @@ Strong commercial flooring assortments treat bamboo, hardwood, and laminate as c
 
 ### Matching SKUs to Project Channels
 
-* **Commercial hospitality and retail:** Specify solid or engineered strand woven bamboo (~1,050 to 1,200 kg/m³) where rolling luggage, point loads, and heavy foot traffic demand high indentation strength. Reserve AC5 laminate for dry leased interiors scheduled for short ~3 to 5 year fit-out cycles.
+* **Commercial hospitality and retail:** Specify solid or [engineered strand woven bamboo](/products/engineered-strand-natural.html) (~1,050 to 1,200 kg/m³) where rolling luggage, point loads, and heavy foot traffic demand high indentation strength. Reserve AC5 laminate for dry leased interiors scheduled for short ~3 to 5 year fit-out cycles.
 * **Custom luxury residential:** Lead with wide-plank solid oak or thick-lamella (~4 to 6 mm) engineered wood where buyers prioritize species heritage, site staining, and multi-generational sanding capacity. Position carbonized or natural strand bamboo as a durable, fast-renewing alternative.
 * **Multi-family and radiant heat:** Select cross-ply engineered oak or engineered strand bamboo matched to subfloor moisture limits, backed by active CARB Phase 2, TSCA Title VI, or EN 717-1 E1/E0 certificates supporting LEED or BREEAM materials credits.
 * **Budget renovations and rentals:** Deploy AC4 water-resistant HDF laminate for fast click-lock installation and batch color consistency, setting clear end-user expectations around spill cleanup and non-refinishable replacement.

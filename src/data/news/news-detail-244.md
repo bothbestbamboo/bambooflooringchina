@@ -14,7 +14,7 @@ summary: "When it comes to selecting flooring for your home or commercial space,
 Material Composition</span><br>
 <br>
 <span style="font-size: 12pt;">
-Bamboo Flooring</span><br>
+[Bamboo Flooring](/products/product-type-BambooFlooring.html)</span><br>
 <br>
 <span style="font-size: 12pt;">
 Bamboo flooring is made from the stalks of the bamboo plant, a rapidly growing grass that can be harvested sustainably. The bamboo stalks are cut into strips, which are then processed and glued together to form planks. There are different types of bamboo flooring:</span><br>
@@ -24,7 +24,7 @@ Bamboo flooring is made from the stalks of the bamboo plant, a rapidly growing g
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span>
 <span style="font-size: 12pt;">
-2. Engineered Bamboo: Consists of a bamboo veneer on top of a plywood or fiberboard core.</span></span></div>
+2. Engineered Bamboo: Consists of a [bamboo veneer](/products/bamboo-veneer.html) on top of a plywood or fiberboard core.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 16px;"><br>
 </span>
 <span style="font-size: 12pt;">

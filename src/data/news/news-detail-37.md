@@ -15,7 +15,7 @@ There is a global acceptance for bamboo-based products due to its nature-friendl
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana;">
-Bamboo is a very flexible and friendly material, which can be easily replenished and it is also cheap when compared to many other materials used for flooring and supply is also there in plenty. The installation and maintenance of bamboo flooring is also pretty easy. Further we will discuss about some unique benefits of using bamboo flooring for your home or business space.
+Bamboo is a very flexible and friendly material, which can be easily replenished and it is also cheap when compared to many other materials used for flooring and supply is also there in plenty. The installation and maintenance of [bamboo flooring](/products/product-type-BambooFlooring.html) is also pretty easy. Further we will discuss about some unique benefits of using bamboo flooring for your home or business space.
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

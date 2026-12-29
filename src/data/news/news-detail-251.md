@@ -59,7 +59,7 @@ Feels Hard Underfoot: Since it has a rigid core, SPC may feel less comfortable t
 Synthetic Look and Feel: Although SPC can mimic natural materials, it is still synthetic, which may be less appealing for homeowners seeking a more organic look and feel.</span><br>
 <br>
 <span style="font-size: 12pt;">
-2. Understanding Bamboo Flooring</span><br>
+2. Understanding [Bamboo Flooring](/products/product-type-BambooFlooring.html)</span><br>
 <br>
 <span style="font-size: 12pt;">
 Bamboo flooring is made from natural bamboo stalks, which are processed and compressed into flooring planks. It is considered an eco-friendly alternative to traditional hardwood flooring due to the rapid regrowth of bamboo compared to trees.</span><br>

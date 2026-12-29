@@ -9,7 +9,7 @@ image: "/img/2026/solid-hardwood-flooring-china-timber-millwork.jpg"
 summary: "Chinese flooring mills produce precision-milled solid hardwood in domestic and imported timber species dried to 7% to 9% moisture content with German CNC tolerances within 0.15 mm. Procurement teams benchmark these planks against CARB Phase 2 and EN 717-1 E0/E1 emission limits alongside hot-pressed strand woven bamboo rated up to 1,200 kg/m3 and 3,000 lbf Janka hardness."
 ---
 
-Solid hardwood flooring from China combines globally sourced lumber with high-precision European CNC millwork, controlled kiln drying, and automated UV finishing lines concentrated in Zhejiang, Jiangsu, and Guangdong provinces. Importers, distributors, and commercial project contractors source from Chinese mills because established hubs such as Nanxun and Changzhou process both domestic northern hardwoods and imported temperate or tropical timber at strict dimensional tolerances within 0.15 mm. Evaluating a factory requires auditing timber density, Janka hardness, regional moisture content targets, coating abrasion resistance, and emission compliance alongside high-density bamboo flooring alternatives engineered on comparable production lines.
+Solid hardwood flooring from China combines globally sourced lumber with high-precision European CNC millwork, controlled kiln drying, and automated UV finishing lines concentrated in Zhejiang, Jiangsu, and Guangdong provinces. Importers, distributors, and commercial project contractors source from Chinese mills because established hubs such as Nanxun and Changzhou process both domestic northern hardwoods and imported temperate or tropical timber at strict dimensional tolerances within 0.15 mm. Evaluating a factory requires auditing timber density, Janka hardness, regional moisture content targets, coating abrasion resistance, and emission compliance alongside high-density [bamboo flooring](/products/product-type-BambooFlooring.html) alternatives engineered on comparable production lines.
 
 ## Core Timber Species Milled in Chinese Flooring Factories
 
@@ -40,7 +40,7 @@ Mechanical performance varies significantly across solid timber species, directl
 
 ## Kiln Drying and Moisture Equilibrium Protocols
 
-Controlled kiln drying is the single most decisive stage in solid hardwood manufacturing, because moisture gradients above 2% between core and shell trigger cupping, crowning, or end-splitting after installation. Tier-one Chinese mills run computerized steam-conditioning kilns rather than rapid high-heat schedules that case-harden outer wood fibers.
+Controlled kiln drying is the single most decisive stage in solid hardwood manufacturing, because moisture gradients above 2% between core and shell trigger [cupping](/news/news-detail-482.html), crowning, or end-splitting after installation. Tier-one Chinese mills run computerized steam-conditioning kilns rather than rapid high-heat schedules that case-harden outer wood fibers.
 
 ### Two-Stage Kiln Conditioning
 
@@ -72,7 +72,7 @@ Unfinished solid wood emits trace natural biogenic formaldehyde below 0.01 ppm, 
 
 ### Solid Wood vs. Hot-Pressed Bamboo Specs
 
-Because wide-plank solid hardwood reacts to extreme indoor humidity swings and high rolling loads, many B2B flooring importers combine solid timber SKUs with **strand woven bamboo flooring** produced in the same Chinese manufacturing belt. Unlike solid hardwood, which is kiln-dried and milled directly from solid billets, strand woven bamboo utilizes shredded Moso bamboo fibers dipped in low-emission phenolic resin and consolidated under industrial hot-press or cold-press-then-cure cycles. Typical industrial **hot-press specs** operate at **130 to 145 degrees Celsius** under **2,500 to 2,800 metric tons** of hydraulic force (20 to 24 MPa platen pressure) for 12 to 18 minutes, yielding a dense composite block at 1,100 to 1,200 kg/m3. For comparison, multi-ply engineered hardwood backing layers undergo hot-pressing at **115 to 125 degrees Celsius** and **1.2 to 1.5 MPa** for 4 to 6 minutes to bond cross-laminated birch or eucalyptus veneers cleanly.
+Because wide-plank solid hardwood reacts to extreme indoor humidity swings and high rolling loads, many B2B flooring importers combine solid timber SKUs with **[strand woven bamboo flooring](/products/strand-woven-bamboo-flooring.html)** produced in the same Chinese manufacturing belt. Unlike solid hardwood, which is kiln-dried and milled directly from solid billets, strand woven bamboo utilizes shredded Moso bamboo fibers dipped in low-emission phenolic resin and consolidated under industrial hot-press or cold-press-then-cure cycles. Typical industrial **hot-press specs** operate at **130 to 145 degrees Celsius** under **2,500 to 2,800 metric tons** of hydraulic force (20 to 24 MPa platen pressure) for 12 to 18 minutes, yielding a dense composite block at 1,100 to 1,200 kg/m3. For comparison, multi-ply engineered hardwood backing layers undergo hot-pressing at **115 to 125 degrees Celsius** and **1.2 to 1.5 MPa** for 4 to 6 minutes to bond cross-laminated birch or eucalyptus veneers cleanly.
 
 ## Technical Millwork and Quality Inspection Matrix
 

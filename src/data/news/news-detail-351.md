@@ -28,7 +28,7 @@ BuildDirect offers a large selection of flooring to suit a variety of preference
 <span style="font-size: 11pt;">
 1. Flooring made of bamboo</span><br>
 <span style="font-size: 11pt;"><a href="https://www.bambooflooringchina.com">
-Bamboo flooring</a> has become more and more popular because of its distinctive look and sustainability. Bamboo alternatives from BuildDirect include strand-woven bamboo, which is renowned for its remarkable resilience. Bamboo flooring from BuildDirect is ideal for anyone looking for an eco-friendly yet fashionable option. It comes in natural tones and darker treatments.</span><br>
+[Bamboo flooring](/products/product-type-BambooFlooring.html)</a> has become more and more popular because of its distinctive look and sustainability. Bamboo alternatives from BuildDirect include strand-woven bamboo, which is renowned for its remarkable resilience. Bamboo flooring from BuildDirect is ideal for anyone looking for an eco-friendly yet fashionable option. It comes in natural tones and darker treatments.</span><br>
 <br>
 <span style="font-size: 11pt;">
 2. Flooring made of hardwood</span><br>

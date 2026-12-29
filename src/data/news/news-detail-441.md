@@ -20,7 +20,7 @@ Understanding the Material Structure</span></span></div>
 To machine bamboo effectively, you must first understand how it is put together. Because bamboo is a grass, its stalk lacks the uniform cell structure and growth rings found in trees. Instead, it is composed of highly dense vascular bundles surrounded by softer parenchymal tissue. When processed into plywood, these stalks are sliced into strips, treated, dried, and laminated together under immense heat and pressure using specialized adhesives.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span><span style="font-size: 10.5pt;">
-The orientation of these strips dictates how the material will react to a spinning cutting tool. Bamboo plywood is generally available in three primary configurations:</span></span></div>
+The orientation of these strips dictates how the material will react to a spinning cutting tool. [Bamboo plywood](/products/bamboo-plywood.html) is generally available in three primary configurations:</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span><span style="font-size: 10.5pt;">
 -	Vertical Grain: The narrow edges of the bamboo strips face upward, creating a fine, linear grain pattern across the surface. This configuration tends to be the most uniform to machine, though it can still split if cut too aggressively.</span></span></div>
@@ -134,7 +134,7 @@ A high-velocity dust collection system equipped with a fine-particle filter is e
 The unique properties of bamboo plywood make it a popular alternative to traditional sheet goods in various interior applications. Its water resistance and dimensional stability often lead designers to specify it for spaces that see frequent use and cleaning.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span><span style="font-size: 10.5pt;">
-Interestingly, many fabrication shops treat bamboo plywood using workflows adapted from the production of bamboo flooring, a commercial segment that pioneered the mass milling of this material. The lessons learned in the flooring industry regarding tool geometry and heat management translate directly to the CNC router table. For instance, the heavy-duty sealer coats applied to flooring products highlight the need for sharp, clean edges during the raw fabrication phase, as any loose fibers will prevent finishes from adhering evenly.</span></span></div>
+Interestingly, many fabrication shops treat bamboo plywood using workflows adapted from the production of [bamboo flooring](/products/product-type-BambooFlooring.html), a commercial segment that pioneered the mass milling of this material. The lessons learned in the flooring industry regarding tool geometry and heat management translate directly to the CNC router table. For instance, the heavy-duty sealer coats applied to flooring products highlight the need for sharp, clean edges during the raw fabrication phase, as any loose fibers will prevent finishes from adhering evenly.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span><span style="font-size: 10.5pt;">
 Post-Machining Prep and Edge Treatment</span></span></div>

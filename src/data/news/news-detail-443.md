@@ -19,7 +19,7 @@ The Physics of Dark Surfaces and Light Contrast</span><br>
 To understand the smudging phenomenon, consider how human vision perceives contrast. Dark surfaces absorb most visible light rays while reflecting only a small percentage back to the eye. When an oil, moisture droplet, or fine layer of dust settles onto a dark plank, it alters how light reflects off that specific micro-location.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
-Human skin constantly produces sebum, a natural mixture of lipids, waxes, and squalene designed to hydrate and protect the skin barrier. Even freshly washed feet leave microscopic oily residue on solid surfaces. On a light-colored oak or natural blonde bamboo floor, these clear skin oils match the light background, rendering them practically invisible to the naked eye.</span><br>
+Human skin constantly produces sebum, a natural mixture of lipids, waxes, and squalene designed to hydrate and protect the skin barrier. Even freshly washed feet leave microscopic oily residue on solid surfaces. On a light-colored oak or natural blonde [bamboo floor](/products/product-type-BambooFlooring.html), these clear skin oils match the light background, rendering them practically invisible to the naked eye.</span><br>
 <br>
 <span style="font-size: 10.5pt;">
 On dark carbonized or stained bamboo, that same skin oil acts like a clear coat of gloss sitting atop a dark canvas. The oil layer scatters incoming light differently than the surrounding dry polyurethane finish. When light strikes the floor at an angle—a phenomenon known as grazing light—the optical contrast between the dry finish and the oily footprint becomes magnified. The print shines bright, catching your eye from across the room.</span><br>

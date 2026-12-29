@@ -26,7 +26,7 @@ Examining the Product Types of Armstrong Flooring</span></span></div>
 Although Armstrong has several flooring choices, its bamboo, hardwood, and engineered wood floors are especially well-liked. Because each variety meets various functional needs and design preferences, they are adaptable options for a range of applications.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Bamboo Floors</span></span></div>
+[Bamboo Floors](/products/product-type-BambooFlooring.html)</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Bamboo flooring has drawn a lot of interest due to its distinctive appearance and sustainability. Armstrong‘s <a href="https://www.bambooflooringchina.com">bamboo flooring</a> is an environmentally beneficial substitute for conventional hardwoods because it is made from bamboo plants that are renewable. Bamboo flooring is a great option for high-traffic areas because of its reputation for strength and resilience to wear.</span><br>

@@ -9,11 +9,11 @@ image: "/img/2026/bamboo-flooring-transition-strips-profiles-guide.jpg"
 summary: "Bamboo flooring transition strips—T-molding, reducers, and end caps—manage structural expansion joints and floor-height offsets between adjacent surfaces while matching plank grain, color, and wear ratings. Commercial-grade strand-woven profiles typically deliver ~1,100–1,200 kg/m³ density, ~2,800–3,500 lbf Janka hardness, 6%–10% kiln-dried moisture content, and CARB Phase 2 / EN 717-1 E0 or E1 formaldehyde compliance when milled from pressed billets."
 ---
 
-Commercial flooring failures frequently originate at transition boundaries rather than across open plank fields. Incorrectly specified moldings lead to trip hazards, pinched expansion joints, splintered plank ends under rolling carts, and localized buckling near doorways. For distributors, millwork importers, and project specifiers sourcing solid or strand-woven bamboo flooring, specifying T-molding, reducers, and end caps milled from matching bamboo billets aligns structural hardness, moisture response, and color consistency across the floor assembly.
+Commercial flooring failures frequently originate at transition boundaries rather than across open plank fields. Incorrectly specified moldings lead to trip hazards, pinched expansion joints, splintered plank ends under rolling carts, and localized buckling near doorways. For distributors, millwork importers, and project specifiers sourcing solid or [strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html), specifying T-molding, reducers, and end caps milled from matching bamboo billets aligns structural hardness, moisture response, and color consistency across the floor assembly.
 
 ## Bamboo Transition Strip Selection Matrix
 
-Selecting the proper transition profile depends on two physical conditions at the threshold: the height difference between adjacent finished floors and whether the bamboo edge meets another walkable surface or a fixed vertical barrier. T-molding bridges equal-height floors, reducers ramp down to thinner hard surfaces, and end caps finish squared vertical terminations cleanly.
+Selecting the proper transition profile depends on two physical conditions at the threshold: the height difference between adjacent finished floors and whether the bamboo edge meets another walkable surface or a fixed vertical barrier. [T-molding](/products/bamboo-flooring-moulding-t-molding-quarter-round.html) bridges equal-height floors, reducers ramp down to thinner hard surfaces, and end caps finish squared vertical terminations cleanly.
 
 | Profile Type | Adjacent Surface Condition | Typical Height Offset | Primary Structural Function | Expansion Gap Allowance | Typical Width / Length | Common Commercial Use |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ Wide floating bamboo installations generally need intermediate T-molding breaks 
 
 ## Reducers for Unequal Floor Transitions
 
-Reducers bridge vertical offsets whenever thicker bamboo flooring meets a thinner substrate or finish such as luxury vinyl tile (LVT), sheet vinyl, polished concrete, or low-pile commercial carpet. Without a properly sloped solid-bamboo reducer, exposed plank ends chip rapidly under heel impact and introduce avoidable liability at busy thresholds.
+Reducers bridge vertical offsets whenever thicker [bamboo flooring](/products/product-type-BambooFlooring.html) meets a thinner substrate or finish such as luxury vinyl tile (LVT), sheet vinyl, polished concrete, or low-pile commercial carpet. Without a properly sloped solid-bamboo reducer, exposed plank ends chip rapidly under heel impact and introduce avoidable liability at busy thresholds.
 
 ### Overlap vs. Flush Reducer Profiles
 

@@ -78,7 +78,7 @@ Rosewood, especially Brazilian Rosewood and Indian Rosewood, is another exotic s
 Ash veneer is known for its light color and open grain, which gives it a distinct texture. Ash can be stained to mimic other types of wood, such as oak, or it can be left natural for a light, airy look. It is commonly used in furniture, cabinetry, and interior finishes, particularly in Scandinavian and modern design styles.</span><br>
 <br>
 <span style="font-size: 12pt;">
-11. Bamboo Veneer</span><br>
+11. [Bamboo Veneer](/products/bamboo-veneer.html)</span><br>
 <span style="font-size: 12pt;">
 Technically a grass rather than a wood, Bamboo has become increasingly popular as a veneer material due to its sustainability and unique appearance. Bamboo veneer has a light color and distinctive linear grain pattern, making it a favorite for eco-friendly furniture, cabinetry, and flooring. It is also incredibly strong and durable, making it suitable for high-traffic areas.</span><br>
 <br>

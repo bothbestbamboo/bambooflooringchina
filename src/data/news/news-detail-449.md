@@ -11,7 +11,7 @@ summary: "Outdoor bamboo decking turns gray because ultraviolet light breaks dow
 <p><span style="font-family: Verdana;"><span style="font-size: 11pt;">Outdoor bamboo decking can begin with a warm honey, amber, or deep brown appearance and gradually develop a silver-gray surface after months of sunlight and rain. For many property owners, the change raises an immediate concern: has the bamboo started to fail, or is gray simply a normal part of outdoor aging?</span><br>
 <br>
 <span style="font-size: 11pt;">
-In most cases, gray bamboo decking is showing the visible effects of weathering rather than immediate structural failure. Ultraviolet radiation breaks down compounds near the surface, while moisture, oxygen, temperature changes, foot traffic, and airborne particles continue to wear the exposed layer. The original color fades, the surface becomes less uniform, and a gray or silver tone develops.</span><br>
+In most cases, gray [bamboo decking](/products/product-type-BambooDecking.html) is showing the visible effects of weathering rather than immediate structural failure. Ultraviolet radiation breaks down compounds near the surface, while moisture, oxygen, temperature changes, foot traffic, and airborne particles continue to wear the exposed layer. The original color fades, the surface becomes less uniform, and a gray or silver tone develops.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The color change is common among outdoor wood products, but bamboo has its own structure and finishing requirements. Understanding the science behind the process helps owners choose the right finish, set realistic maintenance expectations, and identify the difference between normal weathering and a genuine moisture or biological problem.</span><br>
@@ -55,7 +55,7 @@ Poor drainage can create a more serious problem. Water that remains against the 
 A uniformly silver-gray color with a firm, clean surface is usually associated with normal weathering. The boards may still be sound, stable, and suitable for continued use if the installation and drainage are correct.</span><br>
 <br>
 <span style="font-size: 11pt;">
-Damage tends to present a more irregular pattern. Watch for isolated black or green stains, fuzzy growth, deep cracks, splintering, soft areas, lifted edges, cupping, or boards that move under normal foot traffic. These conditions may be associated with excessive moisture, insufficient airflow, poor finishing, incorrect spacing, or mechanical stress.</span><br>
+Damage tends to present a more irregular pattern. Watch for isolated black or green stains, fuzzy growth, deep cracks, splintering, soft areas, lifted edges, [cupping](/news/news-detail-482.html), or boards that move under normal foot traffic. These conditions may be associated with excessive moisture, insufficient airflow, poor finishing, incorrect spacing, or mechanical stress.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Peeling patches can indicate that the coating is failing rather than that the bamboo itself is deteriorating. A white or cloudy film may come from trapped moisture or an incompatible finish. Rust-colored marks near fasteners may indicate corrosion or runoff from metal components.</span><br>
@@ -133,7 +133,7 @@ Severely damaged boards may be better replaced than repeatedly repaired. Restora
 <span style="font-size: 11pt;">How to Slow UV Degradation</span><br>
 <br>
 <span style="font-size: 11pt;">
-The most effective approach combines suitable material, proper installation, and consistent maintenance. Choose decking manufactured for outdoor exposure rather than interior bamboo boards adapted for exterior use.</span><br>
+The most effective approach combines suitable material, proper installation, and consistent maintenance. Choose decking manufactured for outdoor exposure rather than interior [bamboo boards](/products/product-type-BambooPanels.html) adapted for exterior use.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Keep the deck surface clear of leaves, soil, and standing water. Move planters and furniture periodically so trapped moisture does not create permanent dark marks. Maintain gutters and downspouts so water is not discharged directly onto the boards. Ensure the substructure provides adequate airflow below the deck.</span><br>

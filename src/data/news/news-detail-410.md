@@ -23,7 +23,7 @@ Because bamboo regenerates after harvesting without needing to be replanted, it 
 Designed for Stability in All Climates</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14px;"><br>
 </span><span style="font-size: 10.5pt;">
-Humidity and dryness are the enemies of most natural flooring materials. Wood expands and contracts with changes in moisture, which can lead to warping, cupping, and gapping. Laminate and SPC (stone plastic composite) flooring may resist moisture better, but they often fall short in terms of comfort, aesthetics, and environmental impact.</span><br>
+Humidity and dryness are the enemies of most natural flooring materials. Wood expands and contracts with changes in moisture, which can lead to warping, [cupping](/news/news-detail-482.html), and gapping. Laminate and SPC (stone plastic composite) flooring may resist moisture better, but they often fall short in terms of comfort, aesthetics, and environmental impact.</span><br>
 <br>
 <span style="font-size: 10.5pt;"><span style="font-weight: bold;"><a href="https://www.bambooflooringchina.com/products/product-type-BambooFlooring.html">
 Warp-resistant bamboo flooring</a></span> is engineered specifically to address these issues. By using advanced manufacturing techniques—such as strand-woven construction and multi-layer cross-ply core designs—factories can produce bamboo flooring that maintains dimensional stability across a wide range of humidity levels. This means less worry about climate-induced damage whether you live in a coastal region with high humidity or an arid desert zone.</span><br>

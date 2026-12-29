@@ -10,17 +10,17 @@ summary: "Stepping onto a warm floor on a freezing winter morning is a luxury ma
 
 <p><span style="font-family: Verdana;">Stepping onto a warm floor on a freezing winter morning is a luxury many homeowners dream about. Radiant underfloor heating offers an incredibly comfortable, efficient, and silent way to warm a space from the ground up. Simultaneously, bamboo flooring has captured the attention of designers and builders for its striking appearance, remarkable hardness, and reputation as an eco-friendly building material. On the surface, pairing these two upgrades seems like a brilliant idea. However, when you dig into the physical properties of these materials, a crucial question emerges: does heating a floor from underneath actually cause irreparable damage to solid bamboo?<br>
 <br>
-To understand the relationship between these two systems, it is necessary to look closely at what solid bamboo flooring actually is, how radiant heat systems operate, and what happens when the two interact over long periods.<br>
+To understand the relationship between these two systems, it is necessary to look closely at what [solid bamboo flooring](/products/solid-bamboo-flooring.html) actually is, how radiant heat systems operate, and what happens when the two interact over long periods.<br>
 <br>
 Understanding the Nature of Solid Bamboo<br>
 <br>
 Before assessing the impact of heat, we must recognize that bamboo is not actually wood. It is a highly robust, fast-growing grass. Despite this botanical distinction, it behaves much like traditional hardwood once it is harvested, processed, and milled into flooring planks. Like timber, bamboo is a hygroscopic material. This means it constantly absorbs and releases moisture from the surrounding environment to remain in equilibrium with the ambient air.<br>
 <br>
-Solid bamboo flooring generally comes in three distinct styles: horizontal, vertical, and strand-woven. Horizontal bamboo features strips laid flat, showcasing the natural knuckles and growth nodes of the stalk. Vertical bamboo turns those strips on their sides, creating a more uniform, linear appearance. Strand-woven bamboo is created by shredding the fibers, mixing them with strong resins, and compressing them under extreme pressure to create a plank that is exceptionally dense and heavy.<br>
+Solid [bamboo flooring](/products/product-type-BambooFlooring.html) generally comes in three distinct styles: horizontal, vertical, and strand-woven. Horizontal bamboo features strips laid flat, showcasing the natural knuckles and growth nodes of the stalk. Vertical bamboo turns those strips on their sides, creating a more uniform, linear appearance. Strand-woven bamboo is created by shredding the fibers, mixing them with strong resins, and compressing them under extreme pressure to create a plank that is exceptionally dense and heavy.<br>
 <br>
 While strand-woven solid bamboo is famous for its incredible durability against scratches and dents, density does not necessarily equate to stability when introduced to extreme temperature shifts. In fact, highly dense materials can sometimes react more aggressively to moisture loss because there is less room for the fibers to naturally expand and contract.<br>
 <br>
-The Mechanics of Radiant Underfloor Heating<br>
+The Mechanics of Radiant [Underfloor Heating](/news/news-detail-487.html)<br>
 <br>
 Radiant heating systems warm a room by directly heating the floor assembly, which then radiates that heat upward into the living space. There are two primary types of radiant systems used in residential properties: hydronic and electric.<br>
 <br>

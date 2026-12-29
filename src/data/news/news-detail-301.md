@@ -17,7 +17,7 @@ How High-Density Bamboo Decking Works Scientifically</span></span>
 Strand Woven Bamboo: What Is It?</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Bamboo that is strand braided is not like other bamboo. Strand woven bamboo is made by shredding bamboo stalks into fibers and then compressing them with an adhesive under intense heat and pressure, in contrast to typical bamboo flooring or decking, which employs bamboo strips. Compared to natural bamboo or even many hardwoods, the high-density product produced by this method is far denser and tougher.</span><br>
+Bamboo that is strand braided is not like other bamboo. Strand woven bamboo is made by shredding bamboo stalks into fibers and then compressing them with an adhesive under intense heat and pressure, in contrast to typical [bamboo flooring](/products/product-type-BambooFlooring.html) or decking, which employs bamboo strips. Compared to natural bamboo or even many hardwoods, the high-density product produced by this method is far denser and tougher.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Strand-woven bamboo‘s exceptional endurance is largely due to its great density, which also naturally protects it from environmental deterioration and pests.</span><br>
@@ -47,7 +47,7 @@ Essentially, termites simply do not like the environment that high-density stran
 2. Anti-Corrosion: Resilient Against the Elements of Nature</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-The impacts of moisture, UV radiation, and temperature changes that can lead to material degradation over time are frequently mentioned when discussing corrosion in decking materials. High-density strand woven bamboo decking has many benefits over wood, which can bend, split, or decay in the weather.</span><br>
+The impacts of moisture, UV radiation, and temperature changes that can lead to material degradation over time are frequently mentioned when discussing corrosion in decking materials. High-density [strand woven bamboo decking](/products/decking-profile-d.html) has many benefits over wood, which can bend, split, or decay in the weather.</span><br>
 <br>
 <span style="font-size: 11pt;">
 The Strand Woven Bamboo‘s Anti-Corrosive Qualities:</span></span></div>

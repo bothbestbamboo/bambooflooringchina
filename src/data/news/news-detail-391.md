@@ -71,7 +71,7 @@ Select the Proper Fasteners:&nbsp; To avoid rust or discoloration, use coated na
 Commence on One Side:&nbsp; Installing the wall should start at one end and proceed across.&nbsp; In order to hide fasteners, if tongue and groove paneling is being used, place the tongue into the groove and nail each board through the tongue.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-Keep Your Spacing Consistent:&nbsp; For natural wood movement, leave a tiny expansion gap (usually 1/8" to 1/4") around the margins.</span></span></div>
+Keep Your Spacing Consistent:&nbsp; For natural wood movement, leave a tiny [expansion gap](/news/news-detail-476.html) (usually 1/8" to 1/4") around the margins.</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
 Finishing Touches: Western Red Cedar can be treated with a clear sealer, stain, or oil to improve its color and longevity, or it can be left unfinished for a more natural appearance.&nbsp; Use a high-quality primer before the last layer if you‘re painting.</span></span></div>

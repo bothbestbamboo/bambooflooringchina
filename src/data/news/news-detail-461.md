@@ -11,7 +11,7 @@ summary: "Phenolic-bonded strand woven bamboo plywood with sealed edges holds 24
 
 ## Bamboo Plywood Moisture Resistance: The Direct Answer
 
-Bamboo plywood survives a kitchen sink cabinet when it is the right grade: a phenolic-bonded, strand woven core with sealed cut edges. A standard interior bamboo plywood bonded with urea-formaldehyde and left with exposed machining cuts will not survive. In service tests and mill data, phenolic-bonded bamboo plywood holds 24-hour thickness swell to 3–8%, while interior-grade bamboo panels swell 12–20% and delaminate along the core within 24 to 36 months of repeated wetting.
+[Bamboo plywood](/products/bamboo-plywood.html) survives a kitchen sink cabinet when it is the right grade: a phenolic-bonded, strand woven core with sealed cut edges. A standard interior bamboo plywood bonded with urea-formaldehyde and left with exposed machining cuts will not survive. In service tests and mill data, phenolic-bonded bamboo plywood holds 24-hour thickness swell to 3–8%, while interior-grade bamboo panels swell 12–20% and delaminate along the core within 24 to 36 months of repeated wetting.
 
 The distinction matters because sink base cabinets are not "wet rooms" in the way a shower is. They are humid micro-climates: 55–75% relative humidity under the counter, periodic bulk water from a leaking trap, condensation on cold supply lines, and steam pulses from a dishwasher discharge. Bamboo plywood resists that profile well, provided the panel is built for it and the fabricator seals what the mill could not.
 
@@ -40,7 +40,7 @@ Water absorption tells you how much liquid enters the panel. Thickness swell tel
 
 ### Adhesive Class and Emission Limits
 
-Phenolic resin is dark, boil-proof, and chemically stable under alkaline kitchen cleaners. It also meets CARB Phase 2 and EPA TSCA Title VI limits at ≤0.05 ppm, with EN 717-1 E0 compliance at ≤0.05 mg/m³. Interior UF-bonded bamboo is E1-compliant at 0.124 mg/m³, but its glue line hydrolyzes under sustained humidity.
+Phenolic resin is dark, boil-proof, and chemically stable under alkaline kitchen cleaners. It also meets [CARB Phase 2](/news/news-detail-465.html) and EPA TSCA Title VI limits at ≤0.05 ppm, with EN 717-1 E0 compliance at ≤0.05 mg/m³. Interior UF-bonded bamboo is E1-compliant at 0.124 mg/m³, but its glue line hydrolyzes under sustained humidity.
 
 ## Where Sink Cabinets Actually Take On Water
 

@@ -62,7 +62,7 @@ The most popular technique for solid wood flooring is this one. Using staples or
 Installation with Glue-Down</span></span></div>
 <div><span style="font-family: Verdana;"><span style="font-size: 14.6667px;"><br>
 </span><span style="font-size: 11pt;">
-An other technique is to use a powerful glue to adhere the boards straight to a hardwood or concrete subfloor. This method is frequently applied in commercial settings or, with manufacturer approval, when installing over radiant heating systems.</span><br>
+An other technique is to use a powerful glue to adhere the boards straight to a hardwood or concrete subfloor. This method is frequently applied in commercial settings or, with manufacturer approval, when installing over [radiant heating](/news/news-detail-487.html) systems.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Precautions and Acclimatisation</span></span></div>

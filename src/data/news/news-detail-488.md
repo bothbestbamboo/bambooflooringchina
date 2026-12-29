@@ -9,7 +9,7 @@ image: "/img/2026/bamboo-flooring-export-packaging-moisture-control.jpg"
 summary: "Preventing warping, cupping, and mold during ocean transit requires matching kiln-dried bamboo moisture targets (7% to 12% by destination climate) with heat-sealed LDPE carton wraps, ISPM 15 plywood pallets, and 6 to 10 kg of calcium chloride desiccant per 20GP container. Because high-density strand woven bamboo (1,100 to 1,200 kg/m3) is weight-limited in shipping, B2B importers typically book 20GP loads backed by pre-shipment moisture logging and 7-point container checks."
 ---
 
-Preventing cupping, peaking, mold, and edge swelling on imported bamboo flooring starts at the Chinese mill: match kiln-dried moisture content (7% to 9% for heated northern interiors, 8% to 10% for temperate coasts, 10% to 12% for humid tropics), seal cartons inside 60 to 80 micron LDPE barrier film, stack on ISPM 15 heat-treated or plywood pallets, and hang 6 to 10 kg of calcium chloride (CaCl2) desiccant in every dry 20GP container. Because strand woven bamboo reaches 1,100 to 1,200 kg/m3, ocean loads hit road-weight caps well below cubic capacity, making 20GP bookings, moisture logging, and 7-point container checks essential for B2B importers.
+Preventing cupping, peaking, mold, and edge swelling on imported [bamboo flooring](/products/product-type-BambooFlooring.html) starts at the Chinese mill: match kiln-dried moisture content (7% to 9% for heated northern interiors, 8% to 10% for temperate coasts, 10% to 12% for humid tropics), seal cartons inside 60 to 80 micron LDPE barrier film, stack on ISPM 15 heat-treated or plywood pallets, and hang 6 to 10 kg of calcium chloride (CaCl2) desiccant in every dry 20GP container. Because strand woven bamboo reaches 1,100 to 1,200 kg/m3, ocean loads hit road-weight caps well below cubic capacity, making 20GP bookings, moisture logging, and 7-point container checks essential for B2B importers.
 
 ## Why Bamboo Flooring Fails in Ocean Transit
 
@@ -35,11 +35,11 @@ No single moisture target suits every destination. Importers should write kiln-d
 
 ### Destination Moisture Targets
 
-Air-conditioned offices in Dubai or heated winter homes in Germany and Canada hold 25% to 40% ambient RH. Shipping 11% MC stock into those interiors causes 0.3 to 0.6 mm seasonal end-joint gaps and face checking. Conversely, sending 7% MC planks into humid Singapore or coastal Brazil drives rapid edge swelling and side-peaking once cartons open. Export mills such as Bothbest / BambooFlooringChina adjust final conditioning kiln setpoints per market rather than shipping one universal MC batch.
+Air-conditioned offices in Dubai or heated winter homes in Germany and Canada hold 25% to 40% ambient RH. Shipping 11% MC stock into those interiors causes 0.3 to 0.6 mm seasonal end-joint gaps and face checking. Conversely, sending 7% MC planks into humid Singapore or coastal Brazil drives rapid [edge swelling](/news/news-detail-482.html) and side-peaking once cartons open. Export mills such as Bothbest / BambooFlooringChina adjust final conditioning kiln setpoints per market rather than shipping one universal MC batch.
 
 ### Strand Woven vs Classic Hygroscopy
 
-Density dictates vapor uptake rate. Strand woven bamboo collapses Moso fiber lumens under pressure and phenolic resin, slowing initial moisture absorption by roughly 30% to 45% versus 680 to 720 kg/m3 horizontal or vertical bamboo. Once saturated during wet transit, however, it generates higher swelling force and acclimates more slowly. Classic 3-ply bamboo reacts faster to humidity spikes, requiring tight inner poly wraps, while multi-ply engineered bamboo offsets movement with cross-laminated birch or vertical-bamboo cores.
+Density dictates vapor uptake rate. Strand woven bamboo collapses Moso fiber lumens under pressure and phenolic resin, slowing initial moisture absorption by roughly 30% to 45% versus 680 to 720 kg/m3 horizontal or vertical bamboo. Once saturated during wet transit, however, it generates higher swelling force and acclimates more slowly. Classic 3-ply bamboo reacts faster to humidity spikes, requiring tight inner poly wraps, while [multi-ply engineered bamboo](/products/engineered-strand-natural.html) offsets movement with cross-laminated birch or vertical-bamboo cores.
 
 ## Upstream Factory Controls Before Packing
 

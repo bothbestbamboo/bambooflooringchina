@@ -59,7 +59,7 @@ Whether it is for commercial, industrial, or residential uses, this variety guar
 <span style="font-size: 11pt;">
 3. Reliable Quality Criteria</span><br>
 <span style="font-size: 11pt;">
-Although there may have formerly been worries regarding the calibre of products manufactured in China, the plywood sector has seen tremendous advancements over time. International quality requirements, like ISO certifications and CARB (California Air Resources Board) compliance for formaldehyde emissions, are now widely followed by Chinese suppliers.</span><br>
+Although there may have formerly been worries regarding the calibre of products manufactured in China, the plywood sector has seen tremendous advancements over time. International quality requirements, like ISO certifications and CARB (California Air Resources Board) compliance for [formaldehyde emissions](/news/news-detail-465.html), are now widely followed by Chinese suppliers.</span><br>
 <br>
 <span style="font-size: 11pt;">
 Prominent suppliers make investments in cutting-edge equipment and exacting quality control procedures to guarantee that their goods live up to the demands of customers around the world. Chinese plywood producers have established enduring connections with customers all over the world thanks to their dedication to quality.</span><br>

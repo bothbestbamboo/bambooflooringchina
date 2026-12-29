@@ -38,7 +38,7 @@ Substrate tolerance limits interact directly with core density, flexural modulus
 | Click-Lock Strand-Woven Bamboo (14 mm) | Compressed Moso Fibers | 1,100–1,200 | 3,200–3,800 lbf Janka | 7%–9% | CARB Phase 2 / EPA TSCA Title VI / EN 717-1 E0 | 3 mm per 2 m | ±0.05 mm |
 | Click-Lock Engineered Bamboo (15 mm) | Bamboo Top + Multi-Ply Core | 720–800 | 1,400–1,800 lbf Janka | 7%–9% | CARB Phase 2 / EPA TSCA Title VI / EN 717-1 E0 | 3 mm per 2 m | ±0.06 mm |
 
-Manufacturing precision dictates how tightly adjacent boards lock together over prepared substrates. For commercial strand-woven bamboo flooring, producers harvest 5-to-6-year Moso bamboo culms at peak vascular fiber density, split the stalks into strips, and steam-carbonize them at 130 to 140 degrees Celsius to caramelize natural starches. The dried fibers are saturated in low-emission phenolic resin, kiln-conditioned to 7% to 9% moisture content, and consolidated inside 2,500-ton hydraulic hot presses. Once cured into dense billets, diamond-tipped CNC profilers cut drop-lock and angle-angle joints within a ±0.05 mm tolerance.
+Manufacturing precision dictates how tightly adjacent boards lock together over prepared substrates. For commercial [strand-woven bamboo flooring](/products/strand-woven-bamboo-flooring.html), producers harvest 5-to-6-year Moso bamboo culms at peak vascular fiber density, split the stalks into strips, and steam-carbonize them at 130 to 140 degrees Celsius to caramelize natural starches. The dried fibers are saturated in low-emission phenolic resin, kiln-conditioned to 7% to 9% moisture content, and consolidated inside 2,500-ton hydraulic hot presses. Once cured into dense billets, diamond-tipped CNC profilers cut drop-lock and angle-angle joints within a ±0.05 mm tolerance.
 
 That extreme milling accuracy assumes a flat plane beneath the boards. If the subfloor deviates by 4 mm or 5 mm, even a 1,150 kg/m³ strand-woven bamboo plank—which offers nearly triple the Janka hardness of northern red oak—cannot seat its precision tongue flush against the neighboring groove. End joints peak slightly upward, leaving micro-lips exposed to caster wheels, pallet jacks, and high-heel point loads.
 
@@ -60,7 +60,7 @@ Even waterproof click-lock SPC requires a continuous 0.15 mm (6 mil) polyethylen
 
 ## Concrete Subfloor Preparation and Self-Leveling Compounds
 
-Correcting uneven concrete demands mechanical abrasion of high spots followed by polymer-modified Portland cement self-leveling underlayment (SLU) rated above 20 MPa compressive strength. Spot-patching isolated dips with soft gypsum compounds leads to crushing failure under commercial static loads, rolling office chairs, and retail shelving.
+Correcting uneven concrete demands mechanical abrasion of high spots followed by polymer-modified Portland cement self-leveling [underlayment](/news/news-detail-472.html) (SLU) rated above 20 MPa compressive strength. Spot-patching isolated dips with soft gypsum compounds leads to crushing failure under commercial static loads, rolling office chairs, and retail shelving.
 
 ### Grinding High Spots Cleanly
 
@@ -72,7 +72,7 @@ Before pouring self-leveling underlayment, technicians must vacuum the mechanica
 
 ### Feathering Transitions and Cracks
 
-Static hairline cracks under 1.5 mm require cleaning and filling with rigid polyurea or epoxy crack filler prior to leveling. Dynamic expansion joints designed for structural slab movement must never be bridged rigidly with self-leveling compound or floating planks; instead, specifiers should align structural movement joints directly beneath metal T-molding profiles in the finished SPC, laminate, or bamboo layout.
+Static hairline cracks under 1.5 mm require cleaning and filling with rigid polyurea or epoxy crack filler prior to leveling. Dynamic expansion joints designed for structural slab movement must never be bridged rigidly with self-leveling compound or floating planks; instead, specifiers should align structural movement joints directly beneath metal [T-molding](/products/bamboo-flooring-moulding-t-molding-quarter-round.html) profiles in the finished SPC, laminate, or bamboo layout.
 
 ## Wood Subfloor Correction and Structural Deflection
 

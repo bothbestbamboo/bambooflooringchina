@@ -25,7 +25,7 @@ Horizontal Bamboo
 </span></p>
 <p><br>
 <span style="font-size: 11pt;">
-This is a type of bamboo flooring that is commonly used by most people today in their homes or offices. It is mainly composed of strips of bamboo, which are being cut and processed in order to become horizontally joined into various surfaces with the help of planks.
+This is a type of [bamboo flooring](/products/product-type-BambooFlooring.html) that is commonly used by most people today in their homes or offices. It is mainly composed of strips of bamboo, which are being cut and processed in order to become horizontally joined into various surfaces with the help of planks.
 </span></p>
 <p><br>
 <span style="font-size: 11pt;">

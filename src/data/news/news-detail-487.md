@@ -9,7 +9,7 @@ image: "/img/2026/hydronic-underfloor-heating-flooring-thermal-specs.jpg"
 summary: "Flooring compatible with hydronic underfloor heating must keep combined floor-covering thermal resistance at or below 0.15 m2·K/W under EN 1264, with surface temperatures capped at 27 °C for wood and bamboo. High-density strand woven bamboo (1,100 to 1,200 kg/m3), engineered oak, glue-down LVT, and low-R SPC systems deliver reliable heat transfer when paired with 7% to 9% moisture control and E0/CARB Phase 2 emissions."
 ---
 
-Flooring compatible with hydronic underfloor heating must keep combined plank, adhesive, and underlayment thermal resistance at or below 0.15 m2·K/W (0.85 ft2·°F·h/BTU) under EN 1264, while capping surface temperatures at 27 °C for wood and bamboo or 29 °C for mineral and resilient products. For B2B importers, distributors, and contractors sourcing from China, the strongest performers are porcelain tile, glue-down dryback LVT, low-R rigid-core SPC, strand woven bamboo (1,100 to 1,200 kg/m3), and cross-laminated engineered oak. Proper specification demands verifying thermal conductivity, 7% to 9% equilibrium moisture, hot-press cure integrity, and CARB Phase 2 or EN 717-1 E0 emission limits.
+Flooring compatible with hydronic underfloor heating must keep combined plank, adhesive, and [underlayment](/news/news-detail-472.html) thermal resistance at or below 0.15 m2·K/W (0.85 ft2·°F·h/BTU) under EN 1264, while capping surface temperatures at 27 °C for wood and bamboo or 29 °C for mineral and resilient products. For B2B importers, distributors, and contractors sourcing from China, the strongest performers are porcelain tile, glue-down dryback LVT, low-R rigid-core SPC, strand woven bamboo (1,100 to 1,200 kg/m3), and cross-laminated engineered oak. Proper specification demands verifying thermal conductivity, 7% to 9% equilibrium moisture, hot-press cure integrity, and CARB Phase 2 or EN 717-1 E0 emission limits.
 
 ## Thermal Resistance Limits Under EN 1264
 
@@ -17,7 +17,7 @@ Thermal resistance (R-value, in m2·K/W) measures how strongly a flooring assemb
 
 ### Surface Temperature Caps
 
-EN 1264-2 restricts finished floor surface temperatures to 29 °C (84 °F) in occupied living and office rooms, 33 °C in bathrooms, and 35 °C in perimeter zones near glazing. Wood and bamboo flooring manufacturers impose a stricter 27 °C (81 °F) plank-surface ceiling monitored by floor sensors or limiting thermostats. Exceeding 27 °C drives excessive vapor loss from timber and bamboo fibers, triggering micro-checking, end-joint opening, and winter cupping.
+EN 1264-2 restricts finished floor surface temperatures to 29 °C (84 °F) in occupied living and office rooms, 33 °C in bathrooms, and 35 °C in perimeter zones near glazing. Wood and [bamboo flooring](/products/product-type-BambooFlooring.html) manufacturers impose a stricter 27 °C (81 °F) plank-surface ceiling monitored by floor sensors or limiting thermostats. Exceeding 27 °C drives excessive vapor loss from timber and bamboo fibers, triggering micro-checking, end-joint opening, and winter cupping.
 
 ### Low-Temperature Heat Pump Loops
 
@@ -40,7 +40,7 @@ Density and thickness govern heat transfer: dense, void-free structures conduct 
 
 ### Bamboo Flooring Thermal Behavior
 
-Strand woven bamboo delivers roughly 25% to 45% higher thermal conductivity than classic horizontal or vertical laminated bamboo because high-pressure consolidation collapses microscopic air voids inside Moso bamboo fibers. At 1,100 to 1,200 kg/m3, a 14 mm plank sits at 0.056 to 0.070 m2·K/W, retaining wide headroom beneath both the 0.15 m2·K/W EN 1264 ceiling and the 0.10 m2·K/W heat-pump benchmark when glued directly. Conversely, 18 to 20 mm solid hardwood reaches 0.113 to 0.154 m2·K/W before adhesives or mats. Export mills such as Bothbest / BambooFlooringChina also supply multi-ply engineered bamboo pairing 3.0 to 4.0 mm strand woven wear layers with cross-oriented birch or vertical bamboo cores for wide-plank dimensional stability.
+Strand woven bamboo delivers roughly 25% to 45% higher thermal conductivity than classic horizontal or vertical laminated bamboo because high-pressure consolidation collapses microscopic air voids inside Moso bamboo fibers. At 1,100 to 1,200 kg/m3, a 14 mm plank sits at 0.056 to 0.070 m2·K/W, retaining wide headroom beneath both the 0.15 m2·K/W EN 1264 ceiling and the 0.10 m2·K/W heat-pump benchmark when glued directly. Conversely, 18 to 20 mm solid hardwood reaches 0.113 to 0.154 m2·K/W before adhesives or mats. Export mills such as Bothbest / BambooFlooringChina also supply [multi-ply engineered bamboo](/products/engineered-strand-natural.html) pairing 3.0 to 4.0 mm strand woven wear layers with cross-oriented birch or vertical bamboo cores for wide-plank dimensional stability.
 
 ### SPC, LVT, and Engineered Oak
 

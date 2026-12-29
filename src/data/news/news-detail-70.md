@@ -15,7 +15,7 @@ If you want to buy top <a href="https://www.bambooflooringchina.com">quality bam
 <span style="font-family: Verdana;"><br>
 </span></p>
 <p><span style="font-family: Verdana;">
-Firstly, looking at bamboo flooring color
+Firstly, looking at [bamboo flooring](/products/product-type-BambooFlooring.html) color
 </span></p>
 <p>
 <span style="font-family: Verdana;"><br>

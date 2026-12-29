@@ -28,13 +28,13 @@ Greezu Bamboo offers a wide range of products that address flooring, decking, be
 <span style="font-size: 11pt;">
 1. Flooring made of bamboo</span><br>
 <span style="font-size: 11pt;"><a href="https://www.bambooflooringchina.com">
-Bamboo flooring</a> from Greezu is notable for its remarkable resilience and organic beauty. This flooring is made to go well with a broad range of interior design types and comes in a number of finishes, textures, and colours. The business employs cutting-edge methods including strand-woven bamboo processing, which greatly raises the material‘s toughness and increases its resistance to wear, dents, and scratches.</span><br>
+[Bamboo flooring](/products/product-type-BambooFlooring.html)</a> from Greezu is notable for its remarkable resilience and organic beauty. This flooring is made to go well with a broad range of interior design types and comes in a number of finishes, textures, and colours. The business employs cutting-edge methods including strand-woven bamboo processing, which greatly raises the material‘s toughness and increases its resistance to wear, dents, and scratches.</span><br>
 <br>
 <span style="font-size: 11pt;">
 These flooring are appropriate for high-traffic areas in both home and commercial buildings. Additionally, Greezu offers options for both click-lock and tongue-and-groove installation systems, making it easy for experts and DIY enthusiasts alike to install their flooring.</span><br>
 <br>
 <span style="font-size: 11pt;">
-2. Bamboo Decking</span><br>
+2. [Bamboo Decking](/products/product-type-BambooDecking.html)</span><br>
 <span style="font-size: 11pt;">
 Bamboo decking by Greezu is intended to resist the harshest outdoor conditions while keeping a sleek and modern appearance. The decking planks are a low-maintenance choice for outdoor areas including patios, terraces, and pool areas because they are coated to withstand moisture, UV rays, and pests.</span><br>
 <br>

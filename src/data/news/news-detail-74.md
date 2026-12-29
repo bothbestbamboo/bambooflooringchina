@@ -26,7 +26,7 @@ Unfortunately in as much as they are resistant, it does not mean that they are i
 <p>
 <span style="font-family: Verdana;"><br>
 <span style="font-size: 12pt;">
-Swelling- if you allow water to soak the bamboo i.e. stay on the bamboo floor for quite some time, it will lead to it being plumped and may get warped and disfigured. Unfortunately this can ruin your flooring completely and you can’t repair it by refinishing.
+Swelling- if you allow water to soak the bamboo i.e. stay on the [bamboo floor](/products/product-type-BambooFlooring.html) for quite some time, it will lead to it being plumped and may get warped and disfigured. Unfortunately this can ruin your flooring completely and you can’t repair it by refinishing.
 </span></span></p>
 <p>
 <span style="font-family: Verdana;"><br>
