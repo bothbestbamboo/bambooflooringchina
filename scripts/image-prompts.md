@@ -57,3 +57,17 @@ Wide 16:9 editorial industrial architectural photograph inside a clean, sunlit m
 ```
 
 ---
+
+## news-detail-491 | Flush & Overlap Stair Nosing for Wood, SPC & Bamboo Floors
+
+- **发布时间（北京时间）：** 2026-12-30 14:16:00
+- **生成模型：** `Pro`
+- **图片保存路径：** `public/img/2026/flush-overlap-stair-nosing-wood-spc-bamboo.jpg`
+- **Frontmatter 引用路径：** `/img/2026/flush-overlap-stair-nosing-wood-spc-bamboo.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Photorealistic 16:9 widescreen editorial architectural product photography showing side-by-side cutaway cross-section samples of flush stair nosing and overlap stair nosing mounted on a matte light-gray concrete stepped stair display plinth. Three material rows compare engineered white oak wood, rigid-core SPC vinyl plank with dark IXPE acoustic pad, and caramelized high-density strand woven bamboo stair nosing with crisp CNC-milled rounded bullnose edges and visible fiber grain. A brushed stainless architectural vernier caliper rests neatly beside the samples to convey factory precision. Warm natural directional window lighting highlights the matte UV-coated surface sheen, tight tongue-and-groove joints, and lip profile difference. Subtle, understated engraved bamboo nameplate on the front edge of the display block reads 'Bothbest / BambooFlooringChina' in clean minimal sans-serif lettering. Neutral bright studio showroom background, shot on 50mm lens, f/5.6, crisp focus across profiles, true-to-life color grading, no watermark, no clutter, no extra overlaid text.
+```
+
+---
