@@ -57,3 +57,17 @@ Photorealistic 16:9 widescreen editorial architectural product photography showi
 ```
 
 ---
+
+## news-detail-492 | Commercial Sheet Vinyl Flooring from China: Specs & Applications
+
+- **发布时间（北京时间）：** 2026-12-31 14:15:30
+- **生成模型：** `Pro`
+- **图片保存路径：** `public/img/2026/commercial-sheet-vinyl-flooring-china-specs.jpg`
+- **Frontmatter 引用路径：** `/img/2026/commercial-sheet-vinyl-flooring-china-specs.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide 16:9 editorial industrial architectural photograph inside a bright, minimalist Chinese commercial flooring testing studio. Arranged neatly on a pale matte concrete workbench are precision-cut samples of commercial sheet vinyl flooring rolled partially open at the edges: a speckled light grey-blue 2.0 mm homogeneous PVC vinyl roll with a color-matched 4 mm welding rod tucked beside it, a warm oak-effect 2.5 mm heterogeneous multi-layer sheet vinyl swatch showing its crisp fiberglass-reinforced backing and transparent wear film, a dark charcoal acoustic foam-backed roll sample, and a dense caramelized strand woven bamboo plank cross-section for material comparison. Brushed stainless steel digital calipers angled on the table measure sheet thickness, accompanied by a clean heat-welded seam mock-up block. On the lower right corner rests a compact matte slate-grey linen sample card with subtle debossed metallic lettering reading Bothbest / BambooFlooringChina. Directional natural window light from the left balanced with soft studio fill highlights micro-embossed matte PUR textures, tight beveled edges, and layered backing structures. Shot on a 50mm full-frame lens, f/5.6, shallow depth of field, neutral palette of cool slate grey, muted medical blue, natural oak, espresso bamboo, and pale concrete, photorealistic B2B trade publication photography, wide 16:9 framing, no watermarks, no third-party trademarks, no floating text overlays.
+```
+
+---
