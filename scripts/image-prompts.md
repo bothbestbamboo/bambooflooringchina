@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-487 | Hydronic Underfloor Heating Flooring: Thermal Resistance & B2B Specs
-
-- **发布时间（北京时间）：** 2026-12-26 16:49:06
-- **生成模型：** `Pro`
-- **图片保存路径：** `public/img/2026/hydronic-underfloor-heating-flooring-thermal-specs.jpg`
-- **Frontmatter 引用路径：** `/img/2026/hydronic-underfloor-heating-flooring-thermal-specs.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Wide 16:9 editorial architectural and industrial studio photograph on a bright pale poured-concrete workbench displaying precision cross-section flooring samples suited for hydronic underfloor heating: a dense carbonized strand woven bamboo plank showing compressed fiber core, a 14 mm multi-ply engineered European oak plank with cross-laminated birch backing, a 5 mm rigid-core SPC plank with thin attached grey IXPE pad, and a 2.5 mm dryback LVT strip. Directly behind them rests a clean cutaway mockup of a cement screed slab containing embedded translucent red PEX radiant heating pipes above dimpled insulation. Brushed stainless steel digital calipers, a pinless moisture meter, and a compact dark-charcoal linen specification folder sit neatly on the right side, with soft directional natural window light from the left highlighting matte wood-grain textures, crisp milled tongue-and-groove bevels, and accurate material thickness. Placed discreetly at the lower right corner of the dark linen folder is subtle debossed branding reading Bothbest / BambooFlooringChina. Shot on a 50mm full-frame lens, shallow depth of field, neutral architectural palette of warm oak, deep espresso bamboo, pale concrete, matte charcoal, and muted terracotta PEX, photorealistic commercial trade publication quality, sharp macro detail, no floating overlays or watermarks, wide 16:9 framing.
-```
-
----
-
 ## news-detail-488 | Export Packaging & Moisture Control for Bamboo Flooring Shipping
 
 - **发布时间（北京时间）：** 2026-12-27 14:16:50
