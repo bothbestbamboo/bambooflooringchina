@@ -30,6 +30,7 @@ const {
 
 const currentPath = Astro.url.pathname;
 const canonicalUrl = new URL(currentPath, Astro.site || 'https://www.bambooflooringchina.com').href;
+const currentYear = new Date().getFullYear();
 
 // 顶部导航仅保留 5 个核心产品栏目，其余栏目归入 Footer
 const navItems = [
@@ -319,7 +320,7 @@ const finalBodyClass = isModern ? 'bb-modern' : bodyClass;
         </div>
         <div class="bb-footer-bottom">
             <div class="bb-container bb-footer-bottom-inner">
-                <p>Copyright &copy; 2026 Bothbest Bamboo. All Rights Reserved.</p>
+                <p>Copyright &copy; <span id="bbCopyrightYear">{currentYear}</span> Bothbest Bamboo. All Rights Reserved.</p>
                 <p>Factory-Direct Wholesale Exporter &middot; Anji, China</p>
             </div>
         </div>
@@ -333,6 +334,11 @@ const finalBodyClass = isModern ? 'bb-modern' : bodyClass;
 
     <script is:inline>
         document.addEventListener('DOMContentLoaded', function () {
+            var yearEl = document.getElementById('bbCopyrightYear');
+            if (yearEl) {
+                yearEl.textContent = String(new Date().getFullYear());
+            }
+
             var searchBtn = document.getElementById('bbSearchToggle');
             var searchDrawer = document.getElementById('bbSearchDrawer');
             var searchInput = document.getElementById('bbSearchInput');
