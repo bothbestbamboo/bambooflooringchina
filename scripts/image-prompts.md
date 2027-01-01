@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-488 | Export Packaging & Moisture Control for Bamboo Flooring Shipping
-
-- **发布时间（北京时间）：** 2026-12-27 14:16:50
-- **生成模型：** `Pro`
-- **图片保存路径：** `public/img/2026/bamboo-flooring-export-packaging-moisture-control.jpg`
-- **Frontmatter 引用路径：** `/img/2026/bamboo-flooring-export-packaging-moisture-control.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Wide 16:9 editorial industrial logistics photograph inside a bright modern Chinese flooring export warehouse looking into the open doors of a spotless matte-grey 20GP steel shipping container during loading. Unitized ISPM 15 plywood pallets stacked with crisp 5-ply brown kraft corrugated cartons of bamboo flooring are wrapped in clear stretch film with heavy-duty green polyester PET straps, thick kraft corner protectors, and waterproof polyethylene top hoods. Along the ribbed steel interior sidewall hang white vertical calcium chloride desiccant strips with clean air clearance from the cargo. In the foreground on one opened carton, natural and carbonized strand woven bamboo planks sit inside clear heat-sealed LDPE wrap and thin white EPE foam interleaving beside a digital pinless moisture meter and a dark-charcoal QC clipboard. Subtle printed branding on the carton corner flap and clipboard quietly reads Bothbest / BambooFlooringChina. Shot on a 35mm full-frame lens, natural daylight mixed with cool warehouse LED lighting, authentic commercial B2B export photography, sharp textures on kraft corrugate, woven bamboo fibers, and barrier film, neutral palette of warm amber bamboo, kraft brown, steel grey, charcoal, and clean white, wide 16:9 framing, no watermarks or floating overlays.
-```
-
----
-
 ## news-detail-489 | Wood-Plastic Composite Decking from China: Co-Extrusion Guide
 
 - **发布时间（北京时间）：** 2026-12-28 14:07:21
