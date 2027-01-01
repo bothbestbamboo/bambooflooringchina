@@ -57,3 +57,17 @@ Wide 16:9 editorial industrial architectural photograph inside a bright, minimal
 ```
 
 ---
+
+## news-detail-493 | Custom Bamboo Plywood Thickness & Grain Options for OEM Buyers
+
+- **发布时间（北京时间）：** 2027-01-01 14:10:41
+- **生成模型：** `Pro`
+- **图片保存路径：** `public/img/2026/custom-bamboo-plywood-thickness-grain-oem-specs.jpg`
+- **Frontmatter 引用路径：** `/img/2026/custom-bamboo-plywood-thickness-grain-oem-specs.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide 16:9 editorial industrial architectural photograph inside a bright, minimalist Chinese bamboo panel engineering workshop. Arranged in a neat stepped row across a pale honed concrete workbench are precision-cut cross-section samples of custom bamboo plywood sheets ranging from thin 5 mm 1-ply horizontal natural, 12.7 mm 3-ply cross-laminated vertical caramel, 20 mm 5-ply alternating core horizontal chocolate, and a high-density 20 mm strand woven tiger bamboo panel to a thick 40 mm 5-ply architectural door-core panel displaying crisp alternating Moso strip orientations along every milled edge. Brushed stainless steel digital calipers rest beside the 20 mm sample angled to measure thickness tolerance, alongside a subtle pin-type moisture meter and coiled wood-finish swatches softly defocused in the sunlit background. Directional natural window daylight from the left balanced by soft studio fill accentuates fine vascular bundle textures, smooth 180-grit sanded faces, tight void-free glue lines, and warm tonal gradients from pale natural straw to deep roasted chocolate. In the lower right corner lies a compact matte dark-grey linen specification card with subtle debossed metallic lettering reading Bothbest / BambooFlooringChina. Shot on a 50mm full-frame lens, f/5.6, shallow depth of field, neutral palette of warm honey bamboo, pale straw, espresso caramel, muted concrete grey, and brushed steel, photorealistic B2B trade publication quality, wide 16:9 framing, no watermarks, no third-party logos, no floating text overlays.
+```
+
+---
