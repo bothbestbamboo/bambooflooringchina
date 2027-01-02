@@ -57,3 +57,17 @@ Wide 16:9 editorial industrial architectural photograph inside a bright, minimal
 ```
 
 ---
+
+## news-detail-494 | How to Calculate Flooring Square Meters & Waste Allowances
+
+- **发布时间（北京时间）：** 2027-01-02 14:08:21
+- **生成模型：** `Pro`
+- **图片保存路径：** `public/img/2026/calculate-flooring-square-meters-waste-allowance.jpg`
+- **Frontmatter 引用路径：** `/img/2026/calculate-flooring-square-meters-waste-allowance.jpg`
+- **16:9 封面图英文提示词：**
+
+```text
+Wide 16:9 editorial industrial architectural photograph inside a clean, sunlit modern flooring engineering and project estimation studio. Arranged neatly across a pale honed concrete workbench are a rolled matte white architectural floor-plan blueprint showing abstract geometric room outlines and clean dimension tick marks with no readable text or numbers, a compact digital laser distance meter, brushed stainless steel vernier calipers, a carpenter's folding rule, and four precision-cut plank cross-section samples: a 14 mm caramelized strand woven bamboo plank showing compressed Moso fibers, a 14 mm multi-layer engineered white oak plank, a 5 mm rigid-core SPC vinyl plank with a dark grey 1 mm IXPE acoustic backing, and a 12 mm beveled oak-effect HDF laminate plank. Two partially opened corrugated export sample carton corners sit neatly at the back right. On the lower right foreground rests a compact matte charcoal linen specification card with subtle debossed metallic lettering reading Bothbest / BambooFlooringChina. Directional natural window daylight from the left balanced with soft studio fill accentuates wood-grain micro-textures, clean CNC-milled tongue-and-groove locking profiles, and thickness contrast. Shot on a 50mm full-frame lens, f/5.6, shallow depth of field, neutral palette of warm honey bamboo, pale oak, slate grey, muted concrete, and brushed steel, photorealistic B2B trade publication photography, wide 16:9 framing, no watermarks, no third-party logos, no floating text overlays.
+```
+
+---
