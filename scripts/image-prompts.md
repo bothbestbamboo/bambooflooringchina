@@ -2,20 +2,6 @@
 
 > 说明：每次自动发文后，系统已自动将 `public/img/2026/placeholder.jpg` 复制为下方对应的**图片文件名**。你只需在本地按提示词生成 16:9 封面图，保存为同名文件覆盖 `public/img/2026/` 下的对应图片即可（支持 `.jpg` 或 `.JPG`）。
 
-## news-detail-489 | Wood-Plastic Composite Decking from China: Co-Extrusion Guide
-
-- **发布时间（北京时间）：** 2026-12-28 14:07:21
-- **生成模型：** `Pro`
-- **图片保存路径：** `public/img/2026/wpc-co-extrusion-decking-china-b2b-specs.jpg`
-- **Frontmatter 引用路径：** `/img/2026/wpc-co-extrusion-decking-china-b2b-specs.jpg`
-- **16:9 封面图英文提示词：**
-
-```text
-Wide 16:9 editorial industrial architectural photograph inside a bright, minimalist Chinese outdoor decking testing workshop. Resting neatly across a matte charcoal slate workbench are three precision-cut decking cross-sections: a round-hole hollow second-generation co-extruded WPC plank showing its dark recycled HDPE core wrapped 360 degrees in a crisp 0.6 mm warm teak embossed polymer cap, a solid capped cool-grey WPC board with milled side grooves and a black stainless steel hidden T-clip engaged, and a dense carbonized thermo-treated strand woven bamboo decking plank displaying compressed Moso fibers. Brushed stainless steel digital calipers sit beside the hollow WPC profile angled to measure cap wall thickness, while a short anodized aluminum subframe joist section and soft-focus coiled extrusion dies appear cleanly in the sunlit background. Directional natural window light from the left balanced by soft studio fill highlights realistic embossed wood-grain micro-textures, clean CNC-milled bevels, and distinct polymer shield layers. In the lower right corner rests a compact matte dark-grey linen sample card with subtle debossed metallic branding reading Bothbest / BambooFlooringChina. Shot on a 50mm full-frame lens, shallow depth of field, neutral architectural palette of warm teak, muted slate grey, deep espresso bamboo, and brushed steel, photorealistic commercial trade publication quality, wide 16:9 framing, no watermarks or floating overlays.
-```
-
----
-
 ## news-detail-490 | Quick-Step Flooring Brand Guide: Laminate, Vinyl & Click Tech
 
 - **发布时间（北京时间）：** 2026-12-29 14:13:32
